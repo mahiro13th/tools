@@ -17,6 +17,12 @@ h2{font-size:1.2em;margin:2em 0 .6em;padding-bottom:.3em;border-bottom:2px solid
 h3{font-size:1.02em;margin:1.4em 0 .3em}
 .lead{color:var(--sub);margin:0 0 .5em}
 .note{font-size:.88em;color:var(--sub);background:var(--soft);border-radius:8px;padding:10px 12px}
+.tbl{overflow-x:auto;margin:.6em 0 1em}
+.tbl table{border-collapse:collapse;width:100%;font-size:.92em;font-variant-numeric:tabular-nums}
+.tbl caption{text-align:left;font-weight:700;margin:0 0 .4em}
+.tbl th,.tbl td{border:1px solid var(--line);padding:6px 8px;text-align:right;white-space:nowrap}
+.tbl thead th{background:var(--soft);text-align:center}
+.tbl tbody th{background:var(--soft);text-align:center;font-weight:700}
 .more{display:block;margin:1.8em 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:10px;background:var(--soft);text-decoration:none;font-weight:700}
 .more small{display:block;font-weight:400;color:var(--sub);font-size:.8em}
 .hero{padding:28px 0 8px}
