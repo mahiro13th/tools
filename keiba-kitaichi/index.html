@@ -1,0 +1,110 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>競馬の期待値計算ツール（オッズから確率・損しない勝率）｜まひろつーる</title><meta name="description" content="オッズと自分の予想の確率から、馬券の期待値を計算する無料ツール。オッズだけでも、人気から見た確率と損をしないために必要な勝率が分かります。券種ごとの払戻率と早見表つき。"><link rel="canonical" href="https://mahirotools.com/keiba-kitaichi/"><meta property="og:title" content="競馬の期待値計算ツール（オッズから確率・損しない勝率）｜まひろつーる"><meta property="og:description" content="オッズと自分の予想の確率から、馬券の期待値を計算する無料ツール。オッズだけでも、人気から見た確率と損をしないために必要な勝率が分かります。券種ごとの払戻率と早見表つき。"><meta property="og:url" content="https://mahirotools.com/keiba-kitaichi/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/keiba-kitaichi.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "競馬の期待値計算ツール（オッズから確率・損しない勝率）", "description": "オッズと自分の予想の確率から、馬券の期待値を計算する無料ツール。オッズだけでも、人気から見た確率と損をしないために必要な勝率が分かります。券種ごとの払戻率と早見表つき。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/keiba-kitaichi/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ 競馬 ＞ 競馬の期待値計算</p><h1>競馬の期待値計算ツール（オッズから確率・損しない勝率）</h1><p class="lead">オッズと自分の予想の確率から、馬券の期待値を計算します。オッズだけでも、買っている人全体が見込んでいる確率と、損をしないために必要な確率が分かります。</p>
+<div id="kev-root" class="kev"></div>
+<style>
+.kev{--a:#1f7a4d;--bg:#fff;--line:#d3dbd6;--sub:#5c6660;--bad:#b3261e;color:#1d2420 !important;background:#f5f8f6 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:640px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kev *{box-sizing:border-box}
+.kev-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kev-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kev button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--bg);color:inherit;border-radius:8px;padding:6px 12px;min-height:36px;margin:0;line-height:1.2;box-shadow:none}
+.kev input,.kev select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1d2420;width:100%;min-width:0;min-height:36px}
+.kev-sec{margin:0 0 12px}
+.kev-rows{display:grid;grid-template-columns:1fr 1fr 1.3fr 36px;gap:6px;align-items:center}
+.kev-rows .kev-hd{font-size:.78em;color:var(--sub);font-weight:700}
+.kev-rows button{padding:0}
+.kev-out{font-size:.85em;line-height:1.35;font-variant-numeric:tabular-nums}
+.kev-out b{font-size:1.1em}
+.kev-plus{color:#1f7a4d}
+.kev-minus{color:#b3261e}
+.kev-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px}
+.kev-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kev-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+@media (max-width:420px){.kev{padding:12px}.kev-rows{grid-template-columns:1fr 1fr 1.4fr 32px;gap:4px}}
+</style>
+<script>
+(function(){
+var root=document.getElementById('kev-root');
+if(!root){return;}
+var TYPES=[['単勝',80],['複勝',80],['枠連',77.5],['馬連',77.5],['ワイド',77.5],['馬単',75],['3連複',75],['3連単',72.5],['WIN5',70]];
+var type=0;var rows=[{o:'',p:''},{o:'',p:''},{o:'',p:''}];var outs=[];var sumEl=null;
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，%％倍\s]/g,'');if(t===''){return NaN;}return Number(t);}
+function pc(v){return (Math.round(v*10)/10).toFixed(1)+'%';}
+function upd(){
+var rate=TYPES[type][1];var cntP=0;var plus=[];
+for(var i=0;i<rows.length;i++){var el=outs[i];if(!el){continue;}el.textContent='';
+var o=num(rows[i].o);var p=num(rows[i].p);
+if(isNaN(o)){el.appendChild(document.createTextNode('-'));continue;}
+if(o<1){el.appendChild(h('span',{cls:'kev-minus',text:'1.0倍以上で'}));continue;}
+var imp=rate/o;var be=100/o;
+if(isNaN(p)){el.appendChild(h('div',{text:'オッズの評価 '+pc(imp)}));el.appendChild(h('div',{text:'損しない勝率 '+pc(be)}));continue;}
+if(p<0){el.appendChild(h('span',{cls:'kev-minus',text:'0〜100%で'}));continue;}
+if(p>100){el.appendChild(h('span',{cls:'kev-minus',text:'0〜100%で'}));continue;}
+cntP++;var ev=o*p;var good=ev>=100;if(good){plus.push(i+1);}
+el.appendChild(h('div',null,[document.createTextNode('期待値 '),h('b',{cls:good?'kev-plus':'kev-minus',text:Math.round(ev)+'%'})]));
+el.appendChild(h('div',{text:'損しない勝率 '+pc(be)}));}
+sumEl.textContent='';
+if(cntP===0){sumEl.appendChild(h('div',{cls:'kev-note',text:'オッズを入れると、オッズから見た当たる確率と、損をしないために必要な確率を出します。自分の予想の確率も入れると、期待値（100円あたりの平均の戻り）が分かります。'}));}
+else{sumEl.appendChild(h('div',{cls:'kev-line',text:plus.length>0?('期待値が100%以上（買うほど得をする見込み）なのは '+plus.join('・')+' 行目です。'):'期待値が100%以上の買い目はありません。'}));
+sumEl.appendChild(h('div',{cls:'kev-note',text:'期待値 ＝ オッズ × 自分の予想の確率。100%なら、同じ条件で何度も買ったときに平均でとんとん。予想の確率がずれていれば、結果もずれます。'}));}
+sumEl.appendChild(h('div',{cls:'kev-line',text:TYPES[type][0]+'の払戻率は '+rate+'%。全員の予想の平均どおりなら、期待値は '+rate+'%（100円買うと平均 '+rate+'円戻る）になります。'}));}
+function render(){
+root.textContent='';outs=[];
+root.appendChild(h('div',{cls:'kev-h',text:'競馬の期待値計算'}));
+var sel=h('select',{'aria-label':'券種',onchange:function(e){type=Number(e.target.value);upd();}});
+for(var k=0;k<TYPES.length;k++){var op=h('option',{value:String(k),text:TYPES[k][0]+'（払戻率 '+TYPES[k][1]+'%）'});if(k===type){op.selected=true;}sel.appendChild(op);}
+root.appendChild(h('div',{cls:'kev-sec'},[h('div',{cls:'kev-lb',text:'券種'}),sel]));
+var g=h('div',{cls:'kev-rows'},[h('div',{cls:'kev-hd',text:'オッズ（倍）'}),h('div',{cls:'kev-hd',text:'自分の予想の確率%（任意）'}),h('div',{cls:'kev-hd',text:'結果'}),h('div')]);
+for(var i=0;i<rows.length;i++){(function(i){
+g.appendChild(h('input',{type:'text',inputmode:'decimal',placeholder:'例 8.5',value:rows[i].o,'aria-label':(i+1)+'行目のオッズ',oninput:function(e){rows[i].o=e.target.value;upd();}}));
+g.appendChild(h('input',{type:'text',inputmode:'decimal',placeholder:'例 15',value:rows[i].p,'aria-label':(i+1)+'行目の予想の確率',oninput:function(e){rows[i].p=e.target.value;upd();}}));
+var oe=h('div',{cls:'kev-out',text:'-'});outs.push(oe);g.appendChild(oe);
+g.appendChild(h('button',{type:'button',text:'×','aria-label':(i+1)+'行目を削除',onclick:function(){if(rows.length>1){rows.splice(i,1);}else{rows[0]={o:'',p:''};}render();}}));})(i);}
+root.appendChild(h('div',{cls:'kev-sec'},[g]));
+root.appendChild(h('div',{cls:'kev-sec'},[h('button',{type:'button',text:'＋ 買い目を追加',onclick:function(){if(rows.length<18){rows.push({o:'',p:''});}render();}})]));
+sumEl=h('div',{cls:'kev-res'});root.appendChild(sumEl);
+root.appendChild(h('div',{cls:'kev-note',text:'※「オッズの評価」は、払戻率 ÷ オッズで出した、買っている人全体が見込んでいるおおよその確率です。複勝・ワイドはオッズに幅があり、払戻の決まり方も違うので、目安として見てください。払戻率はJRAの券種ごとの値です。'}));
+upd();}
+render();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>券種を選ぶ（払戻率が切り替わる）</li>
+<li>買い目のオッズを入れる。オッズから見た確率と、損をしないために必要な確率（100 ÷ オッズ）が出る</li>
+<li>自分の予想で「この馬が勝つ確率は何%か」を入れると、期待値が出る。100%以上なら、長い目で見て得をする見込みの買い目</li>
+</ol>
+<h2>オッズと「損しない勝率」の早見表</h2>
+<div class="tbl"><table>
+<thead><tr><th>オッズ</th><th>損しない勝率</th><th>単勝の人気から見た確率</th></tr></thead>
+<tbody>
+<tr><th>1.5倍</th><td>66.7%</td><td>53.3%</td></tr>
+<tr><th>2.0倍</th><td>50.0%</td><td>40.0%</td></tr>
+<tr><th>3.0倍</th><td>33.3%</td><td>26.7%</td></tr>
+<tr><th>5.0倍</th><td>20.0%</td><td>16.0%</td></tr>
+<tr><th>10倍</th><td>10.0%</td><td>8.0%</td></tr>
+<tr><th>20倍</th><td>5.0%</td><td>4.0%</td></tr>
+<tr><th>50倍</th><td>2.0%</td><td>1.6%</td></tr>
+<tr><th>100倍</th><td>1.0%</td><td>0.8%</td></tr>
+</tbody>
+</table></div>
+<p class="note">「単勝の人気から見た確率」は、単勝の払戻率80%をオッズで割ったおおよその値です。</p>
+<h2>券種ごとの払戻率（JRA）</h2>
+<div class="tbl"><table>
+<thead><tr><th>券種</th><th>払戻率</th></tr></thead>
+<tbody>
+<tr><th>単勝・複勝</th><td>80%</td></tr>
+<tr><th>枠連・馬連・ワイド</th><td>77.5%</td></tr>
+<tr><th>馬単・3連複</th><td>75%</td></tr>
+<tr><th>3連単</th><td>72.5%</td></tr>
+<tr><th>WIN5</th><td>70%</td></tr>
+</tbody>
+</table></div>
+<h2>よくある質問</h2>
+<h3>期待値はどう計算しますか？</h3>
+<p>期待値 ＝ オッズ × 当たる確率 です。オッズ8.5倍の馬が15%で勝つと考えるなら、8.5 × 15% ＝ 127.5%。100円を何度も買うと、平均で約128円戻る計算になります。</p>
+<h3>期待値が100%を超えれば必ず勝てますか？</h3>
+<p>いいえ。期待値は、同じ条件で何度も買ったときの平均です。1回ごとの結果はばらつきますし、入れた確率が実際とずれていれば、期待値もずれます。予想の確率は控えめに入れるのがおすすめです。</p>
+<h3>「損しない勝率」を全部の馬で足すと、100%を超えるのはなぜですか？</h3>
+<p>オッズは、売上から払戻率の分を差し引いてから決まるためです。単勝なら、全馬の「損しない勝率」を足すとおよそ125%になります。「単勝の人気から見た確率」（払戻率 ÷ オッズ）は、その分を直した値なので、全馬を足すとおよそ100%になります。</p>
+<section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>：複数の買い目をまとめたオッズとトリガミを確かめる</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>：実際の回収率を記録して、期待値と比べる</li></ul></section><a class="more" href="https://kuromemo.blog.jp/archives/cat_428911.html">くろめも：競馬のレース結果と払戻 →<small>計算の考え方や、くわしい例はブログで紹介しています</small></a><section class="related"><h2>ほかのツール</h2><ul><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../keiba-win5/">WIN5の点数・金額計算</a>（競馬）</li><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>（ゲーム）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の払戻・排出率・試合日時は、公式の情報で確かめてください。</p><p>© 2026 まひろつーる</p></div></footer></body></html>
