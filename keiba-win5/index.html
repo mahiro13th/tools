@@ -1,0 +1,118 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WIN5の点数計算ツール（予算から組み合わせ・早見表つき）｜まひろつーる</title><meta name="description" content="WIN5の点数と金額を、5レースで選ぶ頭数を入れるだけで計算する無料ツール。予算から収まる頭数の組み合わせを逆算でき、点数と金額の早見表も載せています。"><link rel="canonical" href="https://mahirotools.com/keiba-win5/"><meta property="og:title" content="WIN5の点数計算ツール（予算から組み合わせ・早見表つき）｜まひろつーる"><meta property="og:description" content="WIN5の点数と金額を、5レースで選ぶ頭数を入れるだけで計算する無料ツール。予算から収まる頭数の組み合わせを逆算でき、点数と金額の早見表も載せています。"><meta property="og:url" content="https://mahirotools.com/keiba-win5/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/keiba-win5.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "WIN5の点数計算ツール（予算から組み合わせ・早見表つき）", "description": "WIN5の点数と金額を、5レースで選ぶ頭数を入れるだけで計算する無料ツール。予算から収まる頭数の組み合わせを逆算でき、点数と金額の早見表も載せています。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/keiba-win5/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ 競馬 ＞ WIN5の点数・金額計算</p><h1>WIN5の点数計算ツール（予算から組み合わせ・早見表つき）</h1><p class="lead">WIN5の5レースで選ぶ頭数を入れるだけで、点数と金額を計算します。予算から、収まる頭数の組み合わせを逆算することもできます。点数と金額の早見表も下にあります。</p>
+<div id="kw5-root" class="kw5"></div>
+<style>
+.kw5{--a:#1f7a4d;--bg:#fff;--line:#d3dbd6;--sub:#5c6660;--bad:#b3261e;color:#1d2420 !important;background:#f5f8f6 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:640px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kw5 *{box-sizing:border-box}
+.kw5-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kw5-h2{font-weight:700;font-size:1em;margin:18px 0 8px;padding-top:12px;border-top:1px dashed var(--line)}
+.kw5-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kw5 button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--bg);color:inherit;border-radius:8px;padding:0;min-height:36px;min-width:36px;margin:0;line-height:1;box-shadow:none}
+.kw5 input{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1d2420;width:100%;min-width:0;min-height:36px;text-align:center}
+.kw5-races{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.kw5-race{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px;text-align:center}
+.kw5-race .kw5-lb{margin:0 0 6px}
+.kw5-pm{display:grid;grid-template-columns:1fr;gap:4px}
+.kw5-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:end}
+.kw5-grid input{text-align:left}
+.kw5-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px}
+.kw5-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kw5-big div{font-size:.8em;color:var(--sub)}
+.kw5-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kw5-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kw5-list{margin:6px 0 0;padding-left:1.2em;font-size:.92em;font-variant-numeric:tabular-nums}
+.kw5-bar{margin-top:10px}
+.kw5-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kw5-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kw5{padding:12px}.kw5-big b{font-size:1.2em}.kw5-races{gap:4px}.kw5-race{padding:4px}}
+</style>
+<script>
+(function(){
+var root=document.getElementById('kw5-root');
+if(!root){return;}
+var cnt=['1','1','1','1','1'];var budget='';var resEl=null;var budEl=null;var inputs=[];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}return Number(t);}
+function fmtN(v){return Math.round(v).toLocaleString('ja-JP');}
+function okN(v){if(isNaN(v)){return false;}if(v<1){return false;}if(v>18){return false;}return Math.floor(v)===v;}
+function renderRes(){
+resEl.textContent='';var p=1;var bad=false;var parts=[];
+for(var i=0;i<5;i++){var v=num(cnt[i]);if(okN(v)){p*=v;parts.push(v);}else{bad=true;}}
+if(bad){resEl.appendChild(h('div',{cls:'kw5-err',text:'各レースの頭数は1〜18の整数で入れてください。'}));return;}
+resEl.appendChild(h('div',{cls:'kw5-big'},[h('div',null,[document.createTextNode('点数'),h('b',{text:fmtN(p)+'点'})]),h('div',null,[document.createTextNode('金額（1点100円）'),h('b',{text:fmtN(p*100)+'円'})])]));
+resEl.appendChild(h('div',{cls:'kw5-line',text:'計算：'+parts.join('×')+' ＝ '+fmtN(p)+'点'}));}
+function pats(maxP){var out=[];
+function rec(k,maxv,prod,arr){if(k===5){out.push({p:prod,a:arr.slice()});return;}for(var v=maxv;v>=1;v--){if(prod*v<=maxP){arr.push(v);rec(k+1,v,prod*v,arr);arr.pop();}}}
+rec(0,18,1,[]);out.sort(function(x,y){if(y.p!==x.p){return y.p-x.p;}return (Math.max.apply(null,x.a)-Math.min.apply(null,x.a))-(Math.max.apply(null,y.a)-Math.min.apply(null,y.a));});return out;}
+function renderBud(){
+budEl.textContent='';var b=num(budget);
+if(isNaN(b)){budEl.appendChild(h('div',{cls:'kw5-note',text:'予算を入れると、その金額に収まる頭数の組み合わせを、予算に近い順に出します。'}));return;}
+var maxP=Math.floor(b/100);if(maxP<1){budEl.appendChild(h('div',{cls:'kw5-err',text:'予算は100円以上にしてください。'}));return;}
+if(maxP>200000){budEl.appendChild(h('div',{cls:'kw5-err',text:'予算が大きすぎます（2,000万円まで）。'}));return;}
+var ps=pats(maxP);var seen={};var list=h('ol',{cls:'kw5-list'});var n=0;
+for(var i=0;i<ps.length;i++){if(n>=8){break;}var key=ps[i].p;if(seen[key]){if(seen[key]>=2){continue;}}seen[key]=(seen[key]||0)+1;
+list.appendChild(h('li',{text:ps[i].a.join('・')+'頭 → '+fmtN(ps[i].p)+'点（'+fmtN(ps[i].p*100)+'円）'}));n++;}
+budEl.appendChild(h('div',{cls:'kw5-line',text:'予算 '+fmtN(b)+'円 ＝ 最大 '+fmtN(maxP)+'点。収まる組み合わせ（多い順）：'}));
+budEl.appendChild(list);
+var top=ps[0];budEl.appendChild(h('div',{cls:'kw5-bar'},[h('button',{type:'button',text:'いちばん上の組み合わせを上の5レースに入れる',style:'padding:6px 12px',onclick:function(){for(var k=0;k<5;k++){cnt[k]=String(top.a[k]);inputs[k].value=cnt[k];}renderRes();}})]));
+budEl.appendChild(h('div',{cls:'kw5-note',text:'頭数の並びはレースの順番ではありません。自信のあるレースを少なく、荒れそうなレースを多くするなど、好きな順に当てはめてください。'}));}
+function render(){
+root.textContent='';inputs=[];
+root.appendChild(h('div',{cls:'kw5-h',text:'WIN5の点数・金額計算'}));
+var g=h('div',{cls:'kw5-races'});
+for(var i=0;i<5;i++){(function(i){
+var inp=h('input',{type:'text',inputmode:'numeric',value:cnt[i],'aria-label':(i+1)+'レース目に選ぶ頭数',oninput:function(e){cnt[i]=e.target.value;renderRes();}});inputs.push(inp);
+function step(d){var v=num(cnt[i]);if(isNaN(v)){v=1;}v=Math.min(18,Math.max(1,Math.floor(v)+d));cnt[i]=String(v);inp.value=cnt[i];renderRes();}
+g.appendChild(h('div',{cls:'kw5-race'},[h('div',{cls:'kw5-lb',text:(i+1)+'つ目'}),h('div',{cls:'kw5-pm'},[h('button',{type:'button',text:'＋','aria-label':(i+1)+'レース目を1頭増やす',onclick:function(){step(1);}}),inp,h('button',{type:'button',text:'－','aria-label':(i+1)+'レース目を1頭減らす',onclick:function(){step(-1);}})])]));})(i);}
+root.appendChild(h('div',{cls:'kw5-lb',text:'各レースで選ぶ頭数'}));
+root.appendChild(g);
+resEl=h('div',{cls:'kw5-res'});root.appendChild(resEl);
+root.appendChild(h('div',{cls:'kw5-h2',text:'予算から頭数の組み合わせを出す'}));
+root.appendChild(h('div',{cls:'kw5-grid'},[h('div',null,[h('div',{cls:'kw5-lb',text:'予算（円）'}),h('input',{type:'text',inputmode:'numeric',placeholder:'例 10000',value:budget,'aria-label':'予算',oninput:function(e){budget=e.target.value;renderBud();}})])]));
+budEl=h('div',{cls:'kw5-res'});root.appendChild(budEl);
+root.appendChild(h('div',{cls:'kw5-note',text:'※WIN5は対象の5レースすべての1着を当てる馬券で、1点100円です。点数は各レースで選んだ頭数のかけ算になります。発売の条件や対象レースは、JRAの案内で確かめてください。'}));
+renderRes();renderBud();}
+render();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>5つのレースそれぞれで、何頭を選ぶかを「＋」「－」か数字で入れる</li>
+<li>点数（頭数のかけ算）と、金額（1点100円）がすぐに出る</li>
+<li>予算が決まっているときは「予算から頭数の組み合わせを出す」に金額を入れる。予算に近い組み合わせから順に出る</li>
+</ol>
+<h2>WIN5の点数早見表</h2>
+<div class="tbl"><table>
+<caption>全レース同じ頭数を選んだとき</caption>
+<thead><tr><th>各レース</th><th>点数</th><th>金額</th></tr></thead>
+<tbody>
+<tr><th>1頭ずつ</th><td>1点</td><td>100円</td></tr>
+<tr><th>2頭ずつ</th><td>32点</td><td>3,200円</td></tr>
+<tr><th>3頭ずつ</th><td>243点</td><td>24,300円</td></tr>
+<tr><th>4頭ずつ</th><td>1,024点</td><td>102,400円</td></tr>
+<tr><th>5頭ずつ</th><td>3,125点</td><td>312,500円</td></tr>
+</tbody>
+</table></div>
+<div class="tbl"><table>
+<caption>予算ちょうどになる頭数の例</caption>
+<thead><tr><th>予算</th><th>点数</th><th>頭数の例</th></tr></thead>
+<tbody>
+<tr><th>1,000円</th><td>10点</td><td>5・2・1・1・1</td></tr>
+<tr><th>3,000円</th><td>30点</td><td>5・3・2・1・1</td></tr>
+<tr><th>5,000円</th><td>50点</td><td>5・5・2・1・1</td></tr>
+<tr><th>10,000円</th><td>100点</td><td>5・5・2・2・1</td></tr>
+<tr><th>20,000円</th><td>200点</td><td>5・5・2・2・2</td></tr>
+<tr><th>30,000円</th><td>300点</td><td>5・5・3・2・2</td></tr>
+<tr><th>50,000円</th><td>500点</td><td>5・5・5・2・2</td></tr>
+<tr><th>100,000円</th><td>1,000点</td><td>5・5・5・4・2</td></tr>
+</tbody>
+</table></div>
+<p class="note">頭数の並びはレースの順番ではありません。どのレースに何頭を当てるかは自由です。</p>
+<h2>よくある質問</h2>
+<h3>点数はどう計算しますか？</h3>
+<p>5つのレースで選んだ頭数をかけ算します。たとえば 3頭・2頭・1頭・4頭・2頭なら、3×2×1×4×2＝48点で4,800円です。</p>
+<h3>1頭を2頭に増やすと、どれくらい増えますか？</h3>
+<p>そのレースの頭数が2倍になるので、点数も2倍になります。2頭を3頭にすると1.5倍です。予算が限られているときは、自信のあるレースを1頭にしぼると点数を大きく減らせます。</p>
+<h3>当たったときの払戻は？</h3>
+<p>WIN5は配当が大きく変わる馬券です。決まった配当が分かったら、<a href="../keiba-haitou/">競馬の払い戻し計算</a>で払戻金や税金の目安を確かめられます。</p>
+<section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>：ほかの馬券の点数と金額を出す</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>：当たったときの払戻と税金の目安を出す</li></ul></section><a class="more" href="https://kuromemo.blog.jp/archives/cat_428911.html">くろめも：競馬のレース結果と払戻 →<small>計算の考え方や、くわしい例はブログで紹介しています</small></a><section class="related"><h2>ほかのツール</h2><ul><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>（ゲーム）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の払戻・排出率・試合日時は、公式の情報で確かめてください。</p><p>© 2026 まひろつーる</p></div></footer></body></html>
