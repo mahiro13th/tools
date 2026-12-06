@@ -1,0 +1,118 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>スタミナ回復時間計算ツール（全回復の時刻が分かる）｜まひろつーる</title><meta name="description" content="今のスタミナと上限、1回復の分数を入れるだけで、全回復する時刻を曜日付きで計算する無料ツール。目標の数まで回復する時刻や、寝ている間に上限からあふれる分も分かります。AP・行動力など、時間で回復するものに使えます。"><link rel="canonical" href="https://mahirotools.com/stamina-kaifuku/"><meta property="og:title" content="スタミナ回復時間計算ツール（全回復の時刻が分かる）｜まひろつーる"><meta property="og:description" content="今のスタミナと上限、1回復の分数を入れるだけで、全回復する時刻を曜日付きで計算する無料ツール。目標の数まで回復する時刻や、寝ている間に上限からあふれる分も分かります。AP・行動力など、時間で回復するものに使えます。"><meta property="og:url" content="https://mahirotools.com/stamina-kaifuku/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/stamina-kaifuku.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "スタミナ回復時間計算ツール（全回復の時刻が分かる）", "description": "今のスタミナと上限、1回復の分数を入れるだけで、全回復する時刻を曜日付きで計算する無料ツール。目標の数まで回復する時刻や、寝ている間に上限からあふれる分も分かります。AP・行動力など、時間で回復するものに使えます。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/stamina-kaifuku/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ ゲーム ＞ スタミナ回復時間計算</p><h1>スタミナ回復時間計算ツール（全回復の時刻が分かる）</h1><p class="lead">今のスタミナと上限、1回復にかかる分数を入れるだけで、全回復する時刻を曜日付きで計算します。目標の数まで回復する時刻や、寝ている間に上限からあふれる分も分かります。</p>
+<div id="kst-root" class="kst"></div>
+<style>
+.kst{--a:#0f6e6a;--bg:#fff;--line:#cfe0de;--sub:#56676a;--bad:#b3261e;color:#1b2526 !important;background:#f3f8f8 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:640px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kst *{box-sizing:border-box}
+.kst-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kst-h2{font-weight:700;font-size:1em;margin:18px 0 8px;padding-top:12px;border-top:1px dashed var(--line)}
+.kst-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kst input{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2526;width:100%;min-width:0;min-height:36px}
+.kst-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:end}
+.kst-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px}
+.kst-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kst-big div{font-size:.8em;color:var(--sub)}
+.kst-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kst-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kst-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kst-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kst-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kst{padding:12px}.kst-big b{font-size:1.2em}}
+</style>
+<script>
+(function(){
+var root=document.getElementById('kst-root');
+if(!root){return;}
+var st={iv:'5',max:'',now:'',next:'',goal:'',at:''};
+var fullEl=null;var goalEl=null;var atEl=null;var base=new Date();
+var WD=['日','月','火','水','木','金','土'];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，\s]/g,'');if(t===''){return NaN;}return Number(t);}
+function pad(n){return (n<10?'0':'')+n;}
+function fmtN(v){return Math.floor(v).toLocaleString('ja-JP');}
+function when(d0){var d=new Date(d0.getTime());if(d.getSeconds()*1000+d.getMilliseconds()>0){d.setSeconds(0,0);d.setMinutes(d.getMinutes()+1);}else{d.setMilliseconds(0);}var t0=new Date(base.getTime());t0.setHours(0,0,0,0);var t1=new Date(d.getTime());t1.setHours(0,0,0,0);var dd=Math.round((t1.getTime()-t0.getTime())/86400000);var lab=dd===0?'今日 ':(dd===1?'明日 ':(dd===2?'あさって ':''));return lab+(d.getMonth()+1)+'月'+d.getDate()+'日（'+WD[d.getDay()]+'）'+d.getHours()+':'+pad(d.getMinutes());}
+function dur(sec){sec=Math.max(0,Math.ceil(sec/60));var d=Math.floor(sec/1440);var hh=Math.floor((sec%1440)/60);var mm=sec%60;var s='';if(d>0){s+=d+'日';}if(hh>0){s+=hh+'時間';}if(mm>0){s+=mm+'分';}return s===''?'0分':s;}
+function nextSec(){var t=String(st.next).replace(/[：]/g,':').replace(/\s/g,'');if(t===''){return null;}var m=/^(\d+):(\d{1,2})$/.exec(t);if(m){return Number(m[1])*60+Number(m[2]);}var v=num(t);if(isNaN(v)){return NaN;}return v*60;}
+function base3(){var iv=num(st.iv);var mx=num(st.max);var nw=num(st.now);return {iv:iv,mx:mx,nw:nw};}
+function check(el,b){
+if(isNaN(b.iv)){el.appendChild(h('div',{cls:'kst-err',text:'1回復にかかる分数を入れてください。'}));return false;}
+if(b.iv<=0){el.appendChild(h('div',{cls:'kst-err',text:'1回復にかかる分数は0より大きい数にしてください。'}));return false;}
+if(isNaN(b.nw)){el.appendChild(h('div',{cls:'kst-note',text:'今のスタミナと上限を入れると、全回復の時刻を計算します。'}));return false;}
+var ns=nextSec();if(ns!==null){if(isNaN(ns)){el.appendChild(h('div',{cls:'kst-err',text:'「次の回復まで」は 2:30（分:秒）か、分の数字で入れてください。'}));return false;}if(ns>b.iv*60){el.appendChild(h('div',{cls:'kst-err',text:'「次の回復まで」が1回復の時間より長くなっています。'}));return false;}}
+return true;}
+function secFor(need,b){if(need<=0){return 0;}var ns=nextSec();var step=b.iv*60;if(ns===null){return need*step;}return ns+(need-1)*step;}
+function renderFull(){
+fullEl.textContent='';var b=base3();if(!check(fullEl,b)){return;}
+if(isNaN(b.mx)){fullEl.appendChild(h('div',{cls:'kst-note',text:'スタミナの上限を入れると、全回復の時刻を計算します。'}));return;}
+var need=b.mx-b.nw;
+if(need<=0){fullEl.appendChild(h('div',{cls:'kst-big'},[h('div',null,[document.createTextNode('全回復まで'),h('b',{text:'もう満タンです'})])]));fullEl.appendChild(h('div',{cls:'kst-note',text:'上限以上のときは、自然回復が止まっていることが多いです。早めに使うと無駄が出ません。'}));return;}
+need=Math.ceil(need);var sec=secFor(need,b);var d=new Date(base.getTime()+sec*1000);
+fullEl.appendChild(h('div',{cls:'kst-big'},[h('div',null,[document.createTextNode('全回復の時刻'),h('b',{text:when(d)})]),h('div',null,[document.createTextNode('全回復まで'),h('b',{text:dur(sec)})])]));
+fullEl.appendChild(h('div',{cls:'kst-line',text:'あと '+fmtN(need)+' 回復（1回復 '+b.iv+'分）。1日で回復する量は '+fmtN(1440/b.iv)+'、0から満タンまでは '+dur(b.mx*b.iv*60)+'です。'}));
+if(nextSec()===null){fullEl.appendChild(h('div',{cls:'kst-note',text:'「次の回復まで」を入れないときは、今ちょうど1つ回復したところとして計算します（実際は最大で'+b.iv+'分早く満タンになります）。'}));}}
+function renderGoal(){
+goalEl.textContent='';var g=num(st.goal);
+if(isNaN(g)){goalEl.appendChild(h('div',{cls:'kst-note',text:'目標の数を入れると、その数まで回復する時刻を出します。'}));return;}
+var b=base3();if(!check(goalEl,b)){return;}
+if(!isNaN(b.mx)){if(g>b.mx){goalEl.appendChild(h('div',{cls:'kst-err',text:'上限より多い数は、自然回復では貯まりません。'}));return;}}
+var need=Math.ceil(g-b.nw);if(need<=0){goalEl.appendChild(h('div',{cls:'kst-big'},[h('div',null,[document.createTextNode(fmtN(g)+'まで'),h('b',{text:'もう届いています'})])]));return;}
+var sec=secFor(need,b);var d=new Date(base.getTime()+sec*1000);
+goalEl.appendChild(h('div',{cls:'kst-big'},[h('div',null,[document.createTextNode(fmtN(g)+'になる時刻'),h('b',{text:when(d)})]),h('div',null,[document.createTextNode('それまで'),h('b',{text:dur(sec)})])]));}
+function renderAt(){
+atEl.textContent='';var m=/^(\d{1,2}):(\d{2})/.exec(st.at);
+if(!m){atEl.appendChild(h('div',{cls:'kst-note',text:'次にゲームを開く時刻（例：明日の朝7時）を選ぶと、そのときのスタミナと、上限からあふれる分を出します。'}));return;}
+var b=base3();if(!check(atEl,b)){return;}
+var d=new Date(base.getTime());d.setHours(Number(m[1]),Number(m[2]),0,0);if(d.getTime()<=base.getTime()){d.setDate(d.getDate()+1);}
+var e=(d.getTime()-base.getTime())/1000;var ns=nextSec();var step=b.iv*60;var got=0;
+if(ns===null){got=Math.floor(e/step);}else{got=e<ns?0:1+Math.floor((e-ns)/step);}
+var val=b.nw+got;var over=0;
+if(!isNaN(b.mx)){if(b.nw>=b.mx){val=b.nw;over=got;}else if(val>b.mx){over=val-b.mx;val=b.mx;}}
+atEl.appendChild(h('div',{cls:'kst-big'},[h('div',null,[document.createTextNode(when(d)+' のスタミナ'),h('b',{text:fmtN(val)+(isNaN(b.mx)?'':' / '+fmtN(b.mx))})]),h('div',null,[document.createTextNode('あふれる分'),h('b',{text:isNaN(b.mx)?'-':fmtN(over)})])]));
+if(over>0){var lim=secFor(Math.ceil(b.mx-b.nw),b);if(b.nw<b.mx){atEl.appendChild(h('div',{cls:'kst-warn',text:'このままだと '+fmtN(over)+' 回復分がむだになります。満タンになる '+when(new Date(base.getTime()+lim*1000))+' までに一度使うと、あふれません。'}));}else{atEl.appendChild(h('div',{cls:'kst-warn',text:'今が上限以上なので、この間の回復（'+fmtN(over)+'）はむだになります。先に使っておくのがおすすめです。'}));}}
+else if(isNaN(b.mx)){atEl.appendChild(h('div',{cls:'kst-note',text:'上限を入れると、あふれる分も出します。'}));}}
+function upd(){base=new Date();renderFull();renderGoal();renderAt();}
+function field(key,label,ph,type,mode){var inp=h('input',{type:type||'text',placeholder:ph||'',value:st[key],'aria-label':label,oninput:function(e){st[key]=e.target.value;upd();}});if(mode){inp.setAttribute('inputmode',mode);}return h('div',null,[h('div',{cls:'kst-lb',text:label}),inp]);}
+function render(){
+root.textContent='';
+root.appendChild(h('div',{cls:'kst-h',text:'スタミナ回復時間計算'}));
+root.appendChild(h('div',{cls:'kst-grid'},[field('now','今のスタミナ','例 35','text','numeric'),field('max','スタミナの上限','例 180','text','numeric'),field('iv','1回復にかかる分数','例 5','text','decimal'),field('next','次の回復まで（任意）','例 2:30','text','')]));
+fullEl=h('div',{cls:'kst-res'});root.appendChild(fullEl);
+root.appendChild(h('div',{cls:'kst-h2',text:'目標の数まで回復する時刻'}));
+root.appendChild(h('div',{cls:'kst-grid'},[field('goal','目標のスタミナ','例 120','text','numeric')]));
+goalEl=h('div',{cls:'kst-res'});root.appendChild(goalEl);
+root.appendChild(h('div',{cls:'kst-h2',text:'次に開く時刻のスタミナ（寝る前に）'}));
+root.appendChild(h('div',{cls:'kst-grid'},[field('at','次に開く時刻','','time','')]));
+atEl=h('div',{cls:'kst-res'});root.appendChild(atEl);
+root.appendChild(h('div',{cls:'kst-note',text:'※時刻は、このページを操作した時点からの計算です。1回復にかかる時間はゲームによって違います（3分・5分・6分など）。ゲーム内の表示で確かめてください。'}));
+upd();}
+render();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>今のスタミナ、上限、1回復にかかる分数（ゲームの説明やヘルプに書いてあります）を入れる</li>
+<li>ゲームの画面に「次の回復まで 2:30」のような表示があれば、それも入れると、時刻が分単位で正確になる</li>
+<li>クエストに必要な数があれば「目標のスタミナ」に、寝る前なら「次に開く時刻」に入れる</li>
+</ol>
+<p>ゲーム名は問わないので、スタミナ・AP・行動力・体力など、時間で1つずつ回復するものなら何でも使えます。</p>
+<h2>1回復の時間ごとの早見表</h2>
+<div class="tbl"><table>
+<thead><tr><th>1回復</th><th>1時間で</th><th>1日で</th><th>100回復するまで</th></tr></thead>
+<tbody>
+<tr><th>3分</th><td>20</td><td>480</td><td>5時間</td></tr>
+<tr><th>4分</th><td>15</td><td>360</td><td>6時間40分</td></tr>
+<tr><th>5分</th><td>12</td><td>288</td><td>8時間20分</td></tr>
+<tr><th>6分</th><td>10</td><td>240</td><td>10時間</td></tr>
+<tr><th>8分</th><td>7.5</td><td>180</td><td>13時間20分</td></tr>
+<tr><th>10分</th><td>6</td><td>144</td><td>16時間40分</td></tr>
+</tbody>
+</table></div>
+<p class="note">7〜8時間寝るなら、1回復5分のゲームで約84〜96回復します。上限までの残りがそれより少ないと、寝ている間にあふれます。</p>
+<h2>よくある質問</h2>
+<h3>「次の回復まで」は入れなくてもいいですか？</h3>
+<p>入れなくても計算できます。そのときは「今ちょうど1つ回復したところ」として計算するので、実際より最大で1回復分（5分のゲームなら5分）遅い時刻が出ます。遅めに出るので、あふれる心配はありません。</p>
+<h3>上限を超えて持っているときは？</h3>
+<p>アイテムやレベルアップで上限を超えているときは、多くのゲームで自然回復が止まります。このツールも、上限を下回るまでは回復しない前提で計算します。</p>
+<h3>回復アイテムを使ったときは？</h3>
+<p>使ったあとのスタミナを「今のスタミナ」に入れ直してください。時刻は、入力したときの時刻から計算し直します。</p>
+<section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>：ガチャ用のジュエル（石）が期限までに貯まるか見る</li><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>：回せる回数で出る確率を見る</li></ul></section><a class="more" href="https://whitechatnoir680yen.blog.jp/">白猫ニュースノート：ゲームの最新情報 →<small>計算の考え方や、くわしい例はブログで紹介しています</small></a><section class="related"><h2>ほかのツール</h2><ul><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の払戻・排出率・試合日時は、公式の情報で確かめてください。</p><p>© 2026 まひろつーる</p></div></footer></body></html>
