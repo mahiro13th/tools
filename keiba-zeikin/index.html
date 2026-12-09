@@ -1,0 +1,133 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>競馬の税金計算ツール（いくらから確定申告？税額の早見表つき）｜まひろつーる</title><meta name="description" content="競馬の払戻にかかる税金（所得税・住民税）の目安と、確定申告が必要かどうかを計算する無料ツール。1年間の払戻と当たり馬券の購入額を入れるだけ。会社員は90万円までが申告不要の目安など、払戻ごとの税額の早見表つき。"><link rel="canonical" href="https://mahirotools.com/keiba-zeikin/"><meta property="og:title" content="競馬の税金計算ツール（いくらから確定申告？税額の早見表つき）｜まひろつーる"><meta property="og:description" content="競馬の払戻にかかる税金（所得税・住民税）の目安と、確定申告が必要かどうかを計算する無料ツール。1年間の払戻と当たり馬券の購入額を入れるだけ。会社員は90万円までが申告不要の目安など、払戻ごとの税額の早見表つき。"><meta property="og:url" content="https://mahirotools.com/keiba-zeikin/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/keiba-zeikin.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "競馬の税金計算ツール（いくらから確定申告？税額の早見表つき）", "description": "競馬の払戻にかかる税金（所得税・住民税）の目安と、確定申告が必要かどうかを計算する無料ツール。1年間の払戻と当たり馬券の購入額を入れるだけ。会社員は90万円までが申告不要の目安など、払戻ごとの税額の早見表つき。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/keiba-zeikin/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ 競馬 ＞ 競馬の税金計算</p><h1>競馬の税金計算ツール（いくらから確定申告？税額の早見表つき）</h1><p class="lead">競馬の払戻にかかる税金（所得税と住民税）の目安と、確定申告が必要かどうかを計算します。1年間の払戻の合計と、当たり馬券の購入額を入れるだけです。会社員・年金を受け取っている人・自営業の人に分けて判定します。</p>
+<div id="kzei-root" class="kzei"></div>
+<style>
+.kzei{--a:#1f5f99;--bg:#fff;--line:#d3dfea;--sub:#56616b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2229 !important;background:#f4f8fb !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:640px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kzei *{box-sizing:border-box}
+.kzei-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kzei-h2{font-weight:700;font-size:1em;margin:18px 0 8px;padding-top:12px;border-top:1px dashed var(--line)}
+.kzei-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kzei input,.kzei select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2229;width:100%;min-width:0;min-height:36px}
+.kzei input{text-align:right}
+.kzei-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kzei-full{grid-column:1 / -1}
+.kzei-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px}
+.kzei-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kzei-big div{font-size:.8em;color:var(--sub)}
+.kzei-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kzei-big b.ok{color:var(--ok)}
+.kzei-big b.ng{color:var(--bad)}
+.kzei-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kzei-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kzei-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kzei-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kzei{padding:12px}.kzei-big b{font-size:1.2em}}
+</style>
+<script>
+(function(){
+var root=document.getElementById('kzei-root');
+if(!root){return;}
+var st={pay:'',cost:'',other:'',who:'kaisha',side:'',rate:'10',taxable:''};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function opt0(v,def){return String(v).trim()===''?def:num(v);}
+function render(){
+res.textContent='';
+var p=num(st.pay);
+if(isNaN(p)){res.appendChild(h('div',{cls:String(st.pay).trim()===''?'kzei-note':'kzei-err',text:String(st.pay).trim()===''?'1年間（1月〜12月）の払戻の合計を入れると、税金の目安を計算します。':'払戻の合計は数字で入れてください（「100万」のような書き方もできます）。'}));return;}
+var c=opt0(st.cost,0);var o=opt0(st.other,0);var sd=opt0(st.side,0);
+if(isNaN(c)||isNaN(o)||isNaN(sd)||p<0||c<0||o<0||sd<0){res.appendChild(h('div',{cls:'kzei-err',text:'金額は0以上の数字で入れてください（「100万」のような書き方もできます）。'}));return;}
+var gross=p+o-c;var ded=Math.min(500000,Math.max(0,gross));var ichiji=Math.max(0,gross-ded);var half=Math.floor(ichiji/2);
+var T=String(st.taxable).trim()===''?null:num(st.taxable);
+if(T!==null){if(isNaN(T)||T<0){res.appendChild(h('div',{cls:'kzei-err',text:'課税所得は0以上の数字で入れてください。'}));return;}}
+var r=Number(st.rate)/100;
+var inc=T===null?Math.floor(half*r):itax(T+half)-itax(T);
+var free=st.who!=='jiei'?(half+sd<=200000):false;
+var shotoku=free?0:Math.floor(inc*1.021);var jumin=Math.floor(half*0.10);var total=shotoku+jumin;
+var need='';var cls='';
+if(ichiji===0){need='いりません（一時所得0円）';cls='ok';}
+else if(st.who==='jiei'){need='必要です（確定申告に含めます）';cls='ng';}
+else if(half+sd<=200000){need='所得税はいらない見込み';cls='ok';}
+else{need='必要です';cls='ng';}
+res.appendChild(h('div',{cls:'kzei-big'},[
+h('div',null,[document.createTextNode('税金の目安（所得税＋住民税）'),h('b',{text:yen(total)})]),
+h('div',null,[document.createTextNode('確定申告'),h('b',{cls:cls,text:need})])]));
+res.appendChild(h('div',{cls:'kzei-line',text:'一時所得 '+yen(ichiji)+'（払戻 '+yen(p)+(o>0?' ＋ ほかの一時所得 '+yen(o):'')+' － 当たり馬券の購入額 '+yen(c)+' － 特別控除 '+yen(ded)+'）'}));
+res.appendChild(h('div',{cls:'kzei-line',text:'ほかの所得と合算する額は、その2分の1の '+yen(half)+'。'}));
+if(half>0){res.appendChild(h('div',{cls:'kzei-line',text:free?'所得税 0円（申告がいらないため）、住民税 '+yen(jumin)+'。':'所得税（復興特別所得税を含む）'+yen(shotoku)+'、住民税 '+yen(jumin)+'。'+(T===null?'所得税は税率'+st.rate+'%で計算。':'課税所得 '+yen(T)+' に上乗せして計算。')}));}
+if(ichiji>0){
+if(st.who==='jiei'){res.appendChild(h('div',{cls:'kzei-warn',text:'確定申告をする人は、金額にかかわらず、一時所得の2分の1をほかの所得に足して申告します。'}));}
+else if(half+sd<=200000){res.appendChild(h('div',{cls:'kzei-warn',text:(st.who==='kaisha'?'年末調整を受けている会社員（給与収入2,000万円以下）で、':'公的年金の収入が400万円以下で、')+'給与・年金以外の所得（この2分の1の額＋副業など）が合計20万円以下なので、所得税の確定申告はいらない見込みです。ただし、住民税の申告は別に必要です。上の住民税の額は、その申告をしたときの目安です。'}));}
+else{res.appendChild(h('div',{cls:'kzei-warn',text:'給与・年金以外の所得（この2分の1の額＋副業など）が20万円を超えるので、確定申告が必要です。申告の期限は、払戻を受けた翌年の3月15日ごろです。'}));}}
+if(st.who!=='jiei'){var room=Math.max(0,200000-sd);var lim=500000+room*2;
+res.appendChild(h('div',{cls:'kzei-note',text:'目安：副業などの所得が '+yen(sd)+' なら、「払戻 － 当たり馬券の購入額」が1年で '+yen(lim)+' までなら、所得税の確定申告はいらない計算です（ほかの一時所得がない場合）。'}));}
+res.appendChild(h('div',{cls:'kzei-note',text:'外れ馬券の購入額は、原則として差し引けません。ここでの金額は目安です。所得控除や税額控除、ふるさと納税などで実際の税額は変わります。申告の前に、国税庁の案内や税務署で確かめてください。'}));}
+function field(lab,key,ph,full){return h('label',{cls:full?'kzei-full':''},[h('div',{cls:'kzei-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kzei-lb',text:lab}),s]);}
+function build(){
+root.textContent='';
+root.appendChild(h('div',{cls:'kzei-h',text:'競馬の税金計算'}));
+root.appendChild(h('div',{cls:'kzei-grid'},[
+field('1年間の払戻の合計（円）','pay','例 1000000'),
+field('当たり馬券の購入額の合計（円）','cost','例 10000'),
+sel('あなたの立場','who',[['kaisha','会社員（年末調整あり）'],['nenkin','年金を受け取っている'],['jiei','自営業など確定申告をする']]),
+field('副業など、給与以外の所得（円）','side','なければ空欄'),
+sel('所得税の税率','rate',[['5','5%（課税所得195万円未満）'],['10','10%（〜330万円未満）'],['20','20%（〜695万円未満）'],['23','23%（〜900万円未満）'],['33','33%（〜1,800万円未満）'],['40','40%（〜4,000万円未満）'],['45','45%（4,000万円以上）']]),
+field('課税所得が分かれば（円）','taxable','任意'),
+field('競馬以外の一時所得（懸賞・保険の満期金など）','other','なければ空欄',true)]));
+root.appendChild(h('div',{cls:'kzei-note',text:'課税所得を入れると、税率の欄より正確に（税率の段階をまたぐ分も）計算します。会社員なら源泉徴収票の「給与所得控除後の金額」から「所得控除の額の合計額」を引いた額が目安です。'}));
+res=h('div',{cls:'kzei-res','aria-live':'polite'});root.appendChild(res);
+render();}
+build();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>1月〜12月の1年間に受け取った払戻の合計と、その当たり馬券を買った金額の合計を入れる（「100万」のように万円でも入れられます）</li>
+<li>あなたの立場（会社員・年金・自営業など）と、副業などの所得があればその額を選ぶ・入れる</li>
+<li>所得税の税率を選ぶ。課税所得が分かれば、そちらを入れるとより正確になる</li>
+</ol>
+<p>1回ごとの払戻を合計するには、<a href="../keiba-haitou/">競馬の払い戻し計算</a>が便利です。</p>
+<h2>税金の計算のしかた</h2>
+<p>一般的な競馬ファンの払戻金は、原則として「一時所得」です。</p>
+<ol>
+<li>一時所得 ＝ 1年間の払戻 － 当たり馬券の購入額 － 特別控除（最高50万円）</li>
+<li>その2分の1を、給与などほかの所得に足す</li>
+<li>足した分に、所得税（税率5〜45%、復興特別所得税2.1%を上乗せ）と住民税（10%）がかかる</li>
+</ol>
+<p>外れ馬券の購入額は、原則として差し引けません。</p>
+<h2>払戻ごとの税金の早見表</h2>
+<div class="tbl"><table>
+<caption>「払戻 － 当たり馬券の購入額」ごとの、所得税＋住民税の目安</caption>
+<thead><tr><th>払戻－購入額</th><th>合算する額</th><th>課税所得200万円の人</th><th>課税所得500万円の人</th></tr></thead>
+<tbody>
+<tr><th>50万円</th><td>0円</td><td>0円</td><td>0円</td></tr>
+<tr><th>90万円</th><td>20万円</td><td>約2万円※</td><td>約2万円※</td></tr>
+<tr><th>100万円</th><td>25万円</td><td>約5.1万円</td><td>約7.6万円</td></tr>
+<tr><th>200万円</th><td>75万円</td><td>約15.2万円</td><td>約22.8万円</td></tr>
+<tr><th>300万円</th><td>125万円</td><td>約25.3万円</td><td>約38万円</td></tr>
+<tr><th>500万円</th><td>225万円</td><td>約55.2万円</td><td>約69.4万円</td></tr>
+<tr><th>1,000万円</th><td>475万円</td><td>約131.2万円</td><td>約160.7万円</td></tr>
+</tbody>
+</table></div>
+<p class="note">ほかの一時所得がなく、所得控除などは変わらないとした場合の目安です。払戻が大きいと、合算した額で所得税の税率の段階が上がるため、上の表もその分を含めて計算しています。※は、ほかに所得がない会社員の場合です。所得税の申告がいらないので、住民税だけになります（所得税も払う人は、課税所得200万円で約4万円、500万円で約6.1万円）。</p>
+<h2>確定申告がいるかどうか</h2>
+<ul>
+<li><b>会社員（1か所から給与を受け、年末調整を受けている）</b>：給与以外の所得の合計が20万円以下なら、所得税の確定申告はいりません。競馬の分は「一時所得の2分の1」で数えるので、ほかに所得がなければ「払戻 － 当たり馬券の購入額」が1年で90万円までが目安です。</li>
+<li><b>年金を受け取っている人</b>：公的年金などの収入が400万円以下で、年金以外の所得が20万円以下なら、所得税の確定申告はいりません。</li>
+<li><b>自営業など、もともと確定申告をする人</b>：金額にかかわらず、一時所得の2分の1を足して申告します。</li>
+</ul>
+<p>所得税の申告がいらない場合でも、住民税の申告は別に必要です。また、医療費控除やふるさと納税などで確定申告をするときは、20万円以下の分も含めて申告します。</p>
+<h2>よくある質問</h2>
+<h3>競馬で100万円当たったら、税金はいくらですか？</h3>
+<p>100円で当てた100万円（購入額100円）なら、一時所得は約50万円、合算する額は約25万円です。課税所得200万円の会社員なら、所得税と住民税で約5万円が目安です。確定申告も必要です。</p>
+<h3>外れ馬券の分は差し引けますか？</h3>
+<p>一般的な買い方では、差し引けるのは当たり馬券の購入額だけです。ソフトで長期間にわたって機械的に大量に買い続けたような、ごく限られた場合に限り、払戻が雑所得とされ、外れ馬券も経費になった裁判例があります。</p>
+<h3>WIN5や海外レースの馬券も同じですか？</h3>
+<p>JRAで買ったWIN5や海外レースの馬券も、ほかの馬券と同じく一時所得として合計します。払戻は、当たった年の1年分をまとめて計算します。</p>
+<p class="note">ここでの計算は目安です。実際の税額は、所得控除や税額控除、ほかの所得によって変わります。申告の前に、国税庁の案内や税務署で確かめてください。</p>
+<section class="shop"><h2>楽天市場で探す<span class="pr">広告</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25AB%25B6%25E9%25A6%25AC%2520%25E4%25BA%2588%25E6%2583%25B3%2520%25E6%259C%25AC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25AB%25B6%25E9%25A6%25AC%2520%25E4%25BA%2588%25E6%2583%25B3%2520%25E6%259C%25AC%2F" target="_blank" rel="sponsored noopener">競馬の予想・データの本</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258F%258C%25E7%259C%25BC%25E9%258F%25A1%2520%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%2591%25E3%2582%25AF%25E3%2583%2588%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%258F%258C%25E7%259C%25BC%25E9%258F%25A1%2520%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%2591%25E3%2582%25AF%25E3%2583%2588%2F" target="_blank" rel="sponsored noopener">競馬観戦に使う双眼鏡</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F" target="_blank" rel="sponsored noopener">大きな数字の電卓</a></li></ul><p>楽天市場の検索結果を開きます。リンクから購入があると、運営者に紹介料が入ります。</p></section><section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>：1回ごとの払戻を合計する</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>：1年間の収支と回収率を記録する</li></ul></section><a class="more" href="https://kuromemo.blog.jp/">くろめも：競馬の最新情報 →<small>計算の考え方や、くわしい例はブログで紹介しています</small></a><section class="related"><h2>ほかのツール</h2><ul><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-kitaichi/">競馬の期待値計算</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../keiba-win5/">WIN5の点数・金額計算</a>（競馬）</li><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>（ゲーム）</li><li><a href="../kasoku-keisan/">加速アイテムの合計時間計算</a>（ゲーム）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の払戻・排出率・試合日時は、公式の情報で確かめてください。</p><p>© 2026 まひろつーる</p></div></footer></body></html>
