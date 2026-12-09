@@ -38,6 +38,11 @@ h3{font-size:1.02em;margin:1.4em 0 .3em}
 .card span{display:block;padding:2px 12px 12px;font-size:.84em;color:var(--sub);line-height:1.55}
 .related{margin:2.4em 0 0}
 .related ul,.blogs{padding-left:1.2em}
+.shop{margin:2.4em 0 0;padding:12px 16px;border:1px solid var(--line);border-radius:10px}
+.shop h2{margin:0 0 .4em;border:0;padding:0;font-size:1em}
+.shop ul{margin:0;padding-left:1.2em}
+.shop p{margin:.5em 0 0;font-size:.82em;color:var(--sub)}
+.pr{display:inline-block;margin-left:8px;padding:0 6px;border:1px solid var(--sub);border-radius:4px;font-size:.72em;font-weight:400;color:var(--sub);vertical-align:2px}
 footer.site{margin:48px 0 0;border-top:1px solid var(--line);background:var(--soft);font-size:.86em;color:var(--sub)}
 footer.site .wrap{padding:20px 16px 28px}
 footer.site a{color:var(--sub);margin-right:14px}
