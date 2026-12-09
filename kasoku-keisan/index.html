@@ -1,0 +1,121 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>加速アイテムの合計時間計算ツール（無駄の少ない使い方つき）｜まひろつーる</title><meta name="description" content="持っている加速アイテム（スピードアップ）の個数を入れるだけで、合計で何日何時間分になるかを計算する無料ツール。建築・研究の残り時間を入れると、足りるかどうかと、無駄がいちばん少ない使い方も分かります。1日分になる個数の早見表つき。"><link rel="canonical" href="https://mahirotools.com/kasoku-keisan/"><meta property="og:title" content="加速アイテムの合計時間計算ツール（無駄の少ない使い方つき）｜まひろつーる"><meta property="og:description" content="持っている加速アイテム（スピードアップ）の個数を入れるだけで、合計で何日何時間分になるかを計算する無料ツール。建築・研究の残り時間を入れると、足りるかどうかと、無駄がいちばん少ない使い方も分かります。1日分になる個数の早見表つき。"><meta property="og:url" content="https://mahirotools.com/kasoku-keisan/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/kasoku-keisan.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "加速アイテムの合計時間計算ツール（無駄の少ない使い方つき）", "description": "持っている加速アイテム（スピードアップ）の個数を入れるだけで、合計で何日何時間分になるかを計算する無料ツール。建築・研究の残り時間を入れると、足りるかどうかと、無駄がいちばん少ない使い方も分かります。1日分になる個数の早見表つき。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/kasoku-keisan/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ ゲーム ＞ 加速アイテムの合計時間計算</p><h1>加速アイテムの合計時間計算ツール（無駄の少ない使い方つき）</h1><p class="lead">持っている加速アイテム（スピードアップ）の個数を入れるだけで、合計で何日何時間分になるかを計算します。建築や研究の残り時間を入れると、足りるかどうかと、無駄がいちばん少ない使い方も分かります。</p>
+<div id="kka-root" class="kka"></div>
+<style>
+.kka{--a:#7a3e9d;--bg:#fff;--line:#e0d4e8;--sub:#5e5466;--bad:#b3261e;--ok:#1f7a4d;color:#221b27 !important;background:#f8f4fa !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:640px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kka *{box-sizing:border-box}
+.kka-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kka-h2{font-weight:700;font-size:1em;margin:18px 0 8px;padding-top:12px;border-top:1px dashed var(--line)}
+.kka-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kka input{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#221b27;width:100%;min-width:0;min-height:36px;text-align:right}
+.kka-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.kka-it{display:grid;grid-template-columns:auto 1fr;gap:6px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+.kka-it span{font-size:.9em;font-weight:700;white-space:nowrap;min-width:3.6em}
+.kka-cus{display:grid;grid-template-columns:1fr auto 1fr auto;gap:6px;align-items:center;margin-top:8px}
+.kka-cus span{font-size:.85em;color:var(--sub);white-space:nowrap}
+.kka-need{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto;gap:6px;align-items:center}
+.kka-need span{font-size:.85em;color:var(--sub)}
+.kka-btn{font:inherit;font-size:.85em;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--a);cursor:pointer;margin-top:8px}
+.kka-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px}
+.kka-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kka-big div{font-size:.8em;color:var(--sub)}
+.kka-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kka-big b.ok{color:var(--ok)}
+.kka-big b.ng{color:var(--bad)}
+.kka-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kka-use{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.kka-use span{background:#f1e8f6;border-radius:999px;padding:2px 10px;font-size:.88em;font-variant-numeric:tabular-nums}
+.kka-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kka-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kka{padding:12px}.kka-big b{font-size:1.2em}.kka-items{grid-template-columns:1fr 1fr}}
+</style>
+<script>
+(function(){
+var root=document.getElementById('kka-root');
+if(!root){return;}
+var PRE=[1,5,10,15,30,60,180,480,900,1440];
+var cnt={};var cus=[{m:'',n:''},{m:'',n:''}];var need={d:'',h:'',m:''};var res=null;
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，\s]/g,'');if(t===''){return NaN;}return Number(t);}
+function lab(m){if(m%1440===0){return (m/1440)+'日';}if(m%60===0){return (m/60)+'時間';}if(m>60){return Math.floor(m/60)+'時間'+(m%60)+'分';}return m+'分';}
+function dur(m){m=Math.round(m);var d=Math.floor(m/1440);var hh=Math.floor((m%1440)/60);var mm=m%60;var s='';if(d>0){s+=d+'日';}if(hh>0){s+=hh+'時間';}if(mm>0){s+=mm+'分';}return s===''?'0分':s;}
+function inp(val,label,on){return h('input',{type:'text',inputmode:'numeric',value:val,'aria-label':label,oninput:on});}
+function items(){var list=[];var bad='';
+for(var i=0;i<PRE.length;i++){var v=cnt[PRE[i]];if(v===undefined||String(v).trim()===''){continue;}var n=num(v);if(isNaN(n)||n<0||Math.floor(n)!==n){bad=lab(PRE[i])+'の個数は0以上の整数で入れてください。';continue;}if(n>0){list.push({m:PRE[i],n:n});}}
+for(var k=0;k<cus.length;k++){var cm=String(cus[k].m).trim();var cn=String(cus[k].n).trim();if(cm===''){if(cn!==''){bad='自由入力の欄は、分数も入れてください。';}continue;}var mm=num(cm);var nn=cn===''?0:num(cn);if(isNaN(mm)||mm<=0||Math.floor(mm)!==mm){bad='自由入力の分数は1以上の整数で入れてください。';continue;}if(isNaN(nn)||nn<0||Math.floor(nn)!==nn){bad='自由入力の個数は0以上の整数で入れてください。';continue;}if(nn>0){var hit=null;for(var q=0;q<list.length;q++){if(list[q].m===mm){hit=list[q];}}if(hit){hit.n+=nn;}else{list.push({m:mm,n:nn});}}}
+list.sort(function(a,b){return b.m-a.m;});return {list:list,bad:bad};}
+function needMin(){var d=String(need.d).trim();var hh=String(need.h).trim();var mm=String(need.m).trim();if(d===''){if(hh===''){if(mm===''){return null;}}}var a=d===''?0:num(d);var b=hh===''?0:num(hh);var c=mm===''?0:num(mm);if(isNaN(a)||isNaN(b)||isNaN(c)||a<0||b<0||c<0){return NaN;}return Math.ceil(a*1440+b*60+c);}
+function plan(list,T){
+var maxw=0;var pieces=[];for(var i=0;i<list.length;i++){if(list[i].m>maxw){maxw=list[i].m;}var left=list[i].n;var k=1;while(left>0){var t=Math.min(k,left);pieces.push({w:list[i].m*t,idx:i,c:t});left-=t;k*=2;}}
+var L=T+maxw;if(L>400000){return null;}
+var reach=new Uint8Array(L+1);var par=new Int32Array(L+1);reach[0]=1;
+for(var p=0;p<pieces.length;p++){var w=pieces[p].w;for(var s=L;s>=w;s--){if(reach[s]===0){if(reach[s-w]===1){reach[s]=1;par[s]=p;}}}}
+var best=-1;for(var x=T;x<=L;x++){if(reach[x]===1){best=x;break;}}if(best<0){return null;}
+var use=[];for(var u=0;u<list.length;u++){use.push(0);}var y=best;while(y>0){var pc=pieces[par[y]];use[pc.idx]+=pc.c;y-=pc.w;}
+return {sum:best,use:use};}
+function render(){
+res.textContent='';var it=items();if(it.bad){res.appendChild(h('div',{cls:'kka-err',text:it.bad}));}
+var total=0;var n=0;for(var i=0;i<it.list.length;i++){total+=it.list[i].m*it.list[i].n;n+=it.list[i].n;}
+var T=needMin();
+if(n===0){res.appendChild(h('div',{cls:'kka-note',text:'持っている加速アイテムの個数を入れると、合計の時間を計算します。'}));return;}
+var big=[h('div',null,[document.createTextNode('加速の合計'),h('b',{text:dur(total)})])];
+if(T!==null){if(isNaN(T)){res.appendChild(h('div',{cls:'kka-err',text:'必要な時間は0以上の数で入れてください。'}));}else{var diff=total-T;big.push(h('div',null,[document.createTextNode(diff>=0?'必要な時間に対して':'必要な時間まで'),h('b',{cls:diff>=0?'ok':'ng',text:diff>=0?'足ります（'+dur(diff)+'余る）':dur(-diff)+'足りない'})]));}}
+res.appendChild(h('div',{cls:'kka-big'},big));
+res.appendChild(h('div',{cls:'kka-line',text:'アイテム '+n.toLocaleString('ja-JP')+'個、合計 '+total.toLocaleString('ja-JP')+'分（'+(Math.round(total/60*10)/10).toLocaleString('ja-JP')+'時間）。'}));
+if(T!==null){if(!isNaN(T)){if(T>0){if(total>=T){var pl=plan(it.list,T);
+if(pl){var box=h('div',{cls:'kka-use'});for(var j=0;j<it.list.length;j++){if(pl.use[j]>0){box.appendChild(h('span',{text:lab(it.list[j].m)+' ×'+pl.use[j]}));}}
+res.appendChild(h('div',{cls:'kka-h2',text:'無駄がいちばん少ない使い方'}));res.appendChild(box);
+res.appendChild(h('div',{cls:'kka-line',text:pl.sum===T?'使う合計は '+dur(pl.sum)+'。必要な時間とぴったり同じで、無駄が出ません。':'使う合計は '+dur(pl.sum)+'。必要な時間より '+dur(pl.sum-T)+' 多いだけで済みます。'}));
+res.appendChild(h('div',{cls:'kka-note',text:'ゲームの中で残り時間が減っていくので、実際に使うときは大きいものから順に使い、最後に残り時間を見て小さいもので調整すると、ここでの計算どおりになります。'}));}
+else{res.appendChild(h('div',{cls:'kka-note',text:'必要な時間が長すぎるため、使い方の組み合わせは省略しました。合計の時間は上のとおりです。'}));}}}}}}
+function cell(m){return h('label',{cls:'kka-it'},[h('span',{text:lab(m)}),inp(cnt[m]===undefined?'':cnt[m],lab(m)+'の個数',function(e){cnt[m]=e.target.value;render();})]);}
+function build(){
+root.textContent='';
+root.appendChild(h('div',{cls:'kka-h',text:'加速アイテムの合計時間計算'}));
+root.appendChild(h('div',{cls:'kka-lb',text:'持っている加速アイテムの個数'}));
+var g=h('div',{cls:'kka-items'});for(var i=0;i<PRE.length;i++){g.appendChild(cell(PRE[i]));}root.appendChild(g);
+root.appendChild(h('div',{cls:'kka-lb',text:'ほかの時間のアイテム（自由入力）',style:'margin-top:10px'}));
+for(var k=0;k<cus.length;k++){(function(k){root.appendChild(h('div',{cls:'kka-cus'},[inp(cus[k].m,'自由入力'+(k+1)+'の分数',function(e){cus[k].m=e.target.value;render();}),h('span',{text:'分 ×'}),inp(cus[k].n,'自由入力'+(k+1)+'の個数',function(e){cus[k].n=e.target.value;render();}),h('span',{text:'個'})]));})(k);}
+root.appendChild(h('div',{cls:'kka-h2',text:'必要な時間（任意）'}));
+root.appendChild(h('div',{cls:'kka-need'},[inp(need.d,'必要な日数',function(e){need.d=e.target.value;render();}),h('span',{text:'日'}),inp(need.h,'必要な時間数',function(e){need.h=e.target.value;render();}),h('span',{text:'時間'}),inp(need.m,'必要な分数',function(e){need.m=e.target.value;render();}),h('span',{text:'分'})]));
+root.appendChild(h('div',{cls:'kka-note',text:'建築や研究の残り時間を入れると、足りるかどうかと、無駄の少ない使い方を出します。'}));
+res=h('div',{cls:'kka-res','aria-live':'polite'});root.appendChild(res);
+root.appendChild(h('button',{cls:'kka-btn',type:'button',text:'入力を全部消す',onclick:function(){cnt={};cus=[{m:'',n:''},{m:'',n:''}];need={d:'',h:'',m:''};build();}}));
+render();}
+build();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>アイテム一覧を見ながら、1分・5分・1時間などの加速アイテムの個数を入れる（持っていない種類は空のままで大丈夫です）</li>
+<li>一覧にない時間のアイテム（2時間、3日など）は、「自由入力」に分数と個数を入れる（3日なら4320分）</li>
+<li>建築・研究・訓練などの残り時間があれば、「必要な時間」に入れる</li>
+</ol>
+<p>ゲーム名は問わないので、建築・研究・訓練・治療の時間を短くする加速アイテムがある戦略ゲームなら、どれでも使えます。汎用・建築用・研究用のように種類が分かれているゲームでは、使える種類だけを入れてください。</p>
+<h2>1日（24時間）分になる個数の早見表</h2>
+<div class="tbl"><table>
+<thead><tr><th>アイテム</th><th>1時間分</th><th>1日分</th><th>7日分</th></tr></thead>
+<tbody>
+<tr><th>1分</th><td>60個</td><td>1,440個</td><td>10,080個</td></tr>
+<tr><th>5分</th><td>12個</td><td>288個</td><td>2,016個</td></tr>
+<tr><th>10分</th><td>6個</td><td>144個</td><td>1,008個</td></tr>
+<tr><th>15分</th><td>4個</td><td>96個</td><td>672個</td></tr>
+<tr><th>30分</th><td>2個</td><td>48個</td><td>336個</td></tr>
+<tr><th>1時間</th><td>1個</td><td>24個</td><td>168個</td></tr>
+<tr><th>3時間</th><td>―</td><td>8個</td><td>56個</td></tr>
+<tr><th>8時間</th><td>―</td><td>3個</td><td>21個</td></tr>
+<tr><th>24時間</th><td>―</td><td>1個</td><td>7個</td></tr>
+</tbody>
+</table></div>
+<p class="note">小さいアイテムは数が多くても、合計すると意外に短いことがあります。たとえば5分のアイテム100個は、8時間20分です。</p>
+<h2>計算の例</h2>
+<p>1時間×3、15分×4、5分×10を持っているとき、合計は 3時間＋1時間＋50分＝<b>4時間50分</b>です。</p>
+<p>残り2時間40分の建築に使うなら、「1時間×2、15分×2、5分×2」でちょうど2時間40分になり、無駄が出ません。ツールでは、このように必要な時間を超える中で、いちばん短くなる組み合わせを探します。</p>
+<h2>よくある質問</h2>
+<h3>無駄の少ない使い方は、どう選んでいますか？</h3>
+<p>持っているアイテムの中から、合計が必要な時間以上になる組み合わせをすべて調べ、合計がいちばん短いものを出しています。大きいものから順に使うだけだと、最後に大きいアイテムを1つ使って時間を余らせることがあるため、その分の無駄を減らせます。</p>
+<h3>残り時間が数秒だけ残るときは？</h3>
+<p>多くのゲームでは、残り数分になると無料で短縮できたり、同盟の手伝いで減ったりします。手伝いや無料短縮で減る分を引いた残り時間を入れると、より無駄なく使えます。</p>
+<h3>「3日」「7日」のアイテムはどう入れますか？</h3>
+<p>自由入力の欄に、分に直して入れてください。1日は1,440分なので、3日は4,320分、7日は10,080分です。</p>
+<section class="shop"><h2>楽天市場で探す<span class="pr">広告</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%25A2%25E3%2583%2590%25E3%2582%25A4%25E3%2583%25AB%25E3%2583%2590%25E3%2583%2583%25E3%2583%2586%25E3%2583%25AA%25E3%2583%25BC%2F" target="_blank" rel="sponsored noopener">スマホ用のモバイルバッテリー</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%2520%25E5%2586%25B7%25E5%258D%25B4%25E3%2583%2595%25E3%2582%25A1%25E3%2583%25B3%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%2520%25E5%2586%25B7%25E5%258D%25B4%25E3%2583%2595%25E3%2582%25A1%25E3%2583%25B3%2F" target="_blank" rel="sponsored noopener">スマホの冷却ファン</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2520%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%25B3%25E3%2583%2589%2520%25E3%2582%25A2%25E3%2583%25BC%25E3%2583%25A0%2F" target="_blank" rel="sponsored noopener">寝ながら使えるスマホスタンド</a></li></ul><p>楽天市場の検索結果を開きます。リンクから購入があると、運営者に紹介料が入ります。</p></section><section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>：スタミナが全回復する時刻を計算</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>：石がいつまでに貯まるかを計算</li></ul></section><a class="more" href="https://whitechatnoir680yen.blog.jp/">白猫ニュースノート：ゲームの最新情報 →<small>計算の考え方や、くわしい例はブログで紹介しています</small></a><section class="related"><h2>ほかのツール</h2><ul><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>（ゲーム）</li><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-kitaichi/">競馬の期待値計算</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../keiba-win5/">WIN5の点数・金額計算</a>（競馬）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の払戻・排出率・試合日時は、公式の情報で確かめてください。</p><p>© 2026 まひろつーる</p></div></footer></body></html>
