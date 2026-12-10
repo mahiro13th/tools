@@ -34,7 +34,7 @@ function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='
 function blank(v){return String(v).trim()==='';}
 function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
 function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
-function kyuyoShotoku(x){var d;if(x<=1900000){d=650000;}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kyuyoShotoku(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
 function err(t){res.appendChild(h('div',{cls:'kfk-err',text:t}));}
 function render(){
 res.textContent='';
