@@ -1,0 +1,135 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>退職金の税金計算ツール（勤続年数から手取りの目安・早見表つき）｜まひろつーる</title><meta name="description" content="退職金の額と勤続年数から、退職金にかかる税金（所得税・住民税）と手取りの目安を計算する無料ツール。退職所得控除と2分の1の計算、勤続5年以下の決まり、退職所得の受給に関する申告書を出さない場合の20.42%にも対応。早見表つき。"><link rel="canonical" href="https://mahirotools.com/taishokukin-zeikin/"><meta property="og:title" content="退職金の税金計算ツール（勤続年数から手取りの目安・早見表つき）｜まひろつーる"><meta property="og:description" content="退職金の額と勤続年数から、退職金にかかる税金（所得税・住民税）と手取りの目安を計算する無料ツール。退職所得控除と2分の1の計算、勤続5年以下の決まり、退職所得の受給に関する申告書を出さない場合の20.42%にも対応。早見表つき。"><meta property="og:url" content="https://mahirotools.com/taishokukin-zeikin/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/taishokukin-zeikin.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "退職金の税金計算ツール（勤続年数から手取りの目安・早見表つき）", "description": "退職金の額と勤続年数から、退職金にかかる税金（所得税・住民税）と手取りの目安を計算する無料ツール。退職所得控除と2分の1の計算、勤続5年以下の決まり、退職所得の受給に関する申告書を出さない場合の20.42%にも対応。早見表つき。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/taishokukin-zeikin/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ お金・税金 ＞ 退職金の税金計算</p><h1>退職金の税金計算ツール（勤続年数から手取りの目安・早見表つき）</h1><p class="lead">退職金の額と勤続年数を入れると、退職金にかかる税金（所得税と住民税）と、手取りの目安を計算します。勤続年数ごとの退職所得控除と2分の1の計算、勤続5年以下の場合の決まりにも対応しています。</p>
+<div id="ktai-root" class="ktai"></div>
+<style>
+.ktai{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.ktai *{box-sizing:border-box}
+.ktai-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.ktai-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.ktai input,.ktai select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.ktai input{text-align:right}
+.ktai-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.ktai-chk{display:flex;gap:8px;align-items:flex-start;font-size:.88em;margin:8px 0 0}
+.ktai-chk input{width:auto;min-height:0;margin-top:.25em}
+.ktai-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.ktai-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.ktai-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.ktai-big div{font-size:.8em;color:var(--sub)}
+.ktai-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.ktai-big b.ng{color:var(--bad)}
+.ktai-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.ktai-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.ktai-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.ktai-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.ktai{padding:12px}.ktai-big b{font-size:1.2em}.ktai-grid{grid-template-columns:1fr}}
+</style>
+<script>
+(function(){
+var root=document.getElementById('ktai-root');
+if(!root){return;}
+var st={pay:'',years:'',months:'',yakuin:false,shogai:false,shinkoku:true};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s年か月ヶ]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function err(t){res.appendChild(h('div',{cls:'ktai-err',text:t}));}
+function render(){
+res.textContent='';
+if(blank(st.pay)){res.appendChild(h('div',{cls:'ktai-note',text:'退職金の額と勤続年数を入れると、かかる税金と手取りの目安を計算します。'}));return;}
+var pay=num(st.pay);if(isNaN(pay)||pay<0){err('退職金の額は0以上の数字で入れてください（「1500万」のような書き方もできます）。');return;}
+if(blank(st.years)){if(blank(st.months)){res.appendChild(h('div',{cls:'ktai-note',text:'勤続年数を入れてください。'}));return;}}
+var y=blank(st.years)?0:num(st.years);var m=blank(st.months)?0:num(st.months);
+if(isNaN(y)||isNaN(m)||y<0||m<0||Math.floor(y)!==y||Math.floor(m)!==m||m>11){err('勤続年数は、年は0以上の整数、か月は0〜11で入れてください。');return;}
+var yrs=y+(m>0?1:0);if(yrs<1){yrs=1;}
+var ded=yrs<=20?Math.max(800000,400000*yrs):8000000+700000*(yrs-20);
+if(st.shogai){ded+=1000000;}
+var over=Math.max(0,pay-ded);
+var kazei;var how='';
+if(yrs<=5){if(st.yakuin){kazei=over;how='役員等で勤続5年以下のため、2分の1にしません';}
+else{if(over<=3000000){kazei=over/2;how='2分の1';}else{kazei=1500000+(over-3000000);how='勤続5年以下のため、300万円を超える部分は2分の1にしません';}}}
+else{kazei=over/2;how='2分の1';}
+kazei=Math.floor(kazei/1000)*1000;
+var shotoku=Math.floor(itax(kazei)*1.021);var jumin=Math.floor(kazei*0.10);var total=shotoku+jumin;
+res.appendChild(h('div',{cls:'ktai-big'},[
+h('div',null,['税金の目安（所得税＋住民税）',h('b',{text:yen(total)})]),
+h('div',null,['手取りの目安',h('b',{text:yen(pay-total)})])]));
+res.appendChild(h('div',{cls:'ktai-line',text:'勤続 '+yrs+'年（1年未満の端数は1年に切り上げ）の退職所得控除 '+yen(ded)+(st.shogai?'（障害者になったことによる退職の100万円を含む）':'')+'。'}));
+if(over===0){res.appendChild(h('div',{cls:'ktai-line',text:'退職金が退職所得控除以下なので、税金はかかりません。'}));}
+else{res.appendChild(h('div',{cls:'ktai-line',text:'課税される退職所得 '+yen(kazei)+'（（退職金 '+yen(pay)+' － 控除 '+yen(ded)+'）、'+how+'。1,000円未満は切り捨て）'}));
+res.appendChild(h('div',{cls:'ktai-line',text:'所得税（復興特別所得税を含む）'+yen(shotoku)+'、住民税 '+yen(jumin)+'。手取りは退職金の '+(Math.round((pay-total)/pay*1000)/10)+'%。'}));}
+if(st.shinkoku){res.appendChild(h('div',{cls:'ktai-note',text:'会社に「退職所得の受給に関する申告書」を出していれば、上の税金は退職金から差し引かれて終わり、確定申告はいりません。'}));}
+else{var gen=Math.floor(pay*0.2042);res.appendChild(h('div',{cls:'ktai-warn',text:'「退職所得の受給に関する申告書」を出さないと、退職金から一律20.42%（'+yen(gen)+'）の所得税が差し引かれます。確定申告をすれば、上の所得税との差 '+yen(Math.max(0,gen-shotoku))+' が戻ってきます。'}));}
+res.appendChild(h('div',{cls:'ktai-note',text:'退職金はほかの所得と分けて計算するので、給与の額は関係しません。同じ年や前の年に別の退職金を受け取っている場合や、確定拠出年金（iDeCoなど）の一時金を一緒に受け取る場合は、勤続年数や控除の計算が変わります。ここでの金額は目安です。国税庁の案内や勤め先で確かめてください。'}));}
+function field(lab,key,ph){return h('label',null,[h('div',{cls:'ktai-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function chk(lab,key){var i=h('input',{type:'checkbox','aria-label':lab,onchange:function(e){st[key]=e.target.checked;render();}});i.checked=st[key];return h('label',{cls:'ktai-chk'},[i,h('span',{text:lab})]);}
+function build(){
+root.textContent='';
+root.appendChild(h('div',{cls:'ktai-h',text:'退職金の税金計算'}));
+root.appendChild(h('div',{cls:'ktai-grid'},[field('退職金の額（額面・円）','pay','例 15000000'),h('div',{cls:'ktai-grid'},[field('勤続年数（年）','years','例 30'),field('か月','months','0〜11')])]));
+root.appendChild(chk('役員（取締役など）で、役員としての勤続が5年以下','yakuin'));
+root.appendChild(chk('障害者になったことが、直接の理由で退職した','shogai'));
+root.appendChild(chk('会社に「退職所得の受給に関する申告書」を出した（ふつうは出します）','shinkoku'));
+res=h('div',{cls:'ktai-res','aria-live':'polite'});root.appendChild(res);
+render();}
+build();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>退職金の額（額面）を入れる（「1500万」のように万円でも入れられます）</li>
+<li>勤続年数を年とか月で入れる。1年未満の端数は1年に切り上げて計算します</li>
+<li>役員で勤続5年以下の場合や、障害者になったことが理由の退職の場合は、チェックを入れる</li>
+</ol>
+<h2>退職金の税金の計算のしかた</h2>
+<ol>
+<li>退職所得控除を求める：勤続20年以下は「40万円×勤続年数」（最低80万円）、20年を超えると「800万円＋70万円×（勤続年数－20年）」</li>
+<li>課税される退職所得 ＝（退職金 － 退職所得控除）× 2分の1</li>
+<li>課税される退職所得に、所得税（税率5〜45%、復興特別所得税2.1%を上乗せ）と住民税（10%）がかかる</li>
+</ol>
+<p>退職金は、給与などほかの所得と分けて計算します（分離課税）。控除が大きく、2分の1にもなるので、同じ額の給与より税金がずっと少なくなります。</p>
+<h2>勤続年数ごとの退職所得控除</h2>
+<div class="tbl"><table>
+<thead><tr><th>勤続年数</th><th>退職所得控除</th></tr></thead>
+<tbody>
+<tr><th>2年以下</th><td>80万円</td></tr>
+<tr><th>10年</th><td>400万円</td></tr>
+<tr><th>20年</th><td>800万円</td></tr>
+<tr><th>30年</th><td>1,500万円</td></tr>
+<tr><th>38年</th><td>2,060万円</td></tr>
+</tbody>
+</table></div>
+<p class="note">退職金がこの控除以下なら、税金はかかりません。</p>
+<h2>退職金の税金の早見表</h2>
+<div class="tbl"><table>
+<caption>退職金の額と勤続年数ごとの、所得税＋住民税の目安</caption>
+<thead><tr><th>退職金</th><th>勤続10年</th><th>勤続20年</th><th>勤続30年</th><th>勤続38年</th></tr></thead>
+<tbody>
+<tr><th>500万円</th><td>約7.6万円</td><td>0円</td><td>0円</td><td>0円</td></tr>
+<tr><th>1,000万円</th><td>約50.7万円</td><td>約15.1万円</td><td>0円</td><td>0円</td></tr>
+<tr><th>1,500万円</th><td>約123.7万円</td><td>約62.8万円</td><td>0円</td><td>0円</td></tr>
+<tr><th>2,000万円</th><td>約202.9万円</td><td>約138.9万円</td><td>約40.6万円</td><td>0円</td></tr>
+<tr><th>2,500万円</th><td>約302万円</td><td>約219.7万円</td><td>約108.5万円</td><td>約34.5万円</td></tr>
+<tr><th>3,000万円</th><td>約411.2万円</td><td>約323.8万円</td><td>約186.2万円</td><td>約99.3万円</td></tr>
+</tbody>
+</table></div>
+<p class="note">役員ではない人が、障害者になったことが理由ではない退職をした場合の目安です。</p>
+<h2>勤続5年以下の場合</h2>
+<ul>
+<li><b>役員（取締役など）で、役員としての勤続が5年以下</b>：2分の1にしません。</li>
+<li><b>役員以外で、勤続5年以下</b>：退職金から控除を引いた額のうち、300万円までは2分の1、300万円を超える部分は2分の1にしません。</li>
+</ul>
+<h2>よくある質問</h2>
+<h3>退職金をもらったら確定申告は必要ですか？</h3>
+<p>会社に「退職所得の受給に関する申告書」を出していれば、正しい税金が退職金から差し引かれるので、確定申告はいりません。出していないと、退職金から一律20.42%の所得税が差し引かれ、確定申告をすると払いすぎた分が戻ってきます。</p>
+<h3>退職金の住民税はいつ払いますか？</h3>
+<p>退職金の住民税は、ほかの所得と違って翌年ではなく、受け取るときに退職金から差し引かれます。</p>
+<h3>退職金を一時金と年金のどちらで受け取ると得ですか？</h3>
+<p>一時金は退職所得控除と2分の1の計算があるので、控除の範囲に収まるなら税金がかかりません。年金で受け取ると公的年金などの雑所得になり、毎年ほかの年金と合わせて税金や社会保険料が計算されます。どちらが得かは額や年齢によって変わるので、勤め先や専門家に確かめてください。</p>
+<h3>勤続年数に、休職していた期間は入りますか？</h3>
+<p>勤め先に在籍していた期間は、休職していた期間も含めて数えるのが原則です。1年に満たない端数は1年に切り上げます。</p>
+<p>確定申告の時期には、<a href="../fukugyou-zeikin/">副業の税金と確定申告の判定</a>や<a href="../iryouhi-koujo/">医療費控除の計算</a>もあわせて使えます。</p>
+<p class="note">ここでの計算は目安です。同じ年や前の年に別の退職金を受け取っている場合や、確定拠出年金（iDeCoなど）の一時金を受け取る場合は、計算が変わります。国税庁の案内や勤め先で確かめてください。</p>
+<section class="shop"><h2>楽天市場で探す<span class="pr">広告</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F" target="_blank" rel="sponsored noopener">確定申告の本</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F" target="_blank" rel="sponsored noopener">家計簿・マネーノート</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F" target="_blank" rel="sponsored noopener">大きな数字の電卓</a></li></ul><p>楽天市場の検索結果を開きます。リンクから購入があると、運営者に紹介料が入ります。</p></section><section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../ichiji-shotoku/">一時所得の税金計算</a>：保険の満期金など一時所得の税金を計算</li><li><a href="../fukugyou-zeikin/">副業の税金と確定申告の判定</a>：副業で確定申告がいるかを判定</li></ul></section><section class="related"><h2>ほかのツール</h2><ul><li><a href="../ichiji-shotoku/">一時所得の税金計算</a>（お金・税金）</li><li><a href="../iryouhi-koujo/">医療費控除の計算</a>（お金・税金）</li><li><a href="../fukugyou-zeikin/">副業の税金と確定申告の判定</a>（お金・税金）</li><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-kitaichi/">競馬の期待値計算</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../keiba-zeikin/">競馬の税金計算</a>（競馬）</li><li><a href="../keiba-win5/">WIN5の点数・金額計算</a>（競馬）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>（ゲーム）</li><li><a href="../kasoku-keisan/">加速アイテムの合計時間計算</a>（ゲーム）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の払戻・排出率・試合日時は、公式の情報で確かめてください。</p><p>© 2026 まひろつーる</p></div></footer></body></html>

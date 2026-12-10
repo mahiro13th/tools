@@ -1,0 +1,144 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>副業の税金計算ツール（20万円以下なら確定申告不要？増える税金の目安）｜まひろつーる</title><meta name="description" content="副業の収入と経費から、確定申告が必要かどうか（会社員は所得20万円が基準）と、増える税金（所得税・住民税）の目安を計算する無料ツール。業務委託・ネット販売・アフィリエイトと、アルバイトの掛け持ちに対応。源泉徴収された報酬の精算も。"><link rel="canonical" href="https://mahirotools.com/fukugyou-zeikin/"><meta property="og:title" content="副業の税金計算ツール（20万円以下なら確定申告不要？増える税金の目安）｜まひろつーる"><meta property="og:description" content="副業の収入と経費から、確定申告が必要かどうか（会社員は所得20万円が基準）と、増える税金（所得税・住民税）の目安を計算する無料ツール。業務委託・ネット販売・アフィリエイトと、アルバイトの掛け持ちに対応。源泉徴収された報酬の精算も。"><meta property="og:url" content="https://mahirotools.com/fukugyou-zeikin/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/fukugyou-zeikin.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "副業の税金計算ツール（20万円以下なら確定申告不要？増える税金の目安）", "description": "副業の収入と経費から、確定申告が必要かどうか（会社員は所得20万円が基準）と、増える税金（所得税・住民税）の目安を計算する無料ツール。業務委託・ネット販売・アフィリエイトと、アルバイトの掛け持ちに対応。源泉徴収された報酬の精算も。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/fukugyou-zeikin/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ お金・税金 ＞ 副業の税金と確定申告の判定</p><h1>副業の税金計算ツール（20万円以下なら確定申告不要？増える税金の目安）</h1><p class="lead">副業の収入と経費を入れると、確定申告がいるかどうか（会社員は「所得20万円」が基準）と、増える税金（所得税と住民税）の目安を計算します。業務委託・ネット販売・アフィリエイトなどの副業と、アルバイトの掛け持ちの両方に使えます。</p>
+<div id="kfk-root" class="kfk"></div>
+<style>
+.kfk{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kfk *{box-sizing:border-box}
+.kfk-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kfk-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kfk input,.kfk select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kfk input{text-align:right}
+.kfk-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kfk-full{grid-column:1 / -1}
+.kfk-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kfk-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kfk-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kfk-big div{font-size:.8em;color:var(--sub)}
+.kfk-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kfk-big b.ok{color:var(--ok)}
+.kfk-big b.ng{color:var(--bad)}
+.kfk-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kfk-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kfk-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kfk-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kfk{padding:12px}.kfk-big b{font-size:1.2em}.kfk-grid{grid-template-columns:1fr}}
+</style>
+<script>
+(function(){
+var root=document.getElementById('kfk-root');
+if(!root){return;}
+var st={kind:'zatsu',who:'kaisha',inc:'',exp:'',wh:'',main:'',rate:'10',taxable:''};
+var res=null;var box=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function kyuyoShotoku(x){var d;if(x<=1900000){d=650000;}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function err(t){res.appendChild(h('div',{cls:'kfk-err',text:t}));}
+function render(){
+res.textContent='';
+if(blank(st.inc)){res.appendChild(h('div',{cls:'kfk-note',text:'副業の1年間（1月〜12月）の収入を入れると、確定申告がいるかどうかと、増える税金の目安を計算します。'}));return;}
+var inc=num(st.inc);if(isNaN(inc)||inc<0){err('収入は0以上の数字で入れてください（「30万」のような書き方もできます）。');return;}
+var T=blank(st.taxable)?null:num(st.taxable);if(T!==null){if(isNaN(T)||T<0){err('課税所得は0以上の数字で入れてください。');return;}}
+var r=Number(st.rate)/100;var add=0;var lines=[];var need='';var cls='';var warn='';var wh=0;
+if(st.kind==='zatsu'){
+var ex=blank(st.exp)?0:num(st.exp);wh=blank(st.wh)?0:num(st.wh);
+if(isNaN(ex)||ex<0||isNaN(wh)||wh<0){err('経費と源泉徴収された額は、0以上の数字で入れてください。');return;}
+add=Math.max(0,inc-ex);
+lines.push('副業の所得 '+yen(add)+'（収入 '+yen(inc)+' － 経費 '+yen(ex)+'）');
+if(inc-ex<0){lines.push('経費が収入より多く、所得は0円です。雑所得の赤字は、給与などほかの所得から差し引けません。');}
+if(st.who==='jiei'){need='必要です（確定申告に含めます）';cls='ng';}
+else if(add<=200000){need='所得税はいらない見込み';cls='ok';warn=(st.who==='kaisha'?'年末調整を受けている会社員で、':'公的年金の収入が400万円以下で、')+'副業の所得が20万円以下なので、所得税の確定申告はいらない見込みです。ただし、住民税の申告は別に必要です（お住まいの市区町村へ）。'+(wh>0?'報酬から源泉徴収された所得税は、確定申告をすれば戻ってくる場合があります。':'');}
+else{need='必要です';cls='ng';warn='副業の所得が20万円を超えるので、確定申告が必要です。期限は翌年の3月15日ごろです。';}}
+else{
+if(blank(st.main)){if(st.who!=='jiei'){res.appendChild(h('div',{cls:'kfk-note',text:'アルバイトの場合は、本業の給与の収入（額面）も入れてください。給与は本業と合わせて計算するためです。'}));return;}}
+var mn=blank(st.main)?0:num(st.main);if(isNaN(mn)||mn<0){err('本業の給与の収入は、0以上の数字で入れてください。');return;}
+add=kyuyoShotoku(mn+inc)-kyuyoShotoku(mn);
+lines.push('本業と合わせた給与所得が '+yen(add)+' 増えます（アルバイトの収入 '+yen(inc)+'。給与には経費の代わりに給与所得控除があります）');
+if(st.who==='jiei'){need='必要です（確定申告に含めます）';cls='ng';}
+else if(inc<=200000){need='所得税はいらない見込み';cls='ok';warn='年末調整を受けない2か所目の給与の収入が20万円以下なので、所得税の確定申告はいらない見込みです（ほかに副業などの所得がない場合）。住民税の申告は別に必要なことがあります。';}
+else{need='必要です';cls='ng';warn='年末調整を受けない2か所目の給与の収入が20万円を超えるので、確定申告が必要です。アルバイト先で差し引かれた所得税（源泉徴収票に書いてある額）は、確定申告で精算されます。';}}
+var itx=T===null?Math.floor(add*r):itax(T+add)-itax(T);
+var shotoku=Math.floor(itx*1.021);var jumin=Math.floor(add*0.10);
+if(cls==='ok'){shotoku=0;}
+var total=shotoku+jumin;
+res.appendChild(h('div',{cls:'kfk-big'},[
+h('div',null,['確定申告',h('b',{cls:cls,text:need})]),
+h('div',null,['増える税金の目安（所得税＋住民税）',h('b',{text:yen(total)})])]));
+for(var i=0;i<lines.length;i++){res.appendChild(h('div',{cls:'kfk-line',text:lines[i]}));}
+if(add>0){res.appendChild(h('div',{cls:'kfk-line',text:(cls==='ok'?'所得税 0円（申告がいらないため）':'所得税（復興特別所得税を含む）'+yen(shotoku))+'、住民税 '+yen(jumin)+'。'+(cls==='ok'?'':(T===null?'所得税は税率'+st.rate+'%で計算。':'課税所得 '+yen(T)+' に上乗せして計算。'))}));}
+if(st.kind==='zatsu'){if(wh>0){if(cls!=='ok'){var diff=shotoku-wh;res.appendChild(h('div',{cls:'kfk-line',text:'報酬から源泉徴収された '+yen(wh)+' を差し引くと、確定申告で'+(diff>=0?'納める所得税は約 '+yen(diff):'戻ってくる所得税は約 '+yen(-diff))+'です。'}));}}}
+if(warn){res.appendChild(h('div',{cls:'kfk-warn',text:warn}));}
+if(st.who==='jiei'){if(cls==='ng'){res.appendChild(h('div',{cls:'kfk-warn',text:'もともと確定申告をする人は、副業の所得が20万円以下でも、すべて含めて申告します。'}));}}
+if(st.kind==='zatsu'){res.appendChild(h('div',{cls:'kfk-note',text:'副業の所得の住民税は、確定申告書の「自分で納付（普通徴収）」を選ぶと、会社の給与から天引きされる住民税と分けて、自宅に納付書が届く形にできる場合があります（市区町村によります）。'}));}
+res.appendChild(h('div',{cls:'kfk-note',text:'ここでの金額は目安です。開業届を出した事業所得で青色申告をする場合は、最大65万円の控除があります。所得控除や税額控除などで、実際の税額は変わります。申告の前に、国税庁の案内や税務署で確かめてください。'}));}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'kfk-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts,cb){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;if(cb){cb();}render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kfk-lb',text:lab}),s]);}
+function drawBox(){box.textContent='';
+if(st.kind==='zatsu'){box.appendChild(h('div',{cls:'kfk-grid'},[money('副業の1年間の収入（円）','inc','例 500000'),money('副業の経費（円）','exp','なければ空欄'),money('報酬から源泉徴収された所得税（円）','wh','なければ空欄')]));
+box.appendChild(h('div',{cls:'kfk-hint',text:'経費は、副業のために使ったお金です（仕事用の道具、通信費の副業分、交通費など）。原稿料やデザイン料などは、報酬から10.21%の所得税が差し引かれていることがあります（支払調書に書いてある額）。'}));}
+else{box.appendChild(h('div',{cls:'kfk-grid'},[money('アルバイトの1年間の給与の収入（円）','inc','例 600000'),money('本業の1年間の給与の収入（額面・円）','main','例 4000000')]));}}
+function build(){
+root.textContent='';
+root.appendChild(h('div',{cls:'kfk-h',text:'副業の税金と確定申告の判定'}));
+root.appendChild(h('div',{cls:'kfk-grid'},[
+sel('副業の形','kind',[['zatsu','業務委託・ネット販売・アフィリエイトなど'],['baito','アルバイト・パート（2か所目の給与）']],drawBox),
+sel('あなたの立場','who',[['kaisha','会社員（年末調整あり）'],['nenkin','年金を受け取っている'],['jiei','自営業など確定申告をする']])]));
+box=h('div',{style:'margin-top:10px'});root.appendChild(box);drawBox();
+root.appendChild(h('div',{cls:'kfk-grid',style:'margin-top:10px'},[
+sel('所得税の税率','rate',[['5','5%（課税所得195万円未満）'],['10','10%（〜330万円未満）'],['20','20%（〜695万円未満）'],['23','23%（〜900万円未満）'],['33','33%（〜1,800万円未満）'],['40','40%（〜4,000万円未満）'],['45','45%（4,000万円以上）']]),
+money('本業の課税所得が分かれば（円）','taxable','任意')]));
+root.appendChild(h('div',{cls:'kfk-hint',text:'課税所得を入れると、税率の段階をまたぐ分も含めて計算します。会社員なら源泉徴収票の「給与所得控除後の金額」から「所得控除の額の合計額」を引いた額が目安です。'}));
+res=h('div',{cls:'kfk-res','aria-live':'polite'});root.appendChild(res);
+render();}
+build();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>副業の形を選ぶ（業務委託・ネット販売などか、アルバイトか）</li>
+<li>1月〜12月の1年間の副業の収入と、経費を入れる（「30万」のように万円でも入れられます）。アルバイトなら、本業の給与の収入も入れる</li>
+<li>あなたの立場と、所得税の税率を選ぶ。本業の課税所得が分かれば、そちらを入れるとより正確になる</li>
+</ol>
+<h2>副業の「20万円」は収入ではなく所得</h2>
+<p>会社員の確定申告の基準になる「20万円」は、副業の<b>収入から経費を引いた所得</b>です。売上が30万円でも、経費が15万円なら所得は15万円で、所得税の確定申告はいりません。</p>
+<ul>
+<li><b>業務委託・ネット販売・アフィリエイトなど（雑所得）</b>：所得 ＝ 収入 － 経費。所得が20万円を超えたら確定申告が必要です。</li>
+<li><b>アルバイトの掛け持ち（2か所目の給与）</b>：年末調整を受けない給与の<b>収入</b>が20万円を超えたら、確定申告が必要です。給与には経費の代わりに給与所得控除があり、本業の給与と合わせて計算します。</li>
+</ul>
+<p>どちらも、所得税の申告がいらない場合でも、住民税の申告は別に必要です。また、医療費控除やふるさと納税（ワンストップ特例を使わない場合）で確定申告をするときは、20万円以下の副業の所得も含めて申告します。</p>
+<h2>副業で増える税金の早見表</h2>
+<div class="tbl"><table>
+<caption>会社員が業務委託などの副業をした場合の、所得税＋住民税の目安</caption>
+<thead><tr><th>副業の所得</th><th>税率5%の人</th><th>税率10%の人</th><th>税率20%の人</th></tr></thead>
+<tbody>
+<tr><th>10万円</th><td>約1万円※</td><td>約1万円※</td><td>約1万円※</td></tr>
+<tr><th>20万円</th><td>約2万円※</td><td>約2万円※</td><td>約2万円※</td></tr>
+<tr><th>30万円</th><td>約4.5万円</td><td>約6.1万円</td><td>約9.1万円</td></tr>
+<tr><th>50万円</th><td>約7.6万円</td><td>約10.1万円</td><td>約15.2万円</td></tr>
+<tr><th>100万円</th><td>約15.1万円</td><td>約20.2万円</td><td>約30.4万円</td></tr>
+<tr><th>200万円</th><td>約30.2万円</td><td>約40.4万円</td><td>約60.8万円</td></tr>
+</tbody>
+</table></div>
+<p class="note">※所得が20万円以下なので所得税の確定申告がいらず、住民税（10%）だけの場合です。所得が増えて税率の段階が上がる分は、課税所得を入れると計算できます。</p>
+<h2>副業の経費になるもの</h2>
+<ul>
+<li>副業のために買った道具・ソフト・本（高額なものは、何年かに分けて経費にします）</li>
+<li>通信費・電気代のうち、副業に使った分（使った時間や割合で分ける）</li>
+<li>打ち合わせや仕入れのための交通費、販売サイトの手数料、送料</li>
+</ul>
+<p>私的な支出と分けられないものは経費にできません。領収書やレシート、支払いの記録を残しておきます。</p>
+<h2>よくある質問</h2>
+<h3>副業が会社に知られないようにできますか？</h3>
+<p>業務委託やネット販売など給与以外の副業なら、確定申告書の住民税の欄で「自分で納付（普通徴収）」を選ぶと、副業分の住民税の納付書が自宅に届く形にできる場合があります。アルバイトの給与は、原則として本業の給与と合わせて会社から天引き（特別徴収）されます。会社の就業規則で副業が認められているかも確かめておきましょう。</p>
+<h3>副業が赤字のときはどうなりますか？</h3>
+<p>雑所得の赤字は、給与などほかの所得から差し引けません。開業届を出して事業として行っている場合（事業所得）は、赤字を給与と差し引きできることがありますが、事業と認められるには継続して営んでいる実態が必要です。</p>
+<h3>メルカリなどで不用品を売ったお金は副業ですか？</h3>
+<p>家にある服や家具など、生活で使っていたものを売ったお金には、原則として税金がかかりません（1個30万円を超える貴金属や美術品などは除く）。仕入れて売るなど、利益を目的にくり返し売っている場合は、副業の所得になります。</p>
+<h3>確定申告をしなかったらどうなりますか？</h3>
+<p>申告が必要なのにしなかった場合は、本来の税金に加えて、無申告加算税や延滞税がかかることがあります。気づいたら早めに申告すると、加算される税金が軽くなります。</p>
+<p>確定申告の時期には、<a href="../iryouhi-koujo/">医療費控除の計算</a>や<a href="../ichiji-shotoku/">一時所得の税金計算</a>もあわせて使えます。</p>
+<p class="note">ここでの計算は目安です。実際の税額は、所得控除や税額控除、ほかの所得によって変わります。申告の前に、国税庁の案内や税務署で確かめてください。</p>
+<section class="shop"><h2>楽天市場で探す<span class="pr">広告</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F" target="_blank" rel="sponsored noopener">確定申告の本</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F" target="_blank" rel="sponsored noopener">家計簿・マネーノート</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F" target="_blank" rel="sponsored noopener">大きな数字の電卓</a></li></ul><p>楽天市場の検索結果を開きます。リンクから購入があると、運営者に紹介料が入ります。</p></section><section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../iryouhi-koujo/">医療費控除の計算</a>：確定申告で医療費控除がいくら戻るかを計算</li><li><a href="../ichiji-shotoku/">一時所得の税金計算</a>：懸賞・保険の満期金など一時所得の税金を計算</li></ul></section><section class="related"><h2>ほかのツール</h2><ul><li><a href="../ichiji-shotoku/">一時所得の税金計算</a>（お金・税金）</li><li><a href="../iryouhi-koujo/">医療費控除の計算</a>（お金・税金）</li><li><a href="../taishokukin-zeikin/">退職金の税金計算</a>（お金・税金）</li><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-kitaichi/">競馬の期待値計算</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../keiba-zeikin/">競馬の税金計算</a>（競馬）</li><li><a href="../keiba-win5/">WIN5の点数・金額計算</a>（競馬）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>（ゲーム）</li><li><a href="../kasoku-keisan/">加速アイテムの合計時間計算</a>（ゲーム）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の払戻・排出率・試合日時は、公式の情報で確かめてください。</p><p>© 2026 まひろつーる</p></div></footer></body></html>
