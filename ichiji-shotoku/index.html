@@ -1,0 +1,169 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>一時所得の税金計算ツール（保険の満期金・懸賞・競馬・ふるさと納税）｜まひろつーる</title><meta name="description" content="一時所得にかかる税金（所得税・住民税）の目安と、確定申告が必要かどうかを計算する無料ツール。生命保険の満期金・解約返戻金、懸賞の賞金、競馬の払戻、ふるさと納税の返礼品をまとめて入れられます。特別控除50万円と2分の1の計算、税額の早見表つき。"><link rel="canonical" href="https://mahirotools.com/ichiji-shotoku/"><meta property="og:title" content="一時所得の税金計算ツール（保険の満期金・懸賞・競馬・ふるさと納税）｜まひろつーる"><meta property="og:description" content="一時所得にかかる税金（所得税・住民税）の目安と、確定申告が必要かどうかを計算する無料ツール。生命保険の満期金・解約返戻金、懸賞の賞金、競馬の払戻、ふるさと納税の返礼品をまとめて入れられます。特別控除50万円と2分の1の計算、税額の早見表つき。"><meta property="og:url" content="https://mahirotools.com/ichiji-shotoku/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/ichiji-shotoku.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "一時所得の税金計算ツール（保険の満期金・懸賞・競馬・ふるさと納税）", "description": "一時所得にかかる税金（所得税・住民税）の目安と、確定申告が必要かどうかを計算する無料ツール。生命保険の満期金・解約返戻金、懸賞の賞金、競馬の払戻、ふるさと納税の返礼品をまとめて入れられます。特別控除50万円と2分の1の計算、税額の早見表つき。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/ichiji-shotoku/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ お金・税金 ＞ 一時所得の税金計算</p><h1>一時所得の税金計算ツール（保険の満期金・懸賞・競馬・ふるさと納税）</h1><p class="lead">生命保険の満期金や解約返戻金、懸賞の賞金、競馬の払戻、ふるさと納税の返礼品などの「一時所得」にかかる税金（所得税と住民税）の目安と、確定申告が必要かどうかを計算します。種類の違う一時所得も、まとめて入れられます。</p>
+<div id="kich-root" class="kich"></div>
+<style>
+.kich{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kich *{box-sizing:border-box}
+.kich-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kich-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kich input,.kich select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kich input{text-align:right}
+.kich-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kich-full{grid-column:1 / -1}
+.kich-item{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px;margin:0 0 8px}
+.kich-ihd{display:flex;gap:8px;align-items:center;margin:0 0 8px}
+.kich-ihd select{flex:1}
+.kich-btn{font:inherit;font-size:.85em;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--a);cursor:pointer;white-space:nowrap}
+.kich-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kich-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px}
+.kich-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kich-big div{font-size:.8em;color:var(--sub)}
+.kich-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kich-big b.ok{color:var(--ok)}
+.kich-big b.ng{color:var(--bad)}
+.kich-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kich-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kich-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kich-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kich{padding:12px}.kich-big b{font-size:1.2em}.kich-grid{grid-template-columns:1fr}}
+</style>
+<script>
+(function(){
+var root=document.getElementById('kich-root');
+if(!root){return;}
+var TYPES={
+hoken:{name:'生命保険の満期金・解約返戻金（一時金）',inc:'受け取った金額（円）',exp:'自分が払い込んだ保険料の合計（円）',hint:'保険料を自分で払っていた場合です。ほかの人が払っていた保険の満期金は、贈与税などの対象で、一時所得ではありません。'},
+keiba:{name:'競馬・競輪・競艇・オートレースの払戻',inc:'1年間の払戻の合計（円）',exp:'当たり券の購入額の合計（円）',hint:'外れ券の購入額は、原則として差し引けません。'},
+kensho:{name:'懸賞・クイズの賞金や賞品',inc:'賞金、賞品の時価（円）',exp:'受け取るために直接かかった費用（円）',hint:'物でもらった賞品も、その時価で数えます。'},
+furusato:{name:'ふるさと納税の返礼品',inc:'1年間の返礼品の価値の合計（円）',exp:'差し引ける費用（ふつうは0円）',hint:'寄付した金額は差し引けません。返礼品の価値は、寄付額の3割ほどが目安です。'},
+other:{name:'そのほかの一時所得（法人からの贈与など）',inc:'受け取った金額（円）',exp:'受け取るために直接かかった費用（円）',hint:''}};
+var ORDER=['hoken','keiba','kensho','furusato','other'];
+var st={items:[{type:'hoken',inc:'',exp:''}],who:'kaisha',side:'',rate:'10',taxable:''};
+var res=null;var list=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function render(){
+res.textContent='';
+var inc=0;var exp=0;var used=0;var parts=[];
+for(var i=0;i<st.items.length;i++){var it=st.items[i];
+if(blank(it.inc)){if(blank(it.exp)){continue;}res.appendChild(h('div',{cls:'kich-err',text:(i+1)+'つ目：受け取った金額を入れてください。'}));return;}
+var a=num(it.inc);var b=blank(it.exp)?0:num(it.exp);
+if(isNaN(a)||isNaN(b)||a<0||b<0){res.appendChild(h('div',{cls:'kich-err',text:(i+1)+'つ目：金額は0以上の数字で入れてください（「100万」のような書き方もできます）。'}));return;}
+inc+=a;exp+=b;used++;parts.push(TYPES[it.type].name.replace(/（.*）/,'')+' '+yen(a-b));}
+if(used===0){res.appendChild(h('div',{cls:'kich-note',text:'1年間（1月〜12月）に受け取った一時所得の金額を入れると、税金の目安と確定申告がいるかを計算します。'}));return;}
+var sd=blank(st.side)?0:num(st.side);
+if(isNaN(sd)||sd<0){res.appendChild(h('div',{cls:'kich-err',text:'給与以外の所得は0以上の数字で入れてください。'}));return;}
+var T=blank(st.taxable)?null:num(st.taxable);
+if(T!==null){if(isNaN(T)||T<0){res.appendChild(h('div',{cls:'kich-err',text:'課税所得は0以上の数字で入れてください。'}));return;}}
+var gross=Math.max(0,inc-exp);var ded=Math.min(500000,gross);var ichiji=gross-ded;var half=Math.floor(ichiji/2);
+var r=Number(st.rate)/100;
+var itx=T===null?Math.floor(half*r):itax(T+half)-itax(T);
+var free=st.who!=='jiei'?(half+sd<=200000):false;
+var shotoku=free?0:Math.floor(itx*1.021);var jumin=Math.floor(half*0.10);var total=shotoku+jumin;
+var need='';var cls='';
+if(ichiji===0){need='いりません（一時所得0円）';cls='ok';}
+else if(st.who==='jiei'){need='必要です（確定申告に含めます）';cls='ng';}
+else if(free){need='所得税はいらない見込み';cls='ok';}
+else{need='必要です';cls='ng';}
+res.appendChild(h('div',{cls:'kich-big'},[
+h('div',null,['税金の目安（所得税＋住民税）',h('b',{text:yen(total)})]),
+h('div',null,['確定申告',h('b',{cls:cls,text:need})])]));
+if(used>1){res.appendChild(h('div',{cls:'kich-line',text:'内訳（収入－費用）：'+parts.join('、')}));}
+res.appendChild(h('div',{cls:'kich-line',text:'一時所得 '+yen(ichiji)+'（収入 '+yen(inc)+' － 費用 '+yen(exp)+' － 特別控除 '+yen(ded)+'）'}));
+if(inc-exp<0){res.appendChild(h('div',{cls:'kich-line',text:'収入より費用が多いので、一時所得は0円です。この赤字は、給与などほかの所得から差し引けません。'}));}
+res.appendChild(h('div',{cls:'kich-line',text:'ほかの所得と合算する額は、その2分の1の '+yen(half)+'。'}));
+if(half>0){res.appendChild(h('div',{cls:'kich-line',text:free?'所得税 0円（申告がいらないため）、住民税 '+yen(jumin)+'。':'所得税（復興特別所得税を含む）'+yen(shotoku)+'、住民税 '+yen(jumin)+'。'+(T===null?'所得税は税率'+st.rate+'%で計算。':'課税所得 '+yen(T)+' に上乗せして計算。')}));}
+if(ichiji>0){
+if(st.who==='jiei'){res.appendChild(h('div',{cls:'kich-warn',text:'確定申告をする人は、金額にかかわらず、一時所得の2分の1をほかの所得に足して申告します。'}));}
+else if(free){res.appendChild(h('div',{cls:'kich-warn',text:(st.who==='kaisha'?'年末調整を受けている会社員（給与収入2,000万円以下）で、':'公的年金の収入が400万円以下で、')+'給与・年金以外の所得（この2分の1の額＋副業など）が合計20万円以下なので、所得税の確定申告はいらない見込みです。ただし、住民税の申告は別に必要です。上の住民税の額は、その申告をしたときの目安です。医療費控除などで確定申告をするときは、この分も含めて申告します。'}));}
+else{res.appendChild(h('div',{cls:'kich-warn',text:'給与・年金以外の所得（この2分の1の額＋副業など）が20万円を超えるので、確定申告が必要です。期限は、受け取った翌年の3月15日ごろです。'}));}}
+if(st.who!=='jiei'){var room=Math.max(0,200000-sd);var lim=500000+room*2;
+res.appendChild(h('div',{cls:'kich-note',text:'目安：副業などの所得が '+yen(sd)+' なら、一時所得の「収入－費用」の合計が1年で '+yen(lim)+' までなら、所得税の確定申告はいらない計算です。'}));}
+res.appendChild(h('div',{cls:'kich-note',text:'ここでの金額は目安です。所得控除や税額控除などで、実際の税額は変わります。申告の前に、国税庁の案内や税務署で確かめてください。'}));}
+function money(lab,obj,key,ph){return h('label',null,[h('div',{cls:'kich-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:obj[key],'aria-label':lab,oninput:function(e){obj[key]=e.target.value;render();}})]);}
+function drawItems(){
+list.textContent='';
+for(var i=0;i<st.items.length;i++){(function(i){var it=st.items[i];var T=TYPES[it.type];
+var s=h('select',{'aria-label':(i+1)+'つ目の種類',onchange:function(e){it.type=e.target.value;drawItems();render();}});
+for(var k=0;k<ORDER.length;k++){var o=h('option',{value:ORDER[k],text:TYPES[ORDER[k]].name});if(ORDER[k]===it.type){o.selected=true;}s.appendChild(o);}
+var hd=h('div',{cls:'kich-ihd'},[s,st.items.length>1?h('button',{type:'button',cls:'kich-btn',text:'消す','aria-label':(i+1)+'つ目を消す',onclick:function(){st.items.splice(i,1);drawItems();render();}}):null]);
+list.appendChild(h('div',{cls:'kich-item'},[hd,h('div',{cls:'kich-grid'},[money(T.inc,it,'inc','例 1000000'),money(T.exp,it,'exp','なければ空欄')]),T.hint?h('div',{cls:'kich-hint',text:T.hint}):null]));})(i);}}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kich-lb',text:lab}),s]);}
+function build(){
+root.textContent='';
+root.appendChild(h('div',{cls:'kich-h',text:'一時所得の税金計算'}));
+list=h('div');root.appendChild(list);drawItems();
+root.appendChild(h('div',{style:'margin:0 0 12px'},[h('button',{type:'button',cls:'kich-btn',text:'＋ ほかの一時所得を足す',onclick:function(){st.items.push({type:'keiba',inc:'',exp:''});drawItems();render();}})]));
+root.appendChild(h('div',{cls:'kich-grid'},[
+sel('あなたの立場','who',[['kaisha','会社員（年末調整あり）'],['nenkin','年金を受け取っている'],['jiei','自営業など確定申告をする']]),
+money('副業など、給与以外の所得（円）',st,'side','なければ空欄'),
+sel('所得税の税率','rate',[['5','5%（課税所得195万円未満）'],['10','10%（〜330万円未満）'],['20','20%（〜695万円未満）'],['23','23%（〜900万円未満）'],['33','33%（〜1,800万円未満）'],['40','40%（〜4,000万円未満）'],['45','45%（4,000万円以上）']]),
+money('課税所得が分かれば（円）',st,'taxable','任意')]));
+root.appendChild(h('div',{cls:'kich-note',text:'課税所得を入れると、税率の欄より正確に（税率の段階をまたぐ分も）計算します。会社員なら源泉徴収票の「給与所得控除後の金額」から「所得控除の額の合計額」を引いた額が目安です。'}));
+res=h('div',{cls:'kich-res','aria-live':'polite'});root.appendChild(res);
+render();}
+build();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>一時所得の種類を選び、1年間（1月〜12月）に受け取った金額と、それを得るためにかかった費用を入れる（「100万」のように万円でも入れられます）</li>
+<li>ほかにも一時所得があれば、「ほかの一時所得を足す」で行を増やす</li>
+<li>あなたの立場（会社員・年金・自営業など）と、副業などの所得があればその額を選ぶ・入れる</li>
+<li>所得税の税率を選ぶ。課税所得が分かれば、そちらを入れるとより正確になる</li>
+</ol>
+<h2>一時所得の計算のしかた</h2>
+<ol>
+<li>一時所得 ＝ 1年間の一時所得の収入の合計 － 収入を得るために直接かかった費用の合計 － 特別控除（最高50万円）</li>
+<li>その2分の1を、給与などほかの所得に足す</li>
+<li>足した分に、所得税（税率5〜45%、復興特別所得税2.1%を上乗せ）と住民税（10%）がかかる</li>
+</ol>
+<p>特別控除の50万円は、一時所得の種類ごとではなく、1年間の合計に対して1回だけです。たとえば、保険の満期で30万円、競馬で30万円の黒字なら、合計60万円から50万円を引いた10万円が一時所得です。</p>
+<h2>主な一時所得と、差し引ける費用</h2>
+<div class="tbl"><table>
+<thead><tr><th>一時所得</th><th>収入</th><th>差し引ける費用</th></tr></thead>
+<tbody>
+<tr><th>生命保険の満期金・解約返戻金（一時金で受け取る）</th><td>受け取った金額</td><td>自分が払い込んだ保険料の合計</td></tr>
+<tr><th>競馬・競輪・競艇・オートレースの払戻</th><td>払戻の合計</td><td>当たり券の購入額（外れ券は原則として差し引けない）</td></tr>
+<tr><th>懸賞・クイズの賞金や賞品</th><td>賞金、賞品の時価</td><td>受け取るために直接かかった費用</td></tr>
+<tr><th>ふるさと納税の返礼品</th><td>返礼品の価値</td><td>なし（寄付した金額は差し引けない）</td></tr>
+</tbody>
+</table></div>
+<p class="note">宝くじやtoto（スポーツくじ）の当せん金は、税金がかからないので一時所得に入れません。生命保険の満期金でも、保険料をほかの人が払っていたものは贈与税などの対象です。年金の形で受け取る保険金は、雑所得です。一時払いの養老保険などを5年以内に満期・解約したときは、受け取るときに税金が差し引かれて終わる仕組み（源泉分離課税）なので、このツールでは計算しません。</p>
+<h2>一時所得の税金の早見表</h2>
+<div class="tbl"><table>
+<caption>1年間の「収入－費用」ごとの、所得税＋住民税の目安</caption>
+<thead><tr><th>収入－費用</th><th>合算する額</th><th>課税所得200万円の人</th><th>課税所得500万円の人</th></tr></thead>
+<tbody>
+<tr><th>50万円</th><td>0円</td><td>0円</td><td>0円</td></tr>
+<tr><th>60万円</th><td>5万円</td><td>約5千円※</td><td>約5千円※</td></tr>
+<tr><th>100万円</th><td>25万円</td><td>約5.1万円</td><td>約7.6万円</td></tr>
+<tr><th>150万円</th><td>50万円</td><td>約10.1万円</td><td>約15.2万円</td></tr>
+<tr><th>200万円</th><td>75万円</td><td>約15.2万円</td><td>約22.8万円</td></tr>
+<tr><th>300万円</th><td>125万円</td><td>約25.3万円</td><td>約38万円</td></tr>
+<tr><th>500万円</th><td>225万円</td><td>約55.2万円</td><td>約69.4万円</td></tr>
+</tbody>
+</table></div>
+<p class="note">所得控除などは変わらないとした場合の目安です。合算した額で所得税の税率の段階が上がる分も含めて計算しています。※は、ほかに所得がない会社員の場合です。所得税の申告がいらないので、住民税だけになります。</p>
+<h2>確定申告がいるかどうか</h2>
+<ul>
+<li><b>会社員（1か所から給与を受け、年末調整を受けている）</b>：給与以外の所得の合計が20万円以下なら、所得税の確定申告はいりません。一時所得は「2分の1」で数えるので、ほかに所得がなければ「収入－費用」が1年で90万円までが目安です。</li>
+<li><b>年金を受け取っている人</b>：公的年金などの収入が400万円以下で、年金以外の所得が20万円以下なら、所得税の確定申告はいりません。</li>
+<li><b>自営業など、もともと確定申告をする人</b>：金額にかかわらず、一時所得の2分の1を足して申告します。</li>
+</ul>
+<p>所得税の申告がいらない場合でも、住民税の申告は別に必要です。また、医療費控除やふるさと納税などで確定申告をするときは、20万円以下の分も含めて申告します。</p>
+<h2>よくある質問</h2>
+<h3>生命保険の満期金300万円を受け取りました。税金はかかりますか？</h3>
+<p>自分で払った保険料の合計が240万円なら、差し引き60万円から特別控除50万円を引いた10万円が一時所得で、合算する額は5万円です。ほかに所得がない会社員なら所得税の確定申告はいらず、住民税が約5千円です。保険料の合計が250万円以上なら、一時所得は0円です。</p>
+<h3>解約返戻金が払い込んだ保険料より少ない場合は？</h3>
+<p>一時所得は0円で、税金はかかりません。ただし、その赤字を給与などほかの所得から差し引くことはできません。同じ年のほかの一時所得（競馬の払戻など）とは、合計して計算します。</p>
+<h3>ふるさと納税の返礼品にも税金がかかりますか？</h3>
+<p>返礼品は一時所得です。ただし特別控除が50万円あるので、返礼品だけなら、1年間の価値の合計が50万円を超えなければ一時所得は0円です。返礼品の価値を寄付額の3割とすると、寄付が約167万円までの目安です。</p>
+<h3>競馬の払戻だけを計算したいときは？</h3>
+<p>競馬の払戻だけなら、<a href="../keiba-zeikin/">競馬の税金計算</a>も使えます。1回ごとの払戻を合計するには、<a href="../keiba-haitou/">競馬の払い戻し計算</a>が便利です。</p>
+<p class="note">ここでの計算は目安です。実際の税額は、所得控除や税額控除、ほかの所得によって変わります。申告の前に、国税庁の案内や税務署で確かめてください。</p>
+<section class="shop"><h2>楽天市場で探す<span class="pr">広告</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F" target="_blank" rel="sponsored noopener">確定申告の本</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F" target="_blank" rel="sponsored noopener">家計簿・マネーノート</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F" target="_blank" rel="sponsored noopener">大きな数字の電卓</a></li></ul><p>楽天市場の検索結果を開きます。リンクから購入があると、運営者に紹介料が入ります。</p></section><section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../keiba-zeikin/">競馬の税金計算</a>：競馬の払戻だけの税金を計算</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>：1回ごとの払戻を合計する</li></ul></section><section class="related"><h2>ほかのツール</h2><ul><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-kitaichi/">競馬の期待値計算</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../keiba-zeikin/">競馬の税金計算</a>（競馬）</li><li><a href="../keiba-win5/">WIN5の点数・金額計算</a>（競馬）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>（ゲーム）</li><li><a href="../kasoku-keisan/">加速アイテムの合計時間計算</a>（ゲーム）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の払戻・排出率・試合日時は、公式の情報で確かめてください。</p><p>© 2026 まひろつーる</p></div></footer></body></html>
