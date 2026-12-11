@@ -1,0 +1,117 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>年収の手取り計算ツール（2026年・社会保険料と税金を引いた額・早見表つき）｜まひろつーる</title><meta name="description" content="会社員の年収（額面）から、社会保険料（健康保険・厚生年金・雇用保険・子ども・子育て支援金）、所得税、住民税を引いた手取りの目安を計算する無料ツール。2026年分の基礎控除・給与所得控除の改正と2026年度の料率に対応。年収別の早見表つき。"><link rel="canonical" href="https://mahirotools.com/nenshu-tedori/"><meta property="og:title" content="年収の手取り計算ツール（2026年・社会保険料と税金を引いた額・早見表つき）｜まひろつーる"><meta property="og:description" content="会社員の年収（額面）から、社会保険料（健康保険・厚生年金・雇用保険・子ども・子育て支援金）、所得税、住民税を引いた手取りの目安を計算する無料ツール。2026年分の基礎控除・給与所得控除の改正と2026年度の料率に対応。年収別の早見表つき。"><meta property="og:url" content="https://mahirotools.com/nenshu-tedori/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/nenshu-tedori.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "年収の手取り計算ツール（2026年・社会保険料と税金を引いた額・早見表つき）", "description": "会社員の年収（額面）から、社会保険料（健康保険・厚生年金・雇用保険・子ども・子育て支援金）、所得税、住民税を引いた手取りの目安を計算する無料ツール。2026年分の基礎控除・給与所得控除の改正と2026年度の料率に対応。年収別の早見表つき。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/nenshu-tedori/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ お金・税金 ＞ 年収の手取り計算</p><h1>年収の手取り計算ツール（2026年・社会保険料と税金を引いた額・早見表つき）</h1><p class="lead">会社員の年収（額面）を入れると、社会保険料・所得税・住民税を引いた1年の手取りと、1か月あたりの手取りの目安を計算します。2026年分の税金の改正と、2026年度の社会保険料率に合わせた計算です。</p>
+<div id="ktd-root" class="ktd"></div>
+<style>
+.ktd{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.ktd *{box-sizing:border-box}
+.ktd-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.ktd-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.ktd input,.ktd select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.ktd input{text-align:right}
+.ktd-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.ktd-full{grid-column:1 / -1}
+.ktd-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.ktd-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.ktd-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.ktd-big div{font-size:.8em;color:var(--sub)}
+.ktd-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.ktd-big b.ok{color:var(--ok)}
+.ktd-big b.ng{color:var(--bad)}
+.ktd-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.ktd-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.ktd-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.ktd-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.ktd{padding:12px}.ktd-big b{font-size:1.2em}.ktd-grid{grid-template-columns:1fr}}
+.ktd-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.ktd-wall.over{background:#fff7f6}.ktd-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.ktd-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.ktd-tag.ok{background:#e3f3ea;color:var(--ok)}.ktd-tag.ng{background:#fde8e6;color:var(--bad)}.ktd-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.ktd-chk{display:flex;align-items:flex-start;font-size:.88em}.ktd-res a{color:var(--a)}@media (max-width:420px){.ktd-chks{grid-template-columns:1fr}}
+</style>
+<script>
+(function(){
+var root=document.getElementById('ktd-root');
+if(!root){return;}
+var st={inc:'',age:'u40',spouse:'none',n1:'0',n2:'0',kenpo:'9.90'};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+function err(t){res.appendChild(h('div',{cls:'ktd-err',text:t}));}
+function render(){
+res.textContent='';
+if(blank(st.inc)){res.appendChild(h('div',{cls:'ktd-note',text:'会社員の年収（額面）を入れると、社会保険料・所得税・住民税を引いた手取りの目安を計算します。'}));return;}
+var inc=num(st.inc);var kr=num(st.kenpo);
+if(isNaN(inc)||inc<0){err('年収は0以上の数字で入れてください（「500万」のような書き方もできます）。');return;}
+if(isNaN(kr)||kr<0||kr>20){err('健康保険料率は、0〜20の数字（%）で入れてください。');return;}
+var kp=(kr/2+(st.age==='kaigo'?0.81:0)+0.115)/100;
+var kenpo=Math.floor(Math.min(inc,22410000)*kp);var nen=Math.floor(Math.min(inc,10800000)*0.0915);var koyo=Math.floor(inc*0.005);
+var sha=kenpo+nen+koyo;
+var b=base({inc:inc,sha:sha,spouse:st.spouse,n1:Number(st.n1),n2:Number(st.n2),other:0});
+var itx=Math.floor(itax(b.ti)*1.021);
+var jumin=b.g<=450000?0:b.wari+5000;
+var net=inc-sha-itx-jumin;
+res.appendChild(h('div',{cls:'ktd-big'},[
+h('div',null,['1年の手取りの目安',h('b',{text:yen(net)})]),
+h('div',null,['1か月あたり（12で割った額）',h('b',{text:yen(Math.floor(net/12))})])]));
+res.appendChild(h('div',{cls:'ktd-line',text:'手取りは年収の約'+(inc>0?Math.round(net/inc*1000)/10:0)+'%です。'}));
+res.appendChild(h('div',{cls:'ktd-line',text:'社会保険料 '+yen(sha)+'（健康保険 '+yen(kenpo)+'、厚生年金 '+yen(nen)+'、雇用保険 '+yen(koyo)+'）'}));
+res.appendChild(h('div',{cls:'ktd-line',text:'所得税 '+yen(itx)+'（復興特別所得税を含む。課税所得 '+yen(b.ti)+'、税率 '+Math.round(mrate(b.ti)*100)+'%）'}));
+res.appendChild(h('div',{cls:'ktd-line',text:'住民税 '+yen(jumin)+'（所得割 '+yen(b.wari)+'＋均等割など5,000円。翌年の6月から引かれる分）'}));
+res.appendChild(h('div',{cls:'ktd-note',text:'2026年分（令和8年分）の税金と、2026年度の協会けんぽ（全国平均9.90%。子ども・子育て支援金0.115%を含む）の料率で計算した目安です。社会保険料は年収に料率をかけた概算で、実際は月ごとの標準報酬月額で決まります。住民税は前の年の所得にかかるので、実際に引かれるのは翌年です。生命保険料控除やiDeCoなどがあると、手取りは増えます。'}));}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'ktd-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'ktd-lb',text:lab}),s]);}
+var cnt=[['0','0人'],['1','1人'],['2','2人'],['3','3人'],['4','4人']];
+root.appendChild(h('div',{cls:'ktd-h',text:'年収の手取り計算（2026年）'}));
+root.appendChild(h('div',{cls:'ktd-grid'},[money('年収（額面・ボーナス込み・円）','inc','例 5000000'),sel('年齢','age',[['u40','40歳未満・65歳以上'],['kaigo','40〜64歳（介護保険料あり）']]),
+sel('配偶者','spouse',[['none','いない・共働き（控除なし）'],['koujo','配偶者控除あり（配偶者の年収136万円以下）']]),money('健康保険料率（%・会社と合わせた率）','kenpo','9.90'),
+sel('16〜18歳・23歳以上の扶養家族','n1',cnt),sel('19〜22歳の扶養家族','n2',cnt)]));
+root.appendChild(h('div',{cls:'ktd-hint',text:'16歳未満の子どもは、扶養控除がないので数に入れません。健康保険組合に入っている人は、給与明細の料率を入れてください。'}));
+res=h('div',{cls:'ktd-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>年収（額面・ボーナス込み）を入れる（「500万」のように万円でも入れられます）</li>
+<li>年齢（40〜64歳は介護保険料あり）と、配偶者・扶養家族を選ぶ</li>
+<li>健康保険組合に入っている人は、給与明細の料率を入れる</li>
+</ol>
+<h2>年収別の手取りの早見表（2026年）</h2>
+<div class="tbl"><table>
+<caption>40歳未満・協会けんぽ（全国平均）の会社員の手取りの目安</caption>
+<thead><tr><th>年収</th><th>独身・共働き</th><th>配偶者控除あり</th></tr></thead>
+<tbody>
+<tr><th>200万円</th><td>約165万円</td><td>約169万円</td></tr>
+<tr><th>300万円</th><td>約241万円</td><td>約247万円</td></tr>
+<tr><th>400万円</th><td>約318万円</td><td>約323万円</td></tr>
+<tr><th>500万円</th><td>約393万円</td><td>約398万円</td></tr>
+<tr><th>600万円</th><td>約466万円</td><td>約473万円</td></tr>
+<tr><th>700万円</th><td>約532万円</td><td>約541万円</td></tr>
+<tr><th>800万円</th><td>約594万円</td><td>約605万円</td></tr>
+<tr><th>1,000万円</th><td>約713万円</td><td>約724万円</td></tr>
+<tr><th>1,200万円</th><td>約837万円</td><td>約837万円</td></tr>
+<tr><th>1,500万円</th><td>約1,009万円</td><td>約1,009万円</td></tr>
+<tr><th>2,000万円</th><td>約1,275万円</td><td>約1,275万円</td></tr>
+</tbody></table></div>
+<p>年収500万円なら手取りは約8割、1,000万円なら約7割です。年収が上がるほど、所得税の税率が上がるので、手取りの割合は下がります。年収1,000万円を超えると配偶者控除がなくなります。</p>
+<h2>年収から引かれるもの</h2>
+<ul>
+<li><b>社会保険料（約15%）</b>：健康保険4.95%、厚生年金9.15%、雇用保険0.5%、子ども・子育て支援金0.115%（2026年4月分から）。40〜64歳は介護保険料0.81%も加わります。</li>
+<li><b>所得税（5〜45%）</b>：年収から給与所得控除・社会保険料・基礎控除などを引いた課税所得にかかります。2026年分は基礎控除が上がり（年収850万円くらいまでの人は特に大きく）、ほとんどの人の所得税が少し下がりました。</li>
+<li><b>住民税（約10%）</b>：課税所得に10%と、均等割など5,000円。前の年の所得にかかるので、引かれるのは翌年の6月からです。</li>
+</ul>
+<h2>よくある質問</h2>
+<h3>月の手取りが計算より少ないのはなぜですか？</h3>
+<p>ボーナスがある人は、年収をボーナス込みで12で割ると、毎月の給与の手取りより多くなります。また、社会保険料は4〜6月の給与で決まる「標準報酬月額」で計算されるので、実際の額とはずれます。</p>
+<h3>手取りを増やす方法はありますか？</h3>
+<p>iDeCoの掛金や生命保険料は所得控除になり、税金が減ります。ふるさと納税は、自己負担2,000円で返礼品を受け取れます。</p>
+<p>あわせて、<a href="../bonus-tedori/">ボーナスの手取り計算</a>、<a href="../furusato-jougen/">ふるさと納税の上限額の計算</a>、<a href="../nenmatsu-kanpu/">年末調整で戻る税金の計算</a>も使えます。</p>
+<p class="note">ここでの計算は目安です。社会保険料は年収に料率をかけた概算で、実際は標準報酬月額で決まります。健康保険の料率は都道府県や健康保険組合によって違います。2026年12月時点で国税庁のサイトが止まっていたため、改正の内容は改正を解説した資料で確かめています。</p>
+<section class="shop"><h2>楽天市場で探す<span class="pr">広告</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F" target="_blank" rel="sponsored noopener">確定申告の本</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F" target="_blank" rel="sponsored noopener">家計簿・マネーノート</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F" target="_blank" rel="sponsored noopener">大きな数字の電卓</a></li></ul><p>楽天市場の検索結果を開きます。リンクから購入があると、運営者に紹介料が入ります。</p></section><section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../bonus-tedori/">ボーナスの手取り計算</a>：ボーナスの手取りを計算</li><li><a href="../furusato-jougen/">ふるさと納税の上限額の計算</a>：ふるさと納税の上限額を計算</li></ul></section><section class="related"><h2>ほかのツール</h2><ul><li><a href="../ichiji-shotoku/">一時所得の税金計算</a>（お金・税金）</li><li><a href="../iryouhi-koujo/">医療費控除の計算</a>（お金・税金）</li><li><a href="../fukugyou-zeikin/">副業の税金と確定申告の判定</a>（お金・税金）</li><li><a href="../taishokukin-zeikin/">退職金の税金計算</a>（お金・税金）</li><li><a href="../furusato-jougen/">ふるさと納税の上限額の計算</a>（お金・税金）</li><li><a href="../bonus-tedori/">ボーナスの手取り計算</a>（お金・税金）</li><li><a href="../nenmatsu-kanpu/">年末調整・確定申告で戻る税金の計算</a>（お金・税金）</li><li><a href="../nenshu-kabe/">年収の壁の判定</a>（お金・税金）</li><li><a href="../kakutei-hantei/">確定申告がいるかの判定</a>（お金・税金）</li><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-kitaichi/">競馬の期待値計算</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../keiba-zeikin/">競馬の税金計算</a>（競馬）</li><li><a href="../keiba-win5/">WIN5の点数・金額計算</a>（競馬）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>（ゲーム）</li><li><a href="../kasoku-keisan/">加速アイテムの合計時間計算</a>（ゲーム）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の払戻・排出率・試合日時は、公式の情報で確かめてください。</p><p>© 2026 まひろつーる</p></div></footer></body></html>
