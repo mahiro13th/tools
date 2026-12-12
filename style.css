@@ -16,6 +16,7 @@ h1{font-size:1.6em;line-height:1.35;margin:.5em 0 .3em}
 h2{font-size:1.2em;margin:2em 0 .6em;padding-bottom:.3em;border-bottom:2px solid var(--line)}
 h3{font-size:1.02em;margin:1.4em 0 .3em}
 .lead{color:var(--sub);margin:0 0 .5em}
+.prnote{color:var(--sub);font-size:.78em;margin:-.3em 0 .8em}
 .note{font-size:.88em;color:var(--sub);background:var(--soft);border-radius:8px;padding:10px 12px}
 .tbl{overflow-x:auto;margin:.6em 0 1em}
 .tbl table{border-collapse:collapse;width:100%;font-size:.92em;font-variant-numeric:tabular-nums}
