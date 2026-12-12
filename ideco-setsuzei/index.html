@@ -1,0 +1,125 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>iDeCoの節税額の計算ツール（2026年12月からの新しい上限・年収別の早見表）｜まひろつーる</title><meta name="description" content="iDeCoの掛金で所得税と住民税が1年にいくら減るかを計算する無料ツール。会社員（上限6.2万円）・自営業（7.5万円）・公務員・専業主婦の2026年12月からの新しい上限に対応。年収別の節税額の早見表つき。"><link rel="canonical" href="https://mahirotools.com/ideco-setsuzei/"><meta property="og:title" content="iDeCoの節税額の計算ツール（2026年12月からの新しい上限・年収別の早見表）｜まひろつーる"><meta property="og:description" content="iDeCoの掛金で所得税と住民税が1年にいくら減るかを計算する無料ツール。会社員（上限6.2万円）・自営業（7.5万円）・公務員・専業主婦の2026年12月からの新しい上限に対応。年収別の節税額の早見表つき。"><meta property="og:url" content="https://mahirotools.com/ideco-setsuzei/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/ideco-setsuzei.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "iDeCoの節税額の計算ツール（2026年12月からの新しい上限・年収別の早見表）", "description": "iDeCoの掛金で所得税と住民税が1年にいくら減るかを計算する無料ツール。会社員（上限6.2万円）・自営業（7.5万円）・公務員・専業主婦の2026年12月からの新しい上限に対応。年収別の節税額の早見表つき。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/ideco-setsuzei/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ お金・税金 ＞ iDeCoの節税額の計算</p><h1>iDeCoの節税額の計算ツール（2026年12月からの新しい上限・年収別の早見表）</h1><p class="prnote">このページには広告（アフィリエイトリンク）が含まれます。</p><p class="lead">iDeCo（個人型確定拠出年金）の掛金で、所得税と住民税が1年にいくら減るかを計算します。会社員・自営業・公務員・専業主婦の立場ごとの掛金の上限（2026年12月分からの新しい上限）にも対応しています。</p>
+<div id="kid-root" class="kid"></div>
+<style>
+.kid{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kid *{box-sizing:border-box}
+.kid-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kid-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kid input,.kid select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kid input{text-align:right}
+.kid-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kid-full{grid-column:1 / -1}
+.kid-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kid-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kid-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kid-big div{font-size:.8em;color:var(--sub)}
+.kid-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kid-big b.ok{color:var(--ok)}
+.kid-big b.ng{color:var(--bad)}
+.kid-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kid-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kid-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kid-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kid{padding:12px}.kid-big b{font-size:1.2em}.kid-grid{grid-template-columns:1fr}}
+.kid-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kid-wall.over{background:#fff7f6}.kid-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kid-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kid-tag.ok{background:#e3f3ea;color:var(--ok)}.kid-tag.ng{background:#fde8e6;color:var(--bad)}.kid-tw{overflow-x:auto;margin:10px 0 0}.kid-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kid-tbl th,.kid-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kid-tbl th:first-child,.kid-tbl td:first-child{text-align:left}.kid-tbl th{color:var(--sub)}.kid-rows{display:grid;gap:6px;margin:0 0 10px}.kid-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kid-rh{font-size:.78em;color:var(--sub);font-weight:700}.kid-rn{font-size:.88em;line-height:1.3}.kid-rn span{display:block;font-size:.75em;color:var(--sub)}.kid-det{margin:10px 0 0;font-size:.92em}.kid-det summary{cursor:pointer;color:var(--a);font-weight:700}.kid-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kid-chk{display:flex;align-items:flex-start;font-size:.88em}.kid-res a{color:var(--a)}@media (max-width:420px){.kid-chks{grid-template-columns:1fr}.kid-row{grid-template-columns:1fr 1fr}.kid-rn{grid-column:1 / -1}.kid-rh div:first-child{display:none}}
+</style>
+<script>
+(function(){
+var root=document.getElementById('kid-root');
+if(!root){return;}
+var st={who:'kaisha',inc:'',kake:'',other:'',years:'20',sha:''};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+function err(t){res.appendChild(h('div',{cls:'kid-err',text:t}));}
+function biz(g,sha,ded){var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-ded)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-ded)/1000)*1000);return {ti:ti,wari:g<=450000?0:juminWari(tj,50000,g)};}
+function render(){
+res.textContent='';
+var w=st.who;
+var lim=w==='kaisha'?62000:(w==='jiei'?75000:(w==='shufu'?23000:62000));
+if(w==='dc'){if(!blank(st.other)){var ot=num(st.other);if(!isNaN(ot)){lim=Math.max(0,62000-ot);}}}
+if(w==='jiei'){if(!blank(st.other)){var ot2=num(st.other);if(!isNaN(ot2)){lim=Math.max(0,75000-ot2);}}}
+if(blank(st.kake)){res.appendChild(h('div',{cls:'kid-note',text:'毎月の掛金と年収（自営業の人は所得）を入れると、iDeCoで1年にいくら税金が減るかを計算します。あなたの掛金の上限は月'+yen(lim)+'です（2026年12月分から）。'}));return;}
+var k=num(st.kake);var y=num(st.years);
+if(isNaN(k)||k<5000){err('掛金は月5,000円以上で入れてください（1,000円単位）。');return;}
+if(isNaN(y)||y<1||y>50){err('続ける年数は1〜50の数字で入れてください。');return;}
+var A=Math.min(k,lim)*12;var save=0;var it0=0,it1=0,j0=0,j1=0;var rateTxt='';
+if(w==='shufu'){save=0;}
+else{if(blank(st.inc)){err(w==='jiei'?'事業の所得（売上－経費－青色申告特別控除）を入れてください。':'年収（額面）を入れてください。');return;}
+var inc=num(st.inc);if(isNaN(inc)||inc<0){err('年収・所得は0以上の数字で入れてください。');return;}
+if(w==='jiei'){var sha=blank(st.sha)?0:num(st.sha);if(isNaN(sha)||sha<0){err('社会保険料は0以上の数字で入れてください。');return;}
+var a=biz(inc,sha,0),b=biz(inc,sha,A);it0=itax(a.ti);it1=itax(b.ti);j0=a.wari;j1=b.wari;rateTxt='課税所得 '+yen(a.ti)+'（所得税率 '+Math.round(mrate(a.ti)*100)+'%）';}
+else{var o={inc:inc,sha:null,spouse:'none',n1:0,n2:0,other:0};var a2=base(o);o.other=A;var b2=base(o);it0=itax(a2.ti);it1=itax(b2.ti);j0=a2.wari;j1=b2.wari;rateTxt='課税所得 '+yen(a2.ti)+'（所得税率 '+Math.round(mrate(a2.ti)*100)+'%）';}
+save=Math.floor((it0-it1)*1.021)+(j0-j1);}
+res.appendChild(h('div',{cls:'kid-big'},[h('div',null,['1年で減る税金',h('b',{cls:'ok',text:yen(save)})]),h('div',null,[y+'年続けると',h('b',{cls:'ok',text:yen(save*y)})]),h('div',null,['1年の掛金',h('b',{text:yen(A)})])]));
+if(k>lim){res.appendChild(h('div',{cls:'kid-warn',text:'掛金が上限（月'+yen(lim)+'）を超えています。上限までしか掛けられないので、月'+yen(lim)+'として計算しています。'}));}
+if(w==='shufu'){res.appendChild(h('div',{cls:'kid-warn',text:'収入がない（税金を払っていない）人は、掛金を払っても税金は減りません。運用で増えた分に税金がかからない良さは残ります。'}));}
+else{res.appendChild(h('div',{cls:'kid-line',text:'所得税 '+yen(Math.floor((it0-it1)*1.021))+'（復興特別所得税を含む）＋住民税 '+yen(j0-j1)+' が減ります。'+rateTxt+'。'}));
+if(A>0){res.appendChild(h('div',{cls:'kid-line',text:'掛金の約'+Math.round(save/A*1000)/10+'%が税金で戻ってくる計算です。'}));}}
+res.appendChild(h('div',{cls:'kid-note',text:'2026年分（令和8年分）の税金で計算した目安で、年収・掛金が毎年同じと仮定しています。会社員は、社会保険料を年収の15%として、配偶者・扶養の控除なしで計算しています。iDeCoは原則60歳まで引き出せません。口座の手数料（月171円〜）がかかり、受け取るときは退職所得控除・公的年金等控除の範囲を超えると税金がかかります。上限は2026年12月分の掛金から引き上げられています。'}));}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'kid-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kid-lb',text:lab}),s]);}
+root.appendChild(h('div',{cls:'kid-h',text:'iDeCoの節税額の計算（2026年12月からの上限）'}));
+root.appendChild(h('div',{cls:'kid-grid'},[sel('あなたの立場','who',[['kaisha','会社員（企業年金なし）上限6.2万円'],['dc','会社員（企業型DC・DBあり）・公務員'],['jiei','自営業・フリーランス 上限7.5万円'],['shufu','専業主婦（主夫）上限2.3万円']]),
+money('毎月の掛金（円）','kake','例 20000'),money('年収（額面）／自営業は所得（円）','inc','例 5000000'),money('続ける年数','years','20'),
+money('会社の掛金・国民年金基金（月・円）','other','企業型DC等・自営業のみ'),money('社会保険料（1年・円・自営業のみ）','sha','国保と国民年金')]));
+root.appendChild(h('div',{cls:'kid-hint',text:'企業型DCやDBがある会社員・公務員は、月6.2万円から会社の掛金（DBは他制度掛金相当額）を引いた額が上限です。自営業の上限7.5万円は、国民年金基金・付加保険料と合わせた額です。'}));
+res=h('div',{cls:'kid-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>あなたの立場を選ぶ</li>
+<li>毎月の掛金と、年収（自営業の人は所得）を入れる</li>
+<li>続ける年数を入れると、合計でいくら税金が減るかも出ます</li>
+</ol>
+<h2>iDeCoの節税額の早見表（会社員・2026年分の税金）</h2>
+<div class="tbl"><table>
+<caption>独身・扶養なし、社会保険料を年収の15%とした場合の、1年で減る税金</caption>
+<thead><tr><th>年収</th><th>月1万円</th><th>月2.3万円</th><th>月6.2万円</th></tr></thead>
+<tbody>
+<tr><th>300万円</th><td>約1.8万円</td><td>約4.2万円</td><td>約10.1万円</td></tr>
+<tr><th>400万円</th><td>約1.8万円</td><td>約4.2万円</td><td>約11.2万円</td></tr>
+<tr><th>500万円</th><td>約1.8万円</td><td>約4.2万円</td><td>約11.2万円</td></tr>
+<tr><th>600万円</th><td>約2.4万円</td><td>約5.6万円</td><td>約13.6万円</td></tr>
+<tr><th>800万円</th><td>約3.7万円</td><td>約8.4万円</td><td>約22.6万円</td></tr>
+<tr><th>1,000万円</th><td>約3.7万円</td><td>約8.4万円</td><td>約22.6万円</td></tr>
+</tbody></table></div>
+<p>掛金は全額が所得から引かれる（小規模企業共済等掛金控除）ので、「掛金×（所得税率＋住民税10%）」だけ税金が減ります。所得税率が5%の人で掛金の約15%、20%の人で約30%が戻ってくる計算です。</p>
+<h2>掛金の上限（2026年12月分から）</h2>
+<div class="tbl"><table>
+<thead><tr><th>立場</th><th>新しい上限（月）</th><th>これまで</th></tr></thead>
+<tbody>
+<tr><th>会社員（企業年金なし）</th><td>6.2万円</td><td>2.3万円</td></tr>
+<tr><th>会社員（企業型DC・DBあり）・公務員</th><td>6.2万円－会社の掛金など</td><td>2万円</td></tr>
+<tr><th>自営業・フリーランス</th><td>7.5万円（国民年金基金などと合計）</td><td>6.8万円</td></tr>
+<tr><th>専業主婦（主夫）</th><td>2.3万円</td><td>2.3万円</td></tr>
+</tbody></table></div>
+<p>2026年12月分の掛金（2027年1月に引き落とし）から上限が上がりました。加入できる年齢も、70歳未満まで広がっています。掛金は月5,000円以上、1,000円単位で決めます。</p>
+<h2>iDeCoで税金が減る3つの場面</h2>
+<ul>
+<li><b>掛けるとき</b>：掛金が全額、所得から引かれる（このツールで計算する分）</li>
+<li><b>運用中</b>：増えた分に税金（20.315%）がかからない</li>
+<li><b>受け取るとき</b>：一時金なら退職所得控除、年金なら公的年金等控除が使える</li>
+</ul>
+<h2>始める前に知っておきたいこと</h2>
+<ul>
+<li>原則60歳まで引き出せません。急に必要になるお金は、別に用意しておきましょう。</li>
+<li>口座の手数料がかかります（国民年金基金連合会と事務委託先金融機関の分で月171円。金融機関によっては運営管理手数料も）。</li>
+<li>所得税・住民税を払っていない人は、掛けるときの節税はありません。</li>
+<li>年末調整（会社員）か確定申告で、「小規模企業共済等掛金控除」として申告すると税金が減ります。会社の給与から天引きしていない人は、送られてくる証明書を年末調整に出します。</li>
+</ul>
+<section class="shop"><h2>楽天市場で探す<span class="pr">広告</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F" target="_blank" rel="sponsored noopener">確定申告の本</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F" target="_blank" rel="sponsored noopener">家計簿・マネーノート</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F" target="_blank" rel="sponsored noopener">大きな数字の電卓</a></li></ul></section><section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../nisa-tsumitate/">NISAの積立シミュレーション</a>：NISAの積立をシミュレーション</li><li><a href="../nenmatsu-kanpu/">年末調整・確定申告で戻る税金の計算</a>：年末調整で戻る税金を計算</li><li><a href="../nenshu-tedori/">年収の手取り計算</a>：年収の手取りを計算</li></ul></section><section class="related"><h2>ほかのツール</h2><ul><li><a href="../ichiji-shotoku/">一時所得の税金計算</a>（お金・税金）</li><li><a href="../iryouhi-koujo/">医療費控除の計算</a>（お金・税金）</li><li><a href="../fukugyou-zeikin/">副業の税金と確定申告の判定</a>（お金・税金）</li><li><a href="../taishokukin-zeikin/">退職金の税金計算</a>（お金・税金）</li><li><a href="../furusato-jougen/">ふるさと納税の上限額の計算</a>（お金・税金）</li><li><a href="../bonus-tedori/">ボーナスの手取り計算</a>（お金・税金）</li><li><a href="../nenmatsu-kanpu/">年末調整・確定申告で戻る税金の計算</a>（お金・税金）</li><li><a href="../nenshu-kabe/">年収の壁の判定</a>（お金・税金）</li><li><a href="../nenshu-tedori/">年収の手取り計算</a>（お金・税金）</li><li><a href="../kakutei-hantei/">確定申告がいるかの判定</a>（お金・税金）</li><li><a href="../aoiro-shinkoku/">青色申告と白色申告の税金の差</a>（お金・税金）</li><li><a href="../kaji-anbun/">家事按分の計算</a>（お金・税金）</li><li><a href="../genka-shokyaku/">減価償却の計算</a>（お金・税金）</li><li><a href="../nisa-tsumitate/">NISAの積立シミュレーション</a>（お金・税金）</li><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-kitaichi/">競馬の期待値計算</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../keiba-zeikin/">競馬の税金計算</a>（競馬）</li><li><a href="../keiba-win5/">WIN5の点数・金額計算</a>（競馬）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>（ゲーム）</li><li><a href="../kasoku-keisan/">加速アイテムの合計時間計算</a>（ゲーム）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の払戻・排出率・試合日時は、公式の情報で確かめてください。</p><p>© 2026 まひろつーる</p></div></footer></body></html>

@@ -1,0 +1,111 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NISAの積立シミュレーション（毎月の積立額・利回り・年数から将来の金額と非課税額）｜まひろつーる</title><meta name="description" content="毎月の積立額・想定利回り・年数から、NISAで積み立てた将来の金額と運用で増えた分、非課税になる税金を計算する無料ツール。年360万円・生涯1,800万円の上限チェックと、積立額別の早見表つき。"><link rel="canonical" href="https://mahirotools.com/nisa-tsumitate/"><meta property="og:title" content="NISAの積立シミュレーション（毎月の積立額・利回り・年数から将来の金額と非課税額）｜まひろつーる"><meta property="og:description" content="毎月の積立額・想定利回り・年数から、NISAで積み立てた将来の金額と運用で増えた分、非課税になる税金を計算する無料ツール。年360万円・生涯1,800万円の上限チェックと、積立額別の早見表つき。"><meta property="og:url" content="https://mahirotools.com/nisa-tsumitate/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/nisa-tsumitate.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "NISAの積立シミュレーション（毎月の積立額・利回り・年数から将来の金額と非課税額）", "description": "毎月の積立額・想定利回り・年数から、NISAで積み立てた将来の金額と運用で増えた分、非課税になる税金を計算する無料ツール。年360万円・生涯1,800万円の上限チェックと、積立額別の早見表つき。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/nisa-tsumitate/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ お金・税金 ＞ NISAの積立シミュレーション</p><h1>NISAの積立シミュレーション（毎月の積立額・利回り・年数から将来の金額と非課税額）</h1><p class="prnote">このページには広告（アフィリエイトリンク）が含まれます。</p><p class="lead">毎月の積立額と、想定する利回り・年数を入れると、NISAで積み立てたときの将来の金額と、運用で増えた分、NISAで非課税になる税金の額を計算します。年360万円・生涯1,800万円の上限を超えないかも確かめられます。</p>
+<div id="kns-root" class="kns"></div>
+<style>
+.kns{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kns *{box-sizing:border-box}
+.kns-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kns-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kns input,.kns select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kns input{text-align:right}
+.kns-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kns-full{grid-column:1 / -1}
+.kns-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kns-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kns-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kns-big div{font-size:.8em;color:var(--sub)}
+.kns-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kns-big b.ok{color:var(--ok)}
+.kns-big b.ng{color:var(--bad)}
+.kns-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kns-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kns-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kns-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kns{padding:12px}.kns-big b{font-size:1.2em}.kns-grid{grid-template-columns:1fr}}
+.kns-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kns-wall.over{background:#fff7f6}.kns-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kns-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kns-tag.ok{background:#e3f3ea;color:var(--ok)}.kns-tag.ng{background:#fde8e6;color:var(--bad)}.kns-tw{overflow-x:auto;margin:10px 0 0}.kns-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kns-tbl th,.kns-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kns-tbl th:first-child,.kns-tbl td:first-child{text-align:left}.kns-tbl th{color:var(--sub)}.kns-rows{display:grid;gap:6px;margin:0 0 10px}.kns-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kns-rh{font-size:.78em;color:var(--sub);font-weight:700}.kns-rn{font-size:.88em;line-height:1.3}.kns-rn span{display:block;font-size:.75em;color:var(--sub)}.kns-det{margin:10px 0 0;font-size:.92em}.kns-det summary{cursor:pointer;color:var(--a);font-weight:700}.kns-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kns-chk{display:flex;align-items:flex-start;font-size:.88em}.kns-res a{color:var(--a)}@media (max-width:420px){.kns-chks{grid-template-columns:1fr}.kns-row{grid-template-columns:1fr 1fr}.kns-rn{grid-column:1 / -1}.kns-rh div:first-child{display:none}}
+</style>
+<script>
+(function(){
+var root=document.getElementById('kns-root');
+if(!root){return;}
+var st={m:'',first:'',rate:'3',years:'20'};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+function err(t){res.appendChild(h('div',{cls:'kns-err',text:t}));}
+function render(){
+res.textContent='';
+if(blank(st.m)){res.appendChild(h('div',{cls:'kns-note',text:'毎月の積立額と、想定する利回り・年数を入れると、NISAで積み立てたときの金額と、非課税で得する税金の額を計算します。'}));return;}
+var m=num(st.m);var f=blank(st.first)?0:num(st.first);var r=num(st.rate);var y=num(st.years);
+if(isNaN(m)||m<0){err('毎月の積立額は0以上の数字で入れてください（「3万」のような書き方もできます）。');return;}
+if(isNaN(f)||f<0){err('最初に入れる額は0以上の数字で入れてください。');return;}
+if(isNaN(r)||r<-10||r>20){err('利回りは-10〜20（%）の数字で入れてください。');return;}
+if(isNaN(y)||y<1||y>50||Math.floor(y)!==y){err('年数は1〜50の整数で入れてください。');return;}
+var i=r/100/12;var bal=f;var pr=f;var tb=h('tbody');var over=0;
+for(var yr=1;yr<=y;yr++){for(var mo=0;mo<12;mo++){bal=bal*(1+i)+m;pr+=m;}
+if(over===0){if(pr>18000000){over=yr;}}
+if(yr%5===0||yr===y||yr<=1){tb.appendChild(h('tr',null,[h('td',{text:yr+'年後'}),h('td',{text:yen(pr)}),h('td',{text:yen(bal-pr)}),h('td',{text:yen(bal)})]));}}
+var gain=bal-pr;var tax=gain>0?Math.floor(gain*0.20315):0;
+res.appendChild(h('div',{cls:'kns-big'},[h('div',null,[y+'年後の金額',h('b',{text:yen(bal)})]),h('div',null,['うち運用で増えた分',h('b',{cls:gain>=0?'ok':'ng',text:yen(gain)})]),h('div',null,['NISAで非課税になる税金',h('b',{cls:'ok',text:yen(tax)})])]));
+res.appendChild(h('div',{cls:'kns-line',text:'積み立てた元本は '+yen(pr)+'。ふつうの口座（特定口座）なら、増えた分に20.315%の税金がかかり、受け取りは '+yen(bal-tax)+' になります。'}));
+var yearAmt=m*12;
+if(yearAmt+f>3600000){res.appendChild(h('div',{cls:'kns-warn',text:'1年に入れる額が360万円（つみたて投資枠120万円＋成長投資枠240万円）を超えています。超えた分はNISAでは買えません。'}));}
+else{if(yearAmt>1200000){res.appendChild(h('div',{cls:'kns-warn',text:'毎月10万円（年120万円）を超える分は、つみたて投資枠ではなく成長投資枠で買う必要があります。'}));}}
+if(over>0){res.appendChild(h('div',{cls:'kns-warn',text:over+'年目に元本が1,800万円（NISAの生涯の上限）を超えます。超えた分はNISAの外になり、計算より税金がかかります。'}));}
+res.appendChild(h('div',{cls:'kns-tw'},[h('table',{cls:'kns-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'時期'}),h('th',{text:'元本'}),h('th',{text:'増えた分'}),h('th',{text:'合計'})])]),tb])]));
+res.appendChild(h('div',{cls:'kns-note',text:'毎月の積立を、年利を12で割った月利で複利計算した目安です（金融庁の資産運用シミュレーションと同じ考え方）。実際の運用成績は毎年変わり、元本を下回ることもあります。手数料（信託報酬）は利回りから引いて入れてください。将来の結果を約束するものではありません。'}));}
+function money(lab,key,ph,mode){return h('label',null,[h('div',{cls:'kns-lb',text:lab}),h('input',{type:'text',inputmode:mode||'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+root.appendChild(h('div',{cls:'kns-h',text:'NISAの積立シミュレーション'}));
+root.appendChild(h('div',{cls:'kns-grid'},[money('毎月の積立額（円）','m','例 30000'),money('最初に入れる額（円）','first','なければ空欄'),money('想定する利回り（年・%）','rate','3','decimal'),money('積み立てる年数','years','20')]));
+root.appendChild(h('div',{cls:'kns-hint',text:'NISAは1年に360万円（つみたて投資枠120万円・成長投資枠240万円）、生涯で1,800万円まで非課税で投資できます。'}));
+res=h('div',{cls:'kns-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>毎月の積立額を入れる（「3万」のように万円でも入れられます）</li>
+<li>最初にまとめて入れる額があれば入れる</li>
+<li>想定する利回り（年%）と、積み立てる年数を入れる</li>
+</ol>
+<h2>積立額・年数別の早見表（年利3%）</h2>
+<div class="tbl"><table>
+<caption>毎月積み立てた場合の合計額（カッコ内は運用で増えた分）</caption>
+<thead><tr><th>毎月</th><th>10年</th><th>20年</th><th>30年</th></tr></thead>
+<tbody>
+<tr><th>1万円</th><td>約140万円（約20万円）</td><td>約328万円（約88万円）</td><td>約583万円（約223万円）</td></tr>
+<tr><th>3万円</th><td>約419万円（約59万円）</td><td>約985万円（約265万円）</td><td>約1,748万円（約668万円）</td></tr>
+<tr><th>5万円</th><td>約699万円（約99万円）</td><td>約1,642万円（約442万円）</td><td>約2,914万円（約1,114万円）</td></tr>
+<tr><th>10万円</th><td>約1,397万円（約197万円）</td><td>約3,283万円（約883万円）</td><td>約5,827万円（約2,227万円）</td></tr>
+</tbody></table></div>
+<p>毎月3万円を20年、年3%で運用すると、元本720万円が約985万円になる計算です。ふつうの口座なら増えた約265万円に約54万円の税金がかかりますが、NISAならかかりません。毎月10万円を30年続けると、元本が1,800万円の上限を超えます（15年で上限に届きます）。</p>
+<h2>NISAの仕組み（2024年からの制度）</h2>
+<div class="tbl"><table>
+<thead><tr><th></th><th>つみたて投資枠</th><th>成長投資枠</th></tr></thead>
+<tbody>
+<tr><th>1年の上限</th><td>120万円</td><td>240万円</td></tr>
+<tr><th>生涯の上限</th><td colspan="2">合わせて1,800万円（成長投資枠は1,200万円まで）</td></tr>
+<tr><th>買える商品</th><td>国が決めた条件を満たす投資信託</td><td>株・投資信託など</td></tr>
+<tr><th>非課税の期間</th><td colspan="2">ずっと（無期限）</td></tr>
+</tbody></table></div>
+<p>2つの枠は同時に使えます。売ると、その買った額の分だけ、翌年から生涯の枠が空きます。</p>
+<h2>利回りの考え方</h2>
+<ul>
+<li>利回りは毎年同じではありません。この計算は、平均してその利回りだった場合の目安です。</li>
+<li>投資信託の手数料（信託報酬）は、利回りから引いて入れてください。たとえば年5%の想定で信託報酬が0.1%なら、4.9%です。</li>
+<li>値下がりして、元本を下回ることもあります。</li>
+</ul>
+<h2>iDeCoとの違い</h2>
+<p>NISAはいつでも引き出せますが、掛けたときの節税はありません。iDeCoは60歳まで引き出せない代わりに、掛金が所得から引かれて所得税・住民税が減ります。どちらも運用で増えた分には税金がかかりません。</p>
+<section class="shop"><h2>楽天市場で探す<span class="pr">広告</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F" target="_blank" rel="sponsored noopener">確定申告の本</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F" target="_blank" rel="sponsored noopener">家計簿・マネーノート</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F" target="_blank" rel="sponsored noopener">大きな数字の電卓</a></li></ul></section><section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../ideco-setsuzei/">iDeCoの節税額の計算</a>：iDeCoの節税額を計算</li><li><a href="../nenshu-tedori/">年収の手取り計算</a>：年収の手取りを計算</li></ul></section><section class="related"><h2>ほかのツール</h2><ul><li><a href="../ichiji-shotoku/">一時所得の税金計算</a>（お金・税金）</li><li><a href="../iryouhi-koujo/">医療費控除の計算</a>（お金・税金）</li><li><a href="../fukugyou-zeikin/">副業の税金と確定申告の判定</a>（お金・税金）</li><li><a href="../taishokukin-zeikin/">退職金の税金計算</a>（お金・税金）</li><li><a href="../furusato-jougen/">ふるさと納税の上限額の計算</a>（お金・税金）</li><li><a href="../bonus-tedori/">ボーナスの手取り計算</a>（お金・税金）</li><li><a href="../nenmatsu-kanpu/">年末調整・確定申告で戻る税金の計算</a>（お金・税金）</li><li><a href="../nenshu-kabe/">年収の壁の判定</a>（お金・税金）</li><li><a href="../nenshu-tedori/">年収の手取り計算</a>（お金・税金）</li><li><a href="../kakutei-hantei/">確定申告がいるかの判定</a>（お金・税金）</li><li><a href="../aoiro-shinkoku/">青色申告と白色申告の税金の差</a>（お金・税金）</li><li><a href="../kaji-anbun/">家事按分の計算</a>（お金・税金）</li><li><a href="../genka-shokyaku/">減価償却の計算</a>（お金・税金）</li><li><a href="../ideco-setsuzei/">iDeCoの節税額の計算</a>（お金・税金）</li><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-kitaichi/">競馬の期待値計算</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../keiba-zeikin/">競馬の税金計算</a>（競馬）</li><li><a href="../keiba-win5/">WIN5の点数・金額計算</a>（競馬）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>（ゲーム）</li><li><a href="../kasoku-keisan/">加速アイテムの合計時間計算</a>（ゲーム）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の払戻・排出率・試合日時は、公式の情報で確かめてください。</p><p>© 2026 まひろつーる</p></div></footer></body></html>
