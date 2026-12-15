@@ -1,0 +1,132 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>医療費の集計ツール｜領収書を入れて医療費控除の明細書の合計を作る（2026年分）｜まひろつーる</title><meta name="description" content="病院・薬局の領収書を1枚ずつ入れると、医療を受けた人と病院・薬局ごとの合計を出して、医療費控除の明細書に写せる形にまとめる無料ツール。医療費控除の額の目安も計算。入力はブラウザの中だけに保存され、CSVでも保存できます。"><link rel="canonical" href="https://mahirotools.com/iryouhi-shuukei/"><meta property="og:title" content="医療費の集計ツール｜領収書を入れて医療費控除の明細書の合計を作る（2026年分）｜まひろつーる"><meta property="og:description" content="病院・薬局の領収書を1枚ずつ入れると、医療を受けた人と病院・薬局ごとの合計を出して、医療費控除の明細書に写せる形にまとめる無料ツール。医療費控除の額の目安も計算。入力はブラウザの中だけに保存され、CSVでも保存できます。"><meta property="og:url" content="https://mahirotools.com/iryouhi-shuukei/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/iryouhi-shuukei.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "医療費の集計ツール｜領収書を入れて医療費控除の明細書の合計を作る（2026年分）", "description": "病院・薬局の領収書を1枚ずつ入れると、医療を受けた人と病院・薬局ごとの合計を出して、医療費控除の明細書に写せる形にまとめる無料ツール。医療費控除の額の目安も計算。入力はブラウザの中だけに保存され、CSVでも保存できます。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/iryouhi-shuukei/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ お金・税金 ＞ 医療費の集計（明細書の合計）</p><h1>医療費の集計ツール｜領収書を入れて医療費控除の明細書の合計を作る（2026年分）</h1><p class="prnote">このページには広告（アフィリエイトリンク）が含まれます。</p><p class="lead">病院や薬局の領収書を1枚ずつ入れると、医療を受けた人と病院・薬局ごとの合計が出ます。確定申告で出す「医療費控除の明細書」にそのまま写せる形にまとめ、医療費控除の額の目安も計算します。入れた内容はこの端末のブラウザの中だけに保存されるので、1年かけて少しずつ入れていけます。</p>
+<div id="kis-root" class="kis"></div>
+<style>
+.kis{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kis *{box-sizing:border-box}
+.kis-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kis-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kis input,.kis select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kis input{text-align:right}
+.kis-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kis-full{grid-column:1 / -1}
+.kis-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kis-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kis-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kis-big div{font-size:.8em;color:var(--sub)}
+.kis-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kis-big b.ok{color:var(--ok)}
+.kis-big b.ng{color:var(--bad)}
+.kis-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kis-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kis-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kis-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kis{padding:12px}.kis-big b{font-size:1.2em}.kis-grid{grid-template-columns:1fr}}
+.kis-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kis-wall.over{background:#fff7f6}.kis-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kis-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kis-tag.ok{background:#e3f3ea;color:var(--ok)}.kis-tag.ng{background:#fde8e6;color:var(--bad)}.kis-tw{overflow-x:auto;margin:10px 0 0}.kis-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kis-tbl th,.kis-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kis-tbl th:first-child,.kis-tbl td:first-child{text-align:left}.kis-tbl th{color:var(--sub)}.kis-rows{display:grid;gap:6px;margin:0 0 10px}.kis-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kis-rh{font-size:.78em;color:var(--sub);font-weight:700}.kis-rn{font-size:.88em;line-height:1.3}.kis-rn span{display:block;font-size:.75em;color:var(--sub)}.kis-det{margin:10px 0 0;font-size:.92em}.kis-det summary{cursor:pointer;color:var(--a);font-weight:700}.kis-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kis-chk{display:flex;align-items:flex-start;font-size:.88em}.kis-res a{color:var(--a)}@media (max-width:420px){.kis-chks{grid-template-columns:1fr}.kis-row{grid-template-columns:1fr 1fr}.kis-rn{grid-column:1 / -1}.kis-rh div:first-child{display:none}}
+.kis-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kis-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kis-root');
+if(!root){return;}
+var KEY='mahirotools-iryouhi-2026';
+var rows=[];
+try{var sv=JSON.parse(localStorage.getItem(KEY)||'[]');if(Object.prototype.toString.call(sv)==='[object Array]'){rows=sv;}}catch(e){rows=[];}
+var st={who:'',where:'',kind:'1',amt:'',hoten:'',inc:''};
+var KIND={'1':'診療・治療','2':'医薬品購入','3':'介護保険サービス','4':'その他の医療費'};
+var res=null,msg=null,list=null,inputs={};
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(rows));}catch(e){}}
+function add(){
+msg.textContent='';
+var who=st.who.trim(),where=st.where.trim(),a=num(st.amt),b=blank(st.hoten)?0:num(st.hoten);
+if(who===''||where===''){msg.textContent='医療を受けた人と、病院・薬局の名前を入れてください。';return;}
+if(isNaN(a)||a<=0){msg.textContent='支払った医療費は、1円以上の数字で入れてください。';return;}
+if(isNaN(b)||b<0){msg.textContent='補てんされる金額は、0以上の数字で入れてください。';return;}
+rows.push({w:who,p:where,k:st.kind,a:Math.round(a),b:Math.round(b)});save();
+st.amt='';st.hoten='';inputs.amt.value='';inputs.hoten.value='';inputs.amt.focus();
+render();}
+function del(i){rows.splice(i,1);save();render();}
+function csv(){
+var q=function(s){return '"'+String(s).replace(/"/g,'""')+'"';};
+var L=[['医療を受けた人','病院・薬局などの名称','医療費の区分','支払った医療費の額','補てんされる金額'].map(q).join(',')];
+for(var i=0;i<rows.length;i++){L.push([q(rows[i].w),q(rows[i].p),q(KIND[rows[i].k]),rows[i].a,rows[i].b].join(','));}
+var blob=new Blob(['﻿'+L.join('\r\n')],{type:'text/csv'});
+var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='iryouhi_2026.csv';document.body.appendChild(a);a.click();
+setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);}
+function render(){
+list.textContent='';res.textContent='';
+if(rows.length===0){res.appendChild(h('div',{cls:'kis-note',text:'領収書を1枚ずつ入れると、人と病院・薬局ごとの合計と、医療費控除の額の目安が出ます。入れた内容はこの端末のブラウザの中だけに保存され、どこにも送られません。'}));return;}
+var tb=h('tbody');var A=0,B=0;
+for(var i=0;i<rows.length;i++){(function(i){var r=rows[i];A+=r.a;B+=r.b;
+tb.appendChild(h('tr',null,[h('td',{text:r.w}),h('td',{text:r.p}),h('td',{text:KIND[r.k]}),h('td',{text:yen(r.a)}),h('td',{text:r.b?yen(r.b):'—'}),h('td',null,[h('button',{type:'button',cls:'kis-del','aria-label':'この行を消す',text:'消す',onclick:function(){del(i);}})])]));})(i);}
+list.appendChild(h('div',{cls:'kis-tw'},[h('table',{cls:'kis-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'人'}),h('th',{text:'病院・薬局'}),h('th',{text:'区分'}),h('th',{text:'医療費'}),h('th',{text:'補てん'}),h('th',{text:''})])]),tb])]));
+var g={};var order=[];
+for(var j=0;j<rows.length;j++){var k=rows[j].w+'\u0000'+rows[j].p;if(!g[k]){g[k]={w:rows[j].w,p:rows[j].p,a:0,b:0,n:0};order.push(k);}g[k].a+=rows[j].a;g[k].b+=rows[j].b;g[k].n+=1;}
+var inc=blank(st.inc)?null:num(st.inc);
+var lim=100000;if(inc!==null){if(isNaN(inc)||inc<0){res.appendChild(h('div',{cls:'kis-err',text:'所得は0以上の数字で入れてください。'}));inc=null;}else{lim=Math.min(100000,Math.floor(inc*0.05));}}
+var net=Math.max(0,A-B);var ded=Math.min(2000000,Math.max(0,net-lim));
+res.appendChild(h('div',{cls:'kis-big'},[h('div',null,['医療費の合計（'+rows.length+'件）',h('b',{text:yen(A)})]),h('div',null,['補てんされる金額の合計',h('b',{text:yen(B)})]),h('div',null,['医療費控除の額の目安',h('b',{cls:ded>0?'ok':'',text:yen(ded)})])]));
+res.appendChild(h('div',{cls:'kis-line',text:'医療費 '+yen(A)+' − 補てん '+yen(B)+' − '+(inc===null?'10万円':yen(lim)+'（所得の5%と10万円の少ない方）')+' ＝ '+yen(ded)+(net-lim>2000000?'（上限200万円）':'')}));
+if(ded===0){res.appendChild(h('div',{cls:'kis-warn',text:'今のところ医療費控除の額は0円です。'+(inc===null?'総所得金額等が200万円未満の人は、10万円ではなく所得の5%を超えた分が対象になるので、下の欄に所得を入れてください。':'')}));}
+var gb=h('tbody');for(var m=0;m<order.length;m++){var x=g[order[m]];gb.appendChild(h('tr',null,[h('td',{text:x.w}),h('td',{text:x.p}),h('td',{text:x.n+'件'}),h('td',{text:yen(x.a)}),h('td',{text:x.b?yen(x.b):'—'})]));}
+res.appendChild(h('div',{cls:'kis-lb',style:'margin-top:10px',text:'医療費控除の明細書に写す合計（人と病院・薬局ごと）'}));
+res.appendChild(h('div',{cls:'kis-tw'},[h('table',{cls:'kis-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'人'}),h('th',{text:'病院・薬局'}),h('th',{text:'件数'}),h('th',{text:'医療費'}),h('th',{text:'補てん'})])]),gb])]));
+res.appendChild(h('div',{cls:'kis-hint'},[h('button',{type:'button',cls:'kis-btn',text:'CSVで保存する',onclick:csv}),' ',h('button',{type:'button',cls:'kis-btn',text:'すべて消す',onclick:function(){if(window.confirm('入力した医療費をすべて消します。よろしいですか？')){rows=[];save();render();}}})]));
+res.appendChild(h('div',{cls:'kis-note',text:'控除の額は目安です。所得税がいくら戻るかは「医療費控除の計算」で確かめられます。補てんされる金額（保険金や高額療養費など）は、その給付の対象になった医療費の額までしか差し引きません。この表では入れた額をそのまま差し引いているので、補てんが医療費を上回る行は確かめてください。'}));}
+function field(lab,key,ph,mode){var e=h('input',{type:'text',inputmode:mode||'text',style:mode?'':'text-align:left',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(ev){st[key]=ev.target.value;if(key==='inc'){render();}},onkeydown:function(ev){if(ev.key==='Enter'){if(key!=='inc'){add();}}}});inputs[key]=e;return h('label',null,[h('div',{cls:'kis-lb',text:lab}),e]);}
+var ks=h('select',{'aria-label':'医療費の区分',onchange:function(e){st.kind=e.target.value;}});for(var c in KIND){ks.appendChild(h('option',{value:c,text:KIND[c]}));}
+root.appendChild(h('div',{cls:'kis-h',text:'医療費の集計（2026年分）'}));
+root.appendChild(h('div',{cls:'kis-grid'},[field('医療を受けた人','who','例 本人'),field('病院・薬局などの名前','where','例 ○○クリニック'),
+h('label',null,[h('div',{cls:'kis-lb',text:'医療費の区分'}),ks]),field('支払った医療費（円）','amt','例 3500','numeric'),
+field('補てんされる金額（円）','hoten','保険金など。なければ空欄','numeric')]));
+msg=h('div',{cls:'kis-err-inline',role:'alert',style:'color:#b3261e;font-size:.88em;min-height:1.2em;margin-top:4px'});
+root.appendChild(h('div',{style:'margin-top:8px'},[h('button',{type:'button',cls:'kis-btn',text:'＋ この領収書を追加',onclick:add})]));
+root.appendChild(msg);
+list=h('div');root.appendChild(list);
+root.appendChild(h('div',{cls:'kis-grid',style:'margin-top:10px'},[field('総所得金額等（円・200万円未満の人だけ）','inc','空欄なら10万円で計算','numeric')]));
+res=h('div',{cls:'kis-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>領収書を見ながら、医療を受けた人・病院や薬局の名前・区分・支払った金額を入れて「＋ この領収書を追加」を押す（金額の欄でEnterキーを押しても追加できます）</li>
+<li>保険会社から入院給付金などが出た場合は、「補てんされる金額」に入れる</li>
+<li>全部入れたら、下の「人と病院・薬局ごと」の表を医療費控除の明細書に写す。「CSVで保存する」で表計算ソフト用のファイルにもできます</li>
+</ol>
+<p class="note">入力した内容はサーバーには送られず、お使いのブラウザの中（ローカルストレージ）にだけ保存されます。別のパソコンやスマホとは共有されません。ブラウザの閲覧データを消すと、入力内容も消えます。</p>
+<h2>医療費控除の明細書の書き方</h2>
+<p>2017年分から、確定申告では領収書の代わりに「医療費控除の明細書」を出すことになりました。明細書には、医療を受けた人ごと・病院や薬局ごとに、1年分の医療費をまとめて書きます。同じ病院に何回も通った場合でも、1行にまとめて書けます。このツールの「人と病院・薬局ごと」の表は、この形に合わせています。</p>
+<p>領収書は出さなくてよいかわりに、確定申告の期限から5年間は家で保管する必要があります。健康保険組合などから届く「医療費通知」があれば、その分は明細書に書かずに通知を添付する方法もあります。</p>
+<p>e-Taxで申告する人は、国税庁の「医療費集計フォーム」（Excel）を使うと、入力した明細を読み込めます。このツールのCSVは国税庁のフォームとは形式が違うので、そのまま読み込むことはできません。合計を確かめる用途に使ってください。</p>
+<h2>医療費控除の対象になるもの・ならないもの</h2>
+<div class="tbl"><table>
+<thead><tr><th>対象になる主なもの</th><th>対象にならない主なもの</th></tr></thead>
+<tbody>
+<tr><td>病院・歯科医院の診療代、治療のための薬代（市販薬を含む）</td><td>健康診断・人間ドックの費用（病気が見つかって治療した場合を除く）</td></tr>
+<tr><td>通院のための電車・バス代</td><td>自家用車で通院したときのガソリン代・駐車場代</td></tr>
+<tr><td>入院中の食事代、出産費用、不妊治療の費用</td><td>美容のための整形、予防のためのビタミン剤やサプリメント</td></tr>
+<tr><td>治療のためのマッサージ・はり・きゅう（国家資格者による施術）</td><td>疲れをとるためのマッサージ</td></tr>
+</tbody></table></div>
+<p>医療費控除の対象になるのは、自分と、生計を一にする家族のために、その年に支払った医療費です。共働きの夫婦でも、家族の医療費をまとめて一人が申告できます。所得税率が高い人がまとめると、戻る税金が多くなります。</p>
+<h2>よくある質問</h2>
+<h3>医療費が10万円を超えないと意味がありませんか？</h3>
+<p>総所得金額等が200万円未満の人は、所得の5%を超えた分が対象になります。たとえば所得が150万円なら、7万5千円を超えた分です。ドラッグストアで買う一部の市販薬が多い人は、「セルフメディケーション税制」（1万2千円を超えた分、上限8万8千円）のほうが得になることもあります。2つはどちらか一方しか使えません。</p>
+<h3>いくら税金が戻りますか？</h3>
+<p>控除の額に、その人の所得税率（5〜45%）をかけた額が所得税から戻り、翌年度の住民税も控除の額の10%ほど減ります。くわしくは<a href="../iryouhi-koujo/">医療費控除の計算</a>で確かめられます。</p>
+<h3>去年の分も申告できますか？</h3>
+<p>税金を取り戻すための申告（還付申告）は、5年以内なら出せます。会社員で年末調整を受けている人は、確定申告の期間（2027年は2月16日から3月15日）より前の1月から出すこともできます。</p>
+<p class="note">このツールは目安を計算するものです。対象になるかどうかの細かい判断は、国税庁の案内や税務署で確かめてください。</p>
+<section class="shop"><h2>あわせて検討したいサービス<span class="pr">広告</span></h2><ul><li><a href="https://px.a8.net/svt/ejp?a8mat=4BIPPQ+GCTQU2+35XE+609HU" target="_blank" rel="sponsored noopener">やよいの青色申告 オンライン</a>：個人事業主・副業の青色申告向けの会計ソフト（弥生）<img src="https://www18.a8.net/0.gif?a8mat=4BIPPQ+GCTQU2+35XE+609HU" width="1" height="1" alt="" style="border:0"></li><li><a href="https://px.a8.net/svt/ejp?a8mat=4BIPPQ+GIS2VU+4JGQ+BWVTE" target="_blank" rel="sponsored noopener">マネーフォワード クラウド確定申告</a>：銀行やカードの明細を取り込んで確定申告の書類を作るソフト<img src="https://www12.a8.net/0.gif?a8mat=4BIPPQ+GIS2VU+4JGQ+BWVTE" width="1" height="1" alt="" style="border:0"></li></ul></section><section class="shop"><h2>楽天市場で探す<span class="pr">広告</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F" target="_blank" rel="sponsored noopener">確定申告の本</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F" target="_blank" rel="sponsored noopener">家計簿・マネーノート</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F" target="_blank" rel="sponsored noopener">大きな数字の電卓</a></li></ul></section><section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../iryouhi-koujo/">医療費控除の計算</a>：医療費控除で戻る税金を計算</li><li><a href="../kakutei-guide/">確定申告ナビ（立場別に使うツール）</a>：確定申告ナビ（立場別にやること）</li><li><a href="../gensen-mikata/">源泉徴収票の見方と税額チェック</a>：源泉徴収票の見方と税額チェック</li><li><a href="../kakutei-junbi/">確定申告の準備チェック（2026年分）</a>：確定申告に必要な書類をチェック</li></ul></section><section class="related"><h2>ほかのツール</h2><ul><li><a href="../ichiji-shotoku/">一時所得の税金計算</a>（お金・税金）</li><li><a href="../iryouhi-koujo/">医療費控除の計算</a>（お金・税金）</li><li><a href="../fukugyou-zeikin/">副業の税金と確定申告の判定</a>（お金・税金）</li><li><a href="../taishokukin-zeikin/">退職金の税金計算</a>（お金・税金）</li><li><a href="../furusato-jougen/">ふるさと納税の上限額の計算</a>（お金・税金）</li><li><a href="../bonus-tedori/">ボーナスの手取り計算</a>（お金・税金）</li><li><a href="../nenmatsu-kanpu/">年末調整・確定申告で戻る税金の計算</a>（お金・税金）</li><li><a href="../nenshu-kabe/">年収の壁の判定</a>（お金・税金）</li><li><a href="../nenshu-tedori/">年収の手取り計算</a>（お金・税金）</li><li><a href="../kakutei-hantei/">確定申告がいるかの判定</a>（お金・税金）</li><li><a href="../aoiro-shinkoku/">青色申告と白色申告の税金の差</a>（お金・税金）</li><li><a href="../kaji-anbun/">家事按分の計算</a>（お金・税金）</li><li><a href="../genka-shokyaku/">減価償却の計算</a>（お金・税金）</li><li><a href="../ideco-setsuzei/">iDeCoの節税額の計算</a>（お金・税金）</li><li><a href="../nisa-tsumitate/">NISAの積立シミュレーション</a>（お金・税金）</li><li><a href="../loan-hensai/">住宅ローンの返済額シミュレーション</a>（お金・税金）</li><li><a href="../loan-kariire/">年収から住宅ローンで借りられる額</a>（お金・税金）</li><li><a href="../loan-karikae/">住宅ローンの借り換えシミュレーション</a>（お金・税金）</li><li><a href="../shitsugyou-hoken/">失業保険（基本手当）の計算</a>（お金・税金）</li><li><a href="../kakutei-junbi/">確定申告の準備チェック（2026年分）</a>（お金・税金）</li><li><a href="../point-kangen/">クレジットカードのポイント還元比較</a>（お金・税金）</li><li><a href="../shouhizei-hikaku/">消費税の計算（2割特例・簡易課税の比較）</a>（お金・税金）</li><li><a href="../jumbo-kakuritsu/">年末ジャンボの当選確率・期待値</a>（お金・税金）</li><li><a href="../kakutei-guide/">確定申告ナビ（立場別に使うツール）</a>（お金・税金）</li><li><a href="../gensen-mikata/">源泉徴収票の見方と税額チェック</a>（お金・税金）</li><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-kitaichi/">競馬の期待値計算</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../keiba-zeikin/">競馬の税金計算</a>（競馬）</li><li><a href="../keiba-win5/">WIN5の点数・金額計算</a>（競馬）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>（ゲーム）</li><li><a href="../kasoku-keisan/">加速アイテムの合計時間計算</a>（ゲーム）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li><li><a href="../yachin-meyasu/">年収から家賃の目安</a>（暮らし・住まい）</li><li><a href="../chintai-shoki/">賃貸の初期費用の計算</a>（暮らし・住まい）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の払戻・排出率・試合日時は、公式の情報で確かめてください。</p><p>このサイトの計算ツールと解説文は、生成AI（Claude）を使って作成し、計算例と公的な資料で確かめたうえで公開しています。</p><p>© 2026 まひろつーる</p></div></footer></body></html>
