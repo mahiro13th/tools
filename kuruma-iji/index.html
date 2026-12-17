@@ -1,0 +1,137 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>車の維持費計算ツール（2026年度）｜自動車税・重量税・自賠責・ガソリン代で年間・月いくら？｜まひろつーる</title><meta name="description" content="排気量・車両重量・年数と、走行距離・燃費・保険料・駐車場代から、車の1年と1か月の維持費を計算する無料ツール。2026年度の自動車税（13年超の重課を含む）・自動車重量税・2026年11月改定の自賠責保険料に対応。普通車と軽自動車の両方を計算できる。"><link rel="canonical" href="https://mahirotools.com/kuruma-iji/"><meta property="og:title" content="車の維持費計算ツール（2026年度）｜自動車税・重量税・自賠責・ガソリン代で年間・月いくら？｜まひろつーる"><meta property="og:description" content="排気量・車両重量・年数と、走行距離・燃費・保険料・駐車場代から、車の1年と1か月の維持費を計算する無料ツール。2026年度の自動車税（13年超の重課を含む）・自動車重量税・2026年11月改定の自賠責保険料に対応。普通車と軽自動車の両方を計算できる。"><meta property="og:url" content="https://mahirotools.com/kuruma-iji/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/kuruma-iji.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "車の維持費計算ツール（2026年度）｜自動車税・重量税・自賠責・ガソリン代で年間・月いくら？", "description": "排気量・車両重量・年数と、走行距離・燃費・保険料・駐車場代から、車の1年と1か月の維持費を計算する無料ツール。2026年度の自動車税（13年超の重課を含む）・自動車重量税・2026年11月改定の自賠責保険料に対応。普通車と軽自動車の両方を計算できる。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/kuruma-iji/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ 暮らし・住まい ＞ 車の維持費の計算</p><h1>車の維持費計算ツール（2026年度）｜自動車税・重量税・自賠責・ガソリン代で年間・月いくら？</h1><p class="prnote">このページには広告（アフィリエイトリンク）が含まれます。</p><p class="lead">車の排気量・重さ・年数と、走る距離・燃費・保険料などを入れると、自動車税・重量税・自賠責保険・ガソリン代・駐車場代を合わせた1年と1か月の維持費を計算します。普通車と軽自動車の両方に対応し、税金と自賠責は2026年度の金額で計算します。</p>
+<div id="kki-root" class="kki"></div>
+<style>
+.kki{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kki *{box-sizing:border-box}
+.kki-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kki-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kki input,.kki select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kki input{text-align:right}
+.kki-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kki-full{grid-column:1 / -1}
+.kki-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kki-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kki-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kki-big div{font-size:.8em;color:var(--sub)}
+.kki-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kki-big b.ok{color:var(--ok)}
+.kki-big b.ng{color:var(--bad)}
+.kki-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kki-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kki-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kki-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kki{padding:12px}.kki-big b{font-size:1.2em}.kki-grid{grid-template-columns:1fr}}
+.kki-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kki-wall.over{background:#fff7f6}.kki-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kki-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kki-tag.ok{background:#e3f3ea;color:var(--ok)}.kki-tag.ng{background:#fde8e6;color:var(--bad)}.kki-tw{overflow-x:auto;margin:10px 0 0}.kki-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kki-tbl th,.kki-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kki-tbl th:first-child,.kki-tbl td:first-child{text-align:left}.kki-tbl th{color:var(--sub)}.kki-rows{display:grid;gap:6px;margin:0 0 10px}.kki-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kki-rh{font-size:.78em;color:var(--sub);font-weight:700}.kki-rn{font-size:.88em;line-height:1.3}.kki-rn span{display:block;font-size:.75em;color:var(--sub)}.kki-det{margin:10px 0 0;font-size:.92em}.kki-det summary{cursor:pointer;color:var(--a);font-weight:700}.kki-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kki-chk{display:flex;align-items:flex-start;font-size:.88em}.kki-res a{color:var(--a)}@media (max-width:420px){.kki-chks{grid-template-columns:1fr}.kki-row{grid-template-columns:1fr 1fr}.kki-rn{grid-column:1 / -1}.kki-rh div:first-child{display:none}}
+.kki-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kki-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kki-root');
+if(!root){return;}
+var st={kind:'futsu',cc:'2',reg:'new',age:'0',weight:'1.3',eco:'no',km:'8000',nenpi:'15',gas:'170',hoken:'',parking:'',seibi:'40000',mainte:'20000'};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+var CC=['1L以下','1L超〜1.5L以下','1.5L超〜2L以下','2L超〜2.5L以下','2.5L超〜3L以下','3L超〜3.5L以下','3.5L超〜4L以下','4L超〜4.5L以下','4.5L超〜6L以下','6L超'];
+var TAXN=[25000,30500,36000,43500,50000,57000,65500,75500,87000,110000];
+var TAXO=[29500,34500,39500,45000,51000,58000,66500,76500,88000,111000];
+var WT={futsu:[5000,8200,11400,12600],kei:[5000,6600,8200,8800]};
+var JIBAI={futsu:18560,kei:18660};
+function err(t){res.appendChild(h('div',{cls:'kki-err',text:t}));}
+function opt(key,lab){var v=blank(st[key])?0:num(st[key]);if(isNaN(v)||v<0||v>100000000){err(lab+'は0以上の数字で入れてください。');return null;}return v;}
+function render(){
+res.textContent='';
+var kei=st.kind==='kei';var age=Number(st.age);var ci=Number(st.cc);
+var tax;var taxNote;
+if(kei){tax=age>=13?12900:(st.reg==='new'?10800:7200);taxNote=age>=13?'軽自動車税（13年超の重課）':'軽自動車税';}
+else{tax=age>=13?Math.floor(TAXO[ci]*1.15/100)*100:(st.reg==='new'?TAXN[ci]:TAXO[ci]);taxNote='自動車税（'+CC[ci]+(age>=13?'・13年超の重課':'')+'）';}
+var w=1;if(!kei){w=num(st.weight);if(isNaN(w)||w<=0||w>5){err('車両重量は0.1〜5の数字（トン）で入れてください。車検証の「車両重量」をkgで見て、1000で割った数です。');return;}}
+var units=kei?1:Math.ceil(w/0.5-1e-9);
+var wi=age>=18?3:(age>=13?2:(st.eco==='yes'?0:1));
+var juryo=WT[st.kind][wi]*units/2;
+var jib=JIBAI[st.kind]/2;
+var km=opt('km','年間の走行距離');if(km===null){return;}
+var np=num(st.nenpi);if(isNaN(np)||np<=0||np>100){err('燃費は0より大きい数字（km/L）で入れてください。');return;}
+var gp=num(st.gas);if(isNaN(gp)||gp<=0||gp>500){err('ガソリン代は1Lあたりの円で入れてください。');return;}
+var hk=opt('hoken','任意保険');if(hk===null){return;}var pk=opt('parking','駐車場代');if(pk===null){return;}var sb=opt('seibi','車検の整備費用');if(sb===null){return;}var mt=opt('mainte','メンテナンス費');if(mt===null){return;}
+var gasY=km/np*gp;
+var rows=[[taxNote,tax],['自動車重量税（車検2年分の半分）',juryo],['自賠責保険（24か月分の半分）',jib],['車検の整備・手数料（2年分の半分）',sb/2],['ガソリン代（'+km.toLocaleString('ja-JP')+'km÷'+np+'km/L×'+gp+'円）',gasY],['任意保険',hk],['駐車場代（月'+yen(pk)+'×12）',pk*12],['オイル・タイヤなどのメンテナンス',mt]];
+var tot=0;for(var i=0;i<rows.length;i++){tot+=rows[i][1];}
+res.appendChild(h('div',{cls:'kki-big'},[h('div',null,['1年の維持費',h('b',{cls:'ok',text:yen(tot)})]),h('div',null,['1か月あたり',h('b',{text:yen(tot/12)})]),h('div',null,['1kmあたり',h('b',{text:km>0?Math.round(tot/km*10)/10+'円':'−'})])]));
+var tb=h('tbody');for(var j=0;j<rows.length;j++){tb.appendChild(h('tr',null,[h('td',{text:rows[j][0]}),h('td',{text:yen(rows[j][1])}),h('td',{text:yen(rows[j][1]/12)})]));}
+tb.appendChild(h('tr',{style:'font-weight:700'},[h('td',{text:'合計'}),h('td',{text:yen(tot)}),h('td',{text:yen(tot/12)})]));
+res.appendChild(h('div',{cls:'kki-tw'},[h('table',{cls:'kki-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'費目'}),h('th',{text:'1年'}),h('th',{text:'1か月'})])]),tb])]));
+res.appendChild(h('div',{cls:'kki-line',text:'車検の年に払う法定費用（重量税＋自賠責）は '+yen(juryo*2+JIBAI[st.kind])+'、整備費用とあわせて約'+yen(juryo*2+JIBAI[st.kind]+sb)+'です。'}));
+if(hk===0){res.appendChild(h('div',{cls:'kki-warn',text:'任意保険が0円になっています。任意保険は年齢・等級・車種で大きく変わり、維持費の中でも大きな割合を占めます。保険会社の見積もりの金額を入れてください。'}));}
+res.appendChild(h('div',{cls:'kki-hint'},['クレジットカードで払える費用のポイントは ',h('a',{href:'../point-kangen/',text:'カードのポイント還元比較'}),'、車を持ったときの家計は ',h('a',{href:'../seikatsuhi-hitori/',text:'一人暮らしの生活費の計算'}),' で確かめられます。']));
+res.appendChild(h('div',{cls:'kki-note',text:'自家用乗用車の目安です。自動車税は2026年度の税率（2019年10月以降に初めて登録した車は引き下げ後の税率）、自動車重量税は車検2年分の税額（エコカーは本則税率）、自賠責保険は2026年11月以降に始まる契約の24か月分の保険料で計算しています。新車の最初の車検は3年後、グリーン化特例やエコカー減税で税額が下がる車もあります。正確な重量税は国土交通省の「次回自動車重量税額照会サービス」で確かめられます。'}));}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'kki-lb',text:lab}),h('input',{type:'text',inputmode:'decimal',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;draw();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kki-lb',text:lab}),s]);}
+var form=h('div');
+function draw(){form.textContent='';var kei=st.kind==='kei';var cco=[];for(var i=0;i<CC.length;i++){cco.push([String(i),CC[i]]);}
+var g=[sel('車の種類','kind',[['futsu','普通車（登録車）'],['kei','軽自動車']])];
+if(!kei){g.push(sel('排気量','cc',cco));}
+g.push(sel('初めて登録した時期','reg',kei?[['new','2015年4月以降'],['old','2015年3月以前']]:[['new','2019年10月以降'],['old','2019年9月以前']]));
+g.push(sel('初めて登録してからの年数','age',[['0','13年未満'],['13','13年以上18年未満'],['18','18年以上']]));
+if(!kei){g.push(money('車両重量（トン）','weight','例 1.3'));}
+g.push(sel('エコカー減税の対象（重量税）','eco',[['no','対象外・分からない'],['yes','対象（本則税率）']]));
+g.push(money('1年に走る距離（km）','km','例 8000'),money('燃費（km/L）','nenpi','例 15'),money('ガソリン代（円/L）','gas','例 170'),money('任意保険（年額・円）','hoken','例 60000'),money('駐車場代（月額・円）','parking','例 10000'),money('車検の整備・手数料（1回・円）','seibi','例 40000'),money('オイル・タイヤなどのメンテナンス（年額・円）','mainte','例 20000'));
+form.appendChild(h('div',{cls:'kki-grid'},g));render();}
+root.appendChild(h('div',{cls:'kki-h',text:'車の維持費の計算（2026年度）'}));
+root.appendChild(form);
+res=h('div',{cls:'kki-res','aria-live':'polite'});root.appendChild(res);
+draw();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>普通車か軽自動車かを選び、排気量・初めて登録した時期・年数を選ぶ。車検証の「初度登録年月」で分かります</li>
+<li>普通車は車両重量を入れる。車検証の「車両重量」（kg）を1000で割った数です（1,250kgなら1.25）</li>
+<li>1年に走る距離・燃費・ガソリン代、任意保険・駐車場代を入れる。任意保険は保険会社の見積もりの金額を入れてください</li>
+</ol>
+<h2>自動車税（年額・自家用乗用車）</h2>
+<div class="tbl"><table>
+<thead><tr><th>排気量</th><th>2019年10月以降に登録</th><th>2019年9月以前に登録</th><th>13年超（重課）</th></tr></thead>
+<tbody>
+<tr><th>1L以下</th><td>25,000円</td><td>29,500円</td><td>33,900円</td></tr>
+<tr><th>1L超〜1.5L以下</th><td>30,500円</td><td>34,500円</td><td>39,600円</td></tr>
+<tr><th>1.5L超〜2L以下</th><td>36,000円</td><td>39,500円</td><td>45,400円</td></tr>
+<tr><th>2L超〜2.5L以下</th><td>43,500円</td><td>45,000円</td><td>51,700円</td></tr>
+<tr><th>2.5L超〜3L以下</th><td>50,000円</td><td>51,000円</td><td>58,600円</td></tr>
+<tr><th>3L超〜3.5L以下</th><td>57,000円</td><td>58,000円</td><td>66,700円</td></tr>
+<tr><th>3.5L超〜4L以下</th><td>65,500円</td><td>66,500円</td><td>76,400円</td></tr>
+<tr><th>4L超〜4.5L以下</th><td>75,500円</td><td>76,500円</td><td>87,900円</td></tr>
+<tr><th>4.5L超〜6L以下</th><td>87,000円</td><td>88,000円</td><td>101,200円</td></tr>
+<tr><th>6L超</th><td>110,000円</td><td>111,000円</td><td>127,600円</td></tr>
+</tbody></table></div>
+<p>軽自動車（自家用乗用）は、2015年4月以降に登録した車が10,800円、2015年3月以前の車が7,200円、13年を超えた車が12,900円です。2026年4月1日から、「自動車税種別割」は「自動車税」に名前が変わりました。また、車を買うときにかかっていた「環境性能割」は2026年3月31日で廃止されています。</p>
+<h2>車検のときに払う法定費用</h2>
+<p>自動車重量税は、普通車は車両重量0.5トンごとに、車検2年分で8,200円（エコカー減税の対象は本則税率の5,000円、13年超は11,400円、18年超は12,600円）です。軽自動車は車検2年分で6,600円（本則5,000円、13年超8,200円、18年超8,800円）です。</p>
+<p>自賠責保険は、2026年11月1日以降に始まる契約から保険料が上がり、24か月分で自家用自動車が18,560円、軽自動車が18,660円になりました。</p>
+<p>たとえば排気量1.5L・車両重量1.2トン（2019年10月以降に登録・エコカー減税の対象外）の車なら、1年あたり自動車税30,500円、重量税12,300円（0.5トン単位で3つ分×8,200円の半分）、自賠責9,280円です。</p>
+<h2>維持費を下げるコツ</h2>
+<ul>
+<li><b>任意保険を見直す</b>：同じ補償でも保険会社で保険料が違います。一括見積もりでくらべると、年に数万円下がることがあります</li>
+<li><b>ガソリン代はカード払いにする</b>：ガソリン代は毎月かかるので、ポイントの差が大きくなります。<a href="../point-kangen/">カードのポイント還元比較</a> で確かめられます</li>
+<li><b>13年を超える前に乗り換えを考える</b>：13年を超えると自動車税が約15%、重量税も上がります</li>
+</ul>
+<h2>よくある質問</h2>
+<h3>新車の場合はどう計算すればいいですか？</h3>
+<p>新車は最初の車検が3年後なので、重量税と自賠責は3年分を先に払います。1年あたりの額はこのツールの結果とほぼ同じです。エコカー減税で重量税が免税になる車や、グリーン化特例で翌年度の自動車税が下がる車もあります。</p>
+<h3>正確な重量税はどこで分かりますか？</h3>
+<p>国土交通省の「次回自動車重量税額照会サービス」で、車検証の情報を入れると次の車検の重量税が分かります。</p>
+<h3>月の維持費はどれくらいが普通ですか？</h3>
+<p>走る距離・保険料・駐車場代で大きく変わります。都市部で月極駐車場を借りると、駐車場代だけで年に10万円を超えることもあります。手取りに対して無理がないかは <a href="../seikatsuhi-hitori/">一人暮らしの生活費の計算</a> で確かめられます。</p>
+<p class="src">参考：東京都主税局「自動車税」、国土交通省「自賠責保険・共済ポータルサイト」「自動車重量税額について」</p>
+<section class="shop"><h2>あわせて検討したいサービス<span class="pr">広告</span></h2><ul><li><a href="https://px.a8.net/svt/ejp?a8mat=4BIS2L+FIGMZE+348K+1NKMSI" target="_blank" rel="sponsored noopener">BIGLOBE光</a>：引っ越し先で光回線を申し込むときの候補（移転工事費の扱いは公式サイトで確認）<img src="https://www12.a8.net/0.gif?a8mat=4BIS2L+FIGMZE+348K+1NKMSI" width="1" height="1" alt="" style="border:0"></li></ul></section><section class="shop"><h2>楽天市場で探す<span class="pr">広告</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25B4%2597%25E8%25BB%258A%2520%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E6%25B4%2597%25E8%25BB%258A%2520%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%2F" target="_blank" rel="sponsored noopener">車の洗車グッズ</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2589%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2596%25E3%2583%25AC%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2583%2589%25E3%2583%25A9%25E3%2582%25A4%25E3%2583%2596%25E3%2583%25AC%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2580%25E3%2583%25BC%2F" target="_blank" rel="sponsored noopener">ドライブレコーダー</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2520%25E8%25BB%258A%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E3%2582%25B9%25E3%2583%259E%25E3%2583%259B%25E3%2583%259B%25E3%2583%25AB%25E3%2583%2580%25E3%2583%25BC%2520%25E8%25BB%258A%2F" target="_blank" rel="sponsored noopener">車用のスマホホルダー</a></li></ul></section><section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../point-kangen/">クレジットカードのポイント還元比較</a>：カードのポイント還元比較</li><li><a href="../seikatsuhi-hitori/">一人暮らしの生活費の計算</a>：一人暮らしの生活費</li><li><a href="../nenshu-tedori/">年収の手取り計算</a>：年収の手取り</li></ul></section><section class="related"><h2>ほかのツール</h2><ul><li><a href="../yachin-meyasu/">年収から家賃の目安</a>（暮らし・住まい）</li><li><a href="../chintai-shoki/">賃貸の初期費用の計算</a>（暮らし・住まい）</li><li><a href="../denki-dai/">家電の電気代の計算</a>（暮らし・住まい）</li><li><a href="../hikkoshi-yarukoto/">引っ越しのやることリスト</a>（暮らし・住まい）</li><li><a href="../seikatsuhi-hitori/">一人暮らしの生活費の計算</a>（暮らし・住まい）</li><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-kitaichi/">競馬の期待値計算</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../keiba-zeikin/">競馬の税金計算</a>（競馬）</li><li><a href="../keiba-win5/">WIN5の点数・金額計算</a>（競馬）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>（ゲーム）</li><li><a href="../kasoku-keisan/">加速アイテムの合計時間計算</a>（ゲーム）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li><li><a href="../ichiji-shotoku/">一時所得の税金計算</a>（お金・税金）</li><li><a href="../iryouhi-koujo/">医療費控除の計算</a>（お金・税金）</li><li><a href="../iryouhi-shuukei/">医療費の集計（明細書の合計）</a>（お金・税金）</li><li><a href="../fukugyou-zeikin/">副業の税金と確定申告の判定</a>（お金・税金）</li><li><a href="../taishokukin-zeikin/">退職金の税金計算</a>（お金・税金）</li><li><a href="../furusato-jougen/">ふるさと納税の上限額の計算</a>（お金・税金）</li><li><a href="../bonus-tedori/">ボーナスの手取り計算</a>（お金・税金）</li><li><a href="../nenmatsu-kanpu/">年末調整・確定申告で戻る税金の計算</a>（お金・税金）</li><li><a href="../nenshu-kabe/">年収の壁の判定</a>（お金・税金）</li><li><a href="../nenshu-tedori/">年収の手取り計算</a>（お金・税金）</li><li><a href="../kakutei-hantei/">確定申告がいるかの判定</a>（お金・税金）</li><li><a href="../aoiro-shinkoku/">青色申告と白色申告の税金の差</a>（お金・税金）</li><li><a href="../kaji-anbun/">家事按分の計算</a>（お金・税金）</li><li><a href="../genka-shokyaku/">減価償却の計算</a>（お金・税金）</li><li><a href="../ideco-setsuzei/">iDeCoの節税額の計算</a>（お金・税金）</li><li><a href="../nisa-tsumitate/">NISAの積立シミュレーション</a>（お金・税金）</li><li><a href="../loan-hensai/">住宅ローンの返済額シミュレーション</a>（お金・税金）</li><li><a href="../loan-kariire/">年収から住宅ローンで借りられる額</a>（お金・税金）</li><li><a href="../loan-karikae/">住宅ローンの借り換えシミュレーション</a>（お金・税金）</li><li><a href="../shitsugyou-hoken/">失業保険（基本手当）の計算</a>（お金・税金）</li><li><a href="../kakutei-junbi/">確定申告の準備チェック（2026年分）</a>（お金・税金）</li><li><a href="../point-kangen/">クレジットカードのポイント還元比較</a>（お金・税金）</li><li><a href="../shouhizei-hikaku/">消費税の計算（2割特例・簡易課税の比較）</a>（お金・税金）</li><li><a href="../jumbo-kakuritsu/">年末ジャンボの当選確率・期待値</a>（お金・税金）</li><li><a href="../kakutei-guide/">確定申告ナビ（立場別に使うツール）</a>（お金・税金）</li><li><a href="../gensen-mikata/">源泉徴収票の見方と税額チェック</a>（お金・税金）</li><li><a href="../shoninkyu-tedori/">初任給の手取り計算</a>（お金・税金）</li><li><a href="../otoshidama-keisan/">お年玉の合計と相場</a>（お金・税金）</li><li><a href="../loan-koujo/">住宅ローン控除の計算</a>（お金・税金）</li><li><a href="../nenkin-tedori/">年金の手取り計算</a>（お金・税金）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の税額・手取り・払戻・排出率・試合日時は、公的機関や公式の情報で確かめてください。</p><p>このサイトの計算ツールと解説文は、生成AI（Claude）を使って作成し、計算例と公的な資料で確かめたうえで公開しています。</p><p>© 2026 まひろつーる</p></div></footer></body></html>

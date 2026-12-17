@@ -1,0 +1,111 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>年金の手取り計算ツール（2026年分）｜所得税・住民税・保険料を引いた振込額と確定申告｜まひろつーる</title><meta name="description" content="1年にもらう年金の額（額面）と天引きされる介護保険料・健康保険料から、所得税・住民税を引いた年金の手取りと2か月ごとの振込額の目安を計算する無料ツール。公的年金等控除（65歳以上・65歳未満）の表と、確定申告がいらない条件（400万円以下・20万円以下）も分かる。2026年分の税金に対応。"><link rel="canonical" href="https://mahirotools.com/nenkin-tedori/"><meta property="og:title" content="年金の手取り計算ツール（2026年分）｜所得税・住民税・保険料を引いた振込額と確定申告｜まひろつーる"><meta property="og:description" content="1年にもらう年金の額（額面）と天引きされる介護保険料・健康保険料から、所得税・住民税を引いた年金の手取りと2か月ごとの振込額の目安を計算する無料ツール。公的年金等控除（65歳以上・65歳未満）の表と、確定申告がいらない条件（400万円以下・20万円以下）も分かる。2026年分の税金に対応。"><meta property="og:url" content="https://mahirotools.com/nenkin-tedori/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/nenkin-tedori.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "年金の手取り計算ツール（2026年分）｜所得税・住民税・保険料を引いた振込額と確定申告", "description": "1年にもらう年金の額（額面）と天引きされる介護保険料・健康保険料から、所得税・住民税を引いた年金の手取りと2か月ごとの振込額の目安を計算する無料ツール。公的年金等控除（65歳以上・65歳未満）の表と、確定申告がいらない条件（400万円以下・20万円以下）も分かる。2026年分の税金に対応。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/nenkin-tedori/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ お金・税金 ＞ 年金の手取り計算</p><h1>年金の手取り計算ツール（2026年分）｜所得税・住民税・保険料を引いた振込額と確定申告</h1><p class="prnote">このページには広告（アフィリエイトリンク）が含まれます。</p><p class="lead">1年にもらう年金の額（額面）と、天引きされる介護保険料・健康保険料を入れると、所得税と住民税を引いた手取りの目安を計算します。2か月ごとの振込額と、確定申告がいるかどうかも分かります。2026年分の税金で計算します。</p>
+<div id="knt-root" class="knt"></div>
+<style>
+.knt{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.knt *{box-sizing:border-box}
+.knt-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.knt-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.knt input,.knt select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.knt input{text-align:right}
+.knt-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.knt-full{grid-column:1 / -1}
+.knt-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.knt-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.knt-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.knt-big div{font-size:.8em;color:var(--sub)}
+.knt-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.knt-big b.ok{color:var(--ok)}
+.knt-big b.ng{color:var(--bad)}
+.knt-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.knt-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.knt-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.knt-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.knt{padding:12px}.knt-big b{font-size:1.2em}.knt-grid{grid-template-columns:1fr}}
+.knt-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.knt-wall.over{background:#fff7f6}.knt-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.knt-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.knt-tag.ok{background:#e3f3ea;color:var(--ok)}.knt-tag.ng{background:#fde8e6;color:var(--bad)}.knt-tw{overflow-x:auto;margin:10px 0 0}.knt-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.knt-tbl th,.knt-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.knt-tbl th:first-child,.knt-tbl td:first-child{text-align:left}.knt-tbl th{color:var(--sub)}.knt-rows{display:grid;gap:6px;margin:0 0 10px}.knt-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.knt-rh{font-size:.78em;color:var(--sub);font-weight:700}.knt-rn{font-size:.88em;line-height:1.3}.knt-rn span{display:block;font-size:.75em;color:var(--sub)}.knt-det{margin:10px 0 0;font-size:.92em}.knt-det summary{cursor:pointer;color:var(--a);font-weight:700}.knt-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.knt-chk{display:flex;align-items:flex-start;font-size:.88em}.knt-res a{color:var(--a)}@media (max-width:420px){.knt-chks{grid-template-columns:1fr}.knt-row{grid-template-columns:1fr 1fr}.knt-rn{grid-column:1 / -1}.knt-rh div:first-child{display:none}}
+.knt-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.knt-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('knt-root');
+if(!root){return;}
+var st={age:'65',nenkin:'',sha:'',other:'',spouse:'none'};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+function nded(p,old){if(old){if(p<=3300000){return Math.min(p,1100000);}}else{if(p<=1300000){return Math.min(p,600000);}}if(p<=4100000){return p*0.25+275000;}if(p<=7700000){return p*0.15+685000;}if(p<=10000000){return p*0.05+1455000;}return 1955000;}
+function err(t){res.appendChild(h('div',{cls:'knt-err',text:t}));}
+function render(){
+res.textContent='';
+if(blank(st.nenkin)){res.appendChild(h('div',{cls:'knt-note',text:'1年間にもらう年金の額（額面）を入れると、所得税・住民税と天引きされる保険料を引いた手取りの目安と、確定申告がいるかどうかを計算します。'}));return;}
+var p=num(st.nenkin);if(isNaN(p)||p<0||p>50000000){err('年金の額は0以上の数字で入れてください（「200万」のような書き方もできます）。');return;}
+var sha=blank(st.sha)?0:num(st.sha);if(isNaN(sha)||sha<0||sha>p){err('社会保険料は0以上、年金の額以下の数字で入れてください。');return;}
+var o=blank(st.other)?0:num(st.other);if(isNaN(o)||o<0||o>100000000){err('年金以外の所得は0以上の数字で入れてください。');return;}
+var old=st.age==='65';var zatsu=Math.max(0,Math.floor(p-nded(p,old)));var G=zatsu+o;
+var sp=spouseD(G,st.spouse==='koujo');
+var ti=Math.max(0,Math.floor((G-sha-kisoI(G)-sp[0])/1000)*1000);var tj=Math.max(0,Math.floor((G-sha-kisoJ(G)-sp[1])/1000)*1000);
+var itx=Math.floor(itax(ti)*1.021/100)*100;
+var lim=st.spouse==='koujo'?1010000:450000;
+var jumin=G<=lim?0:juminWari(tj,50000+sp[2],G)+5000;
+var td=p-sha-itx-jumin;
+res.appendChild(h('div',{cls:'knt-big'},[h('div',null,['1年の手取り',h('b',{cls:'ok',text:yen(td)})]),h('div',null,['1回の振込（2か月分）の目安',h('b',{text:yen(td/6)})]),h('div',null,['1か月あたり',h('b',{text:yen(td/12)})])]));
+var rows=[['年金の額面',p],['介護保険・健康保険などの保険料',sha],['所得税（復興税込み）',itx],['住民税',jumin],['手取り',td]];
+var tb=h('tbody');for(var i=0;i<rows.length;i++){var last=i===rows.length-1;tb.appendChild(h('tr',last?{style:'font-weight:700'}:null,[h('td',{text:rows[i][0]}),h('td',{text:(i>0?(last?'':'−'):'')+yen(rows[i][1])}),h('td',{text:(i>0?(last?'':'−'):'')+yen(rows[i][1]/6)})]));}
+res.appendChild(h('div',{cls:'knt-tw'},[h('table',{cls:'knt-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'項目'}),h('th',{text:'1年'}),h('th',{text:'1回（2か月分）'})])]),tb])]));
+res.appendChild(h('div',{cls:'knt-line',text:'公的年金等控除 '+yen(p-zatsu)+'（'+(old?'65歳以上':'65歳未満')+'）→ 年金の所得 '+yen(zatsu)+'、合計所得 '+yen(G)}));
+if(jumin===0){res.appendChild(h('div',{cls:'knt-line',text:'住民税は非課税の目安です（非課税になる所得の基準は住んでいる市区町村で少し違います）。'}));}
+var fuyo=p<=4000000&&o<=200000;
+res.appendChild(h('div',{cls:fuyo?'knt-line':'knt-warn',text:fuyo?'確定申告は原則いりません（年金が400万円以下で、年金以外の所得が20万円以下）。ただし、医療費控除などで税金が戻る場合は申告できます。住民税の申告がいる市区町村もあります。':'確定申告がいる目安です（'+(p>4000000?'年金が400万円を超えています':'年金以外の所得が20万円を超えています')+'）。'}));
+if(blank(st.sha)){res.appendChild(h('div',{cls:'knt-warn',text:'保険料が入っていないので、手取りが多めに出ています。年金から天引きされる介護保険料・国民健康保険料（後期高齢者医療保険料）は、年金振込通知書や市区町村の通知で確かめて、1年分を入れてください。'}));}
+res.appendChild(h('div',{cls:'knt-hint'},['確定申告がいるかは ',h('a',{href:'../kakutei-hantei/',text:'確定申告がいるかの判定'}),'、医療費で税金が戻るかは ',h('a',{href:'../iryouhi-koujo/',text:'医療費控除の計算'}),' で確かめられます。']));
+res.appendChild(h('div',{cls:'knt-note',text:'2026年分の所得税（基礎控除は2026年の改正後）と住民税で計算した1年分の目安です。年金から実際に天引きされる所得税は、扶養親族等申告書の内容をもとに毎回の支給額で計算されるため、この結果と少し違うことがあります。違った分は確定申告で精算されます。遺族年金・障害年金は税金がかからないので、入れないでください。'}));}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'knt-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'knt-lb',text:lab}),s]);}
+root.appendChild(h('div',{cls:'knt-h',text:'年金の手取り計算（2026年分）'}));
+root.appendChild(h('div',{cls:'knt-grid'},[sel('年齢（その年の12月31日）','age',[['65','65歳以上'],['64','65歳未満']]),money('1年にもらう年金の額（額面・円）','nenkin','例 2000000'),money('天引きされる保険料（1年分・円）','sha','例 150000'),money('年金以外の所得（円・任意）','other','例 0'),sel('配偶者控除','spouse',[['none','受けない'],['koujo','受ける（配偶者の収入が少ない）']])]));
+res=h('div',{cls:'knt-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+
+<h2>使い方</h2>
+<ol>
+<li>その年の12月31日の年齢で、65歳以上か65歳未満かを選ぶ</li>
+<li>1年にもらう老齢年金（国民年金・厚生年金・企業年金など）の合計を入れる。日本年金機構から届く「年金振込通知書」や「公的年金等の源泉徴収票」で確かめられます</li>
+<li>年金から天引きされる介護保険料・国民健康保険料（後期高齢者医療保険料）の1年分を入れる</li>
+</ol>
+<h2>年金にかかる税金の計算のしかた</h2>
+<p>年金は「雑所得」として税金がかかります。年金の額から<b>公的年金等控除</b>を引いた額が所得になり、そこから社会保険料控除・基礎控除などを引いて税金を計算します。</p>
+<div class="tbl"><table>
+<thead><tr><th>年金の額（1年）</th><th>65歳以上の控除額</th><th>65歳未満の控除額</th></tr></thead>
+<tbody>
+<tr><th>130万円以下</th><td>110万円</td><td>60万円</td></tr>
+<tr><th>130万円超〜330万円以下</th><td>110万円</td><td>年金の額×25%＋27.5万円</td></tr>
+<tr><th>330万円超〜410万円以下</th><td colspan="2">年金の額×25%＋27.5万円</td></tr>
+<tr><th>410万円超〜770万円以下</th><td colspan="2">年金の額×15%＋68.5万円</td></tr>
+<tr><th>770万円超〜1,000万円以下</th><td colspan="2">年金の額×5%＋145.5万円</td></tr>
+<tr><th>1,000万円超</th><td colspan="2">195.5万円</td></tr>
+</tbody></table></div>
+<p>（年金以外の合計所得が1,000万円以下の場合）</p>
+<p>たとえば65歳以上で年金が200万円、天引きの保険料が15万円なら、所得は200万円−110万円＝90万円です。所得税は、基礎控除などを引くと課税所得が0円になり、かかりません。住民税は、90万円−15万円−基礎控除43万円＝32万円に10%をかけ、調整控除2,500円を引いた29,500円に、均等割5,000円を足した34,500円です。手取りは、200万円−15万円−34,500円＝1,815,500円、2か月ごとの振込は約30万円になります。</p>
+<h2>確定申告がいらない場合</h2>
+<p>公的年金の額が400万円以下で、年金以外の所得（パート・アルバイトの給与所得や、副業・個人年金の雑所得など）が20万円以下なら、所得税の確定申告はいりません（確定申告不要制度）。ただし、医療費控除や、年金から天引きされていない保険料の控除を受けて税金を取り戻すときは、申告できます。住民税の申告がいる市区町村もあります。</p>
+<h2>よくある質問</h2>
+<h3>遺族年金や障害年金にも税金がかかりますか？</h3>
+<p>かかりません。遺族年金と障害年金は非課税なので、このツールには入れないでください。</p>
+<h3>年金から引かれる所得税がツールの結果と違うのはなぜですか？</h3>
+<p>年金から毎回天引きされる所得税は、「扶養親族等申告書」の内容をもとに、支給額から決まった控除額を引いて5.105%をかけて計算します。1年分の正しい税額とは少しずれるので、医療費控除などの控除がある人は確定申告で精算します。</p>
+<h3>住民税が非課税になるのはいくらまでですか？</h3>
+<p>多くの市区町村（1級地）では、65歳以上の単身で年金だけの人は、年金が155万円以下なら住民税がかかりません（所得45万円以下）。基準は住んでいる市区町村で少し違います。</p>
+<p>確定申告がいるかは <a href="../kakutei-hantei/">確定申告がいるかの判定</a>、医療費で税金が戻るかは <a href="../iryouhi-koujo/">医療費控除の計算</a> で確かめられます。</p>
+<p class="src">参考：国税庁「No.1600 公的年金等の課税関係」</p>
+<section class="shop"><h2>楽天市場で探す<span class="pr">広告</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B9%25B4%25E9%2587%2591%2520%25E6%259C%25AC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25B9%25B4%25E9%2587%2591%2520%25E6%259C%25AC%2F" target="_blank" rel="sponsored noopener">年金の本</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F" target="_blank" rel="sponsored noopener">大きな数字の電卓</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F" target="_blank" rel="sponsored noopener">家計簿・マネーノート</a></li></ul></section><section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../kakutei-hantei/">確定申告がいるかの判定</a>：確定申告がいるかの判定</li><li><a href="../iryouhi-koujo/">医療費控除の計算</a>：医療費控除の計算</li><li><a href="../gensen-mikata/">源泉徴収票の見方と税額チェック</a>：源泉徴収票の見方</li></ul></section><section class="related"><h2>ほかのツール</h2><ul><li><a href="../ichiji-shotoku/">一時所得の税金計算</a>（お金・税金）</li><li><a href="../iryouhi-koujo/">医療費控除の計算</a>（お金・税金）</li><li><a href="../iryouhi-shuukei/">医療費の集計（明細書の合計）</a>（お金・税金）</li><li><a href="../fukugyou-zeikin/">副業の税金と確定申告の判定</a>（お金・税金）</li><li><a href="../taishokukin-zeikin/">退職金の税金計算</a>（お金・税金）</li><li><a href="../furusato-jougen/">ふるさと納税の上限額の計算</a>（お金・税金）</li><li><a href="../bonus-tedori/">ボーナスの手取り計算</a>（お金・税金）</li><li><a href="../nenmatsu-kanpu/">年末調整・確定申告で戻る税金の計算</a>（お金・税金）</li><li><a href="../nenshu-kabe/">年収の壁の判定</a>（お金・税金）</li><li><a href="../nenshu-tedori/">年収の手取り計算</a>（お金・税金）</li><li><a href="../kakutei-hantei/">確定申告がいるかの判定</a>（お金・税金）</li><li><a href="../aoiro-shinkoku/">青色申告と白色申告の税金の差</a>（お金・税金）</li><li><a href="../kaji-anbun/">家事按分の計算</a>（お金・税金）</li><li><a href="../genka-shokyaku/">減価償却の計算</a>（お金・税金）</li><li><a href="../ideco-setsuzei/">iDeCoの節税額の計算</a>（お金・税金）</li><li><a href="../nisa-tsumitate/">NISAの積立シミュレーション</a>（お金・税金）</li><li><a href="../loan-hensai/">住宅ローンの返済額シミュレーション</a>（お金・税金）</li><li><a href="../loan-kariire/">年収から住宅ローンで借りられる額</a>（お金・税金）</li><li><a href="../loan-karikae/">住宅ローンの借り換えシミュレーション</a>（お金・税金）</li><li><a href="../shitsugyou-hoken/">失業保険（基本手当）の計算</a>（お金・税金）</li><li><a href="../kakutei-junbi/">確定申告の準備チェック（2026年分）</a>（お金・税金）</li><li><a href="../point-kangen/">クレジットカードのポイント還元比較</a>（お金・税金）</li><li><a href="../shouhizei-hikaku/">消費税の計算（2割特例・簡易課税の比較）</a>（お金・税金）</li><li><a href="../jumbo-kakuritsu/">年末ジャンボの当選確率・期待値</a>（お金・税金）</li><li><a href="../kakutei-guide/">確定申告ナビ（立場別に使うツール）</a>（お金・税金）</li><li><a href="../gensen-mikata/">源泉徴収票の見方と税額チェック</a>（お金・税金）</li><li><a href="../shoninkyu-tedori/">初任給の手取り計算</a>（お金・税金）</li><li><a href="../otoshidama-keisan/">お年玉の合計と相場</a>（お金・税金）</li><li><a href="../loan-koujo/">住宅ローン控除の計算</a>（お金・税金）</li><li><a href="../bakken-tensu/">馬券の点数・金額計算</a>（競馬）</li><li><a href="../gousei-odds/">合成オッズ・トリガミ判定</a>（競馬）</li><li><a href="../keiba-kitaichi/">競馬の期待値計算</a>（競馬）</li><li><a href="../keiba-shushi/">競馬の収支・回収率計算</a>（競馬）</li><li><a href="../gacha-kakuritsu/">ガチャ確率計算</a>（ゲーム）</li><li><a href="../kickoff-jst/">キックオフ時刻 日本時間変換</a>（サッカー観戦）</li><li><a href="../tennis-jst/">テニスの試合時刻 日本時間変換</a>（テニス観戦）</li><li><a href="../keiba-haitou/">競馬の払い戻し計算</a>（競馬）</li><li><a href="../keiba-zeikin/">競馬の税金計算</a>（競馬）</li><li><a href="../keiba-win5/">WIN5の点数・金額計算</a>（競馬）</li><li><a href="../jewel-chokin/">ジュエル・石の貯金計算</a>（ゲーム）</li><li><a href="../stamina-kaifuku/">スタミナ回復時間計算</a>（ゲーム）</li><li><a href="../kasoku-keisan/">加速アイテムの合計時間計算</a>（ゲーム）</li><li><a href="../soccer-kachiten/">サッカーの勝ち点計算（優勝・降格ライン）</a>（サッカー観戦）</li><li><a href="../yachin-meyasu/">年収から家賃の目安</a>（暮らし・住まい）</li><li><a href="../chintai-shoki/">賃貸の初期費用の計算</a>（暮らし・住まい）</li><li><a href="../denki-dai/">家電の電気代の計算</a>（暮らし・住まい）</li><li><a href="../hikkoshi-yarukoto/">引っ越しのやることリスト</a>（暮らし・住まい）</li><li><a href="../seikatsuhi-hitori/">一人暮らしの生活費の計算</a>（暮らし・住まい）</li><li><a href="../kuruma-iji/">車の維持費の計算</a>（暮らし・住まい）</li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の税額・手取り・払戻・排出率・試合日時は、公的機関や公式の情報で確かめてください。</p><p>このサイトの計算ツールと解説文は、生成AI（Claude）を使って作成し、計算例と公的な資料で確かめたうえで公開しています。</p><p>© 2026 まひろつーる</p></div></footer></body></html>
