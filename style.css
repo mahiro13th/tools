@@ -48,4 +48,45 @@ footer.site{margin:48px 0 0;border-top:1px solid var(--line);background:var(--so
 footer.site .wrap{padding:20px 16px 28px}
 footer.site a{color:var(--sub);margin-right:14px}
 footer.site p{margin:.6em 0 0}
+.cards{grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px}
+.card{position:relative}
+.card b{padding:8px 10px 0;font-size:.93em;line-height:1.45}
+.card span{padding:2px 10px 10px;font-size:.78em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.badge{position:absolute;top:6px;left:6px;padding:1px 7px;border-radius:999px;font-size:.7em;font-style:normal;font-weight:700;color:#fff;background:#d9480f;line-height:1.6}
+.badge.pop{background:#1f7a4d}
+.badge.new+.badge.pop{left:52px}
+.find{margin:18px 0 0;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--soft)}
+.find label{display:block;font-weight:700;font-size:.92em;margin:0 0 6px}
+.find input{width:100%;font-size:16px;padding:10px 12px;border:1px solid #b9c4be;border-radius:8px;background:#fff}
+.find input:focus{outline:2px solid var(--a);border-color:var(--a)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding:0;list-style:none}
+.chips a,.chips button{display:inline-block;padding:4px 11px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font:inherit;font-size:.84em;text-decoration:none;cursor:pointer;line-height:1.6}
+.chips a:hover,.chips button:hover{border-color:var(--a);color:var(--a)}
+.chips button[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#fff}
+.chips small{color:var(--sub);margin-left:3px}
+.find .roles{margin-top:10px}
+.find .roles span{font-size:.82em;color:var(--sub);margin-right:4px}
+.hit{font-size:.88em;color:var(--sub);margin:10px 0 0;min-height:1.4em}
+.pick{margin:26px 0 0}
+.pick h2,.sub h3{border:0;padding:0;margin:0 0 8px}
+.pick h2{font-size:1.05em}
+.pick h2 small{font-weight:400;color:var(--sub);font-size:.82em;margin-left:6px}
+.group h2{font-size:1.15em;color:var(--ink);letter-spacing:0;padding:0 0 4px;border-bottom:2px solid var(--line);margin:0 0 4px}
+.group h2 a{color:inherit;text-decoration:none}
+.group h2 small,.sub h3 small{font-weight:400;color:var(--sub);font-size:.78em;margin-left:6px}
+.sub{margin:16px 0 0}
+.sub h3{font-size:.98em;margin-bottom:6px}
+.sub h3 a{color:inherit}
+.card.x{display:none}
+.open .card.x{display:block}
+.morebtn{display:block;margin:8px 0 0;padding:8px;border:1px dashed #b9c4be;border-radius:8px;text-align:center;font-size:.88em;text-decoration:none}
+.open .morebtn{display:none}
+.filtering .pick,.filtering .morebtn,.filtering .jump{display:none}
+.filtering .card.x{display:block}
+.filtering .card.hide,.filtering .sub.hide,.filtering .group.hide{display:none}
+.nohit{display:none;margin:14px 0 0}
+.filtering .nohit.on{display:block}
+.hub-lead{color:var(--sub)}
+.others{columns:2;padding-left:1.2em}
+@media (max-width:520px){.cards{grid-template-columns:repeat(2,1fr);gap:8px}.card b{font-size:.86em}.others{columns:1}.badge.new+.badge.pop{left:48px}}
 @media (max-width:520px){h1{font-size:1.35em}.hero h1{font-size:1.5em}header nav a{margin-left:10px}}
