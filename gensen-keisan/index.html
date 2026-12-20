@@ -1,0 +1,111 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>源泉徴収の計算ツール｜請求書の10.21%と振込額・手取りからの逆算｜まひろつーる</title><meta name="description" content="フリーランス・副業の報酬（原稿料・デザイン料・講演料など）から引かれる源泉徴収税額（10.21%・100万円超は20.42%）と振り込まれる額を計算する無料ツール。手取りから請求額の逆算、消費税を分けて書く場合と込みの場合の違いも分かります。"><link rel="canonical" href="https://mahirotools.com/gensen-keisan/"><meta property="og:title" content="源泉徴収の計算ツール｜請求書の10.21%と振込額・手取りからの逆算｜まひろつーる"><meta property="og:description" content="フリーランス・副業の報酬（原稿料・デザイン料・講演料など）から引かれる源泉徴収税額（10.21%・100万円超は20.42%）と振り込まれる額を計算する無料ツール。手取りから請求額の逆算、消費税を分けて書く場合と込みの場合の違いも分かります。"><meta property="og:url" content="https://mahirotools.com/gensen-keisan/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/gensen-keisan.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "源泉徴収の計算ツール｜請求書の10.21%と振込額・手取りからの逆算", "description": "フリーランス・副業の報酬（原稿料・デザイン料・講演料など）から引かれる源泉徴収税額（10.21%・100万円超は20.42%）と振り込まれる額を計算する無料ツール。手取りから請求額の逆算、消費税を分けて書く場合と込みの場合の違いも分かります。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/gensen-keisan/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ <a href="../money/">お金・税金</a> ＞ <a href="../money/jigyou/">副業・個人事業</a> ＞ 請求書の源泉徴収の計算</p><h1>源泉徴収の計算ツール｜請求書の10.21%と振込額・手取りからの逆算</h1><p class="prnote">このページには広告（アフィリエイトリンク）が含まれます。</p><p class="lead">フリーランスや副業で、原稿料・デザイン料・講演料などを請求するときの源泉徴収税額を計算します。報酬の額から振り込まれる額を出すことも、「手取りでいくら欲しい」から請求書に書く額を逆算することもできます。</p>
+<div id="kgn-root" class="kgn"></div>
+<style>
+.kgn{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kgn *{box-sizing:border-box}
+.kgn-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kgn-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kgn input,.kgn select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kgn input{text-align:right}
+.kgn-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kgn-full{grid-column:1 / -1}
+.kgn-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kgn-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kgn-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kgn-big div{font-size:.8em;color:var(--sub)}
+.kgn-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kgn-big b.ok{color:var(--ok)}
+.kgn-big b.ng{color:var(--bad)}
+.kgn-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kgn-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kgn-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kgn-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kgn{padding:12px}.kgn-big b{font-size:1.2em}.kgn-grid{grid-template-columns:1fr}}
+.kgn-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kgn-wall.over{background:#fff7f6}.kgn-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kgn-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kgn-tag.ok{background:#e3f3ea;color:var(--ok)}.kgn-tag.ng{background:#fde8e6;color:var(--bad)}.kgn-tw{overflow-x:auto;margin:10px 0 0}.kgn-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kgn-tbl th,.kgn-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kgn-tbl th:first-child,.kgn-tbl td:first-child{text-align:left}.kgn-tbl th{color:var(--sub)}.kgn-rows{display:grid;gap:6px;margin:0 0 10px}.kgn-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kgn-rh{font-size:.78em;color:var(--sub);font-weight:700}.kgn-rn{font-size:.88em;line-height:1.3}.kgn-rn span{display:block;font-size:.75em;color:var(--sub)}.kgn-det{margin:10px 0 0;font-size:.92em}.kgn-det summary{cursor:pointer;color:var(--a);font-weight:700}.kgn-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kgn-chk{display:flex;align-items:flex-start;font-size:.88em}.kgn-res a{color:var(--a)}@media (max-width:420px){.kgn-chks{grid-template-columns:1fr}.kgn-row{grid-template-columns:1fr 1fr}.kgn-rn{grid-column:1 / -1}.kgn-rh div:first-child{display:none}}
+.kgn-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kgn-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kgn-root');
+if(!root){return;}
+var st={mode:'fwd',amt:'',tax:'sotozei'};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+function gtax(b){if(b<=0){return 0;}if(b<=1000000){return Math.floor(b*0.1021);}return Math.floor((b-1000000)*0.2042)+102100;}
+function calc(r){var ct=st.tax==='sotozei'?Math.floor(r*0.1):0;var base=st.tax==='uchizei'?r:r;var g=gtax(base);return {r:r,ct:ct,total:r+ct,g:g,net:r+ct-g};}
+function back(net){var k=st.tax==='sotozei'?1.1:1;var r=net<=k*1000000-102100?Math.ceil(net/(k-0.1021)):Math.ceil((net-102100)/(k-0.2042));r=Math.max(0,r-3);for(var i=0;i<10;i++){if(calc(r).net>=net){return r;}r++;}return r;}
+function render(){
+res.textContent='';
+if(blank(st.amt)){res.appendChild(h('div',{cls:'kgn-note',text:st.mode==='fwd'?'報酬の額（消費税を除いた額）を入れると、源泉徴収税額と振り込まれる額が出ます。':'振り込んでほしい額（手取り）を入れると、請求書に書く報酬の額が出ます。'}));return;}
+var v=num(st.amt);if(isNaN(v)||v<0){res.appendChild(h('div',{cls:'kgn-err',text:'金額は数字で入れてください（「5万」のように万円でも入れられます）。'}));return;}
+var c=st.mode==='fwd'?calc(v):calc(back(v));
+res.appendChild(h('div',{cls:'kgn-big'},[h('div',null,['源泉徴収税額',h('b',{cls:'ng',text:yen(c.g)})]),h('div',null,['振り込まれる額',h('b',{cls:'ok',text:yen(c.net)})])]));
+var tb=h('table',{cls:'kgn-tbl'});
+function row(x,y){tb.appendChild(h('tr',null,[h('td',{text:x}),h('td',{text:y})]));}
+row(st.tax==='uchizei'?'報酬（消費税込み）':'報酬',yen(c.r));
+if(st.tax==='sotozei'){row('消費税（10%）',yen(c.ct));}
+row('請求額の合計',yen(c.total));row('源泉徴収税額',st.tax==='uchizei'?'−'+yen(c.g)+'（消費税込みの額にかかる）':'−'+yen(c.g)+'（報酬の額にかかる）');row('差引の振込額',yen(c.net));
+res.appendChild(h('div',{cls:'kgn-tw'},[tb]));
+res.appendChild(h('div',{cls:'kgn-line',text:'税率は、1回に払う額のうち100万円までが10.21%、100万円を超える部分が20.42%です（所得税と復興特別所得税の合計。1円未満は切り捨て）。'}));
+if(st.tax==='sotozei'){res.appendChild(h('div',{cls:'kgn-line',text:'請求書で報酬と消費税をはっきり分けて書くと、源泉徴収は消費税を除いた報酬の額だけにかかります。'}));}
+if(st.tax==='uchizei'){res.appendChild(h('div',{cls:'kgn-warn',text:'消費税を分けて書かないと、消費税込みの額に源泉徴収がかかり、税金が少し多く引かれます。'}));}
+if(st.tax==='none'){res.appendChild(h('div',{cls:'kgn-line',text:'消費税を請求しない場合の計算です（インボイス登録をしていない免税事業者で、消費税相当額も受け取らない場合など）。'}));}
+res.appendChild(h('div',{cls:'kgn-line',text:'引かれた源泉徴収税額は、確定申告で「源泉徴収税額」として差し引けます。所得税が引かれすぎていれば、その分が戻ってきます。'}));
+res.appendChild(h('div',{cls:'kgn-note',text:'源泉徴収をするのは、報酬を払う会社や個人事業主です（従業員がいない個人などは源泉徴収をしないこともあります）。原稿料・デザイン料・講演料などが対象で、物の販売やシステム開発の多くは対象外です。'}));
+res.appendChild(h('div',{cls:'kgn-hint'},['1年の売上・経費・源泉徴収をまとめるなら ',h('a',{href:'../fukugyou-zeikin/',text:'副業の税金'}),'、戻る税金の時期は ',h('a',{href:'../kanpu-itsu/',text:'還付金の振込日'}),' で確かめられます。']));}
+function inp(lab,key,ph){return h('label',null,[h('div',{cls:'kgn-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kgn-lb',text:lab}),s]);}
+root.appendChild(h('div',{cls:'kgn-h',text:'請求書の源泉徴収の計算'}));
+root.appendChild(h('div',{cls:'kgn-grid'},[sel('計算のしかた','mode',[['fwd','報酬の額から計算'],['back','手取り（振込額）から逆算']]),sel('消費税の書き方','tax',[['sotozei','報酬と消費税（10%）を分けて書く'],['uchizei','消費税込みの額だけ書く'],['none','消費税を請求しない']]),inp('金額','amt','例 5万')]));
+res=h('div',{cls:'kgn-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+<section class="shop"><h2>確定申告をソフトで済ませるなら<span class="pr">広告</span></h2><ul><li><a href="https://px.a8.net/svt/ejp?a8mat=4BIPPQ+GCTQU2+35XE+609HU" target="_blank" rel="sponsored noopener">やよいの青色申告 オンライン</a>：個人事業主・副業の青色申告向けの会計ソフト（弥生）<img src="https://www18.a8.net/0.gif?a8mat=4BIPPQ+GCTQU2+35XE+609HU" width="1" height="1" alt="" style="border:0"></li><li><a href="https://px.a8.net/svt/ejp?a8mat=4BIPPQ+GCTQU2+35XE+601S2" target="_blank" rel="sponsored noopener">やよいの白色申告 オンライン</a>：白色申告向け。無料のプランがあります（弥生）<img src="https://www12.a8.net/0.gif?a8mat=4BIPPQ+GCTQU2+35XE+601S2" width="1" height="1" alt="" style="border:0"></li></ul></section>
+<h2>源泉徴収の税率</h2>
+<div class="tbl"><table>
+<thead><tr><th>1回に払う報酬の額</th><th>源泉徴収税額</th></tr></thead>
+<tbody>
+<tr><th>100万円以下</th><td>報酬の額 × 10.21%</td></tr>
+<tr><th>100万円を超える</th><td>（報酬の額 − 100万円）× 20.42% ＋ 102,100円</td></tr>
+</tbody></table></div>
+<p>10.21%は、所得税10%と復興特別所得税（所得税の2.1%）を合わせた率です。1円未満は切り捨てます。</p>
+<h2>報酬の額ごとの源泉徴収税額（消費税を分けて書く場合）</h2>
+<div class="tbl"><table>
+<thead><tr><th>報酬（税抜）</th><th>消費税10%</th><th>源泉徴収税額</th><th>振り込まれる額</th></tr></thead>
+<tbody>
+<tr><th>1万円</th><td>1,000円</td><td>1,021円</td><td>9,979円</td></tr>
+<tr><th>5万円</th><td>5,000円</td><td>5,105円</td><td>49,895円</td></tr>
+<tr><th>10万円</th><td>10,000円</td><td>10,210円</td><td>99,790円</td></tr>
+<tr><th>30万円</th><td>30,000円</td><td>30,630円</td><td>299,370円</td></tr>
+<tr><th>100万円</th><td>100,000円</td><td>102,100円</td><td>997,900円</td></tr>
+<tr><th>150万円</th><td>150,000円</td><td>204,200円</td><td>1,445,800円</td></tr>
+</tbody></table></div>
+<p>消費税を分けて書くと、源泉徴収は報酬の額（税抜）だけにかかります。消費税込みの額しか書かないと、消費税の分にも源泉徴収がかかります。</p>
+<h2>源泉徴収の対象になる報酬・ならない報酬</h2>
+<ul>
+<li><b>対象になる</b>：原稿料、イラスト・デザイン料、写真の撮影料、講演料、翻訳料、通訳料、モデル料、弁護士・税理士などの報酬</li>
+<li><b>対象にならないことが多い</b>：物の販売、システム・アプリの開発、Webサイトの制作（デザインを含まないもの）、データ入力</li>
+<li><b>源泉徴収をしない支払者</b>：個人で、従業員を雇っていない人などは源泉徴収義務者ではないので、報酬から源泉徴収をしません</li>
+</ul>
+<p>同じ仕事でも、内容によって対象かどうかが変わります。迷ったときは、国税庁の「報酬・料金等の源泉徴収事務」の案内か、支払う側の経理担当に確かめてください。</p>
+<h2>引かれた源泉徴収税額は確定申告で精算</h2>
+<p>源泉徴収された税金は、所得税の前払いです。確定申告で、1年の所得から計算した所得税から差し引きます。経費が多い人や所得が少ない人は、引かれすぎた分が戻ってきます（還付）。取引先から届く「支払調書」がなくても、請求書や入金の記録から合計を出して申告できます。</p>
+<h2>よくある質問</h2>
+<h3>交通費を請求するときも源泉徴収はかかりますか？</h3>
+<p>報酬と一緒に受け取る交通費や宿泊費も、原則として報酬の一部として源泉徴収の対象になります。支払う側が交通機関やホテルに直接払う場合や、通常必要な範囲の金額を直接払う場合は対象外です。</p>
+<h3>源泉徴収された分は請求書にどう書きますか？</h3>
+<p>「報酬」「消費税」「小計」「源泉徴収税額（−）」「差引請求額」の順に書くのが一般的です。このツールの表の順番で書けば、そのまま使えます。</p>
+<div class="note">税率は2026年12月時点の国税庁の案内（報酬・料金等の源泉徴収）によります。復興特別所得税は2037年まで加算されます。このツールは目安の計算です。</div>
+<section class="shop"><h2>楽天市場で探す<span class="pr">広告</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F" target="_blank" rel="sponsored noopener">確定申告の本</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F" target="_blank" rel="sponsored noopener">家計簿・マネーノート</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F" target="_blank" rel="sponsored noopener">大きな数字の電卓</a></li></ul></section><section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../fukugyou-zeikin/">副業の税金と確定申告の判定</a>：副業の所得税・住民税を計算</li><li><a href="../shouhizei-hikaku/">消費税の計算（2割特例・簡易課税の比較）</a>：消費税の計算（2割特例・簡易課税）</li><li><a href="../kanpu-itsu/">還付金はいつ振り込まれる？</a>：還付金の振込日</li></ul></section><section class="related"><h2>同じ分類のツール（副業・個人事業）</h2><ul class="others"><li><a href="../fukugyou-zeikin/">副業の税金と確定申告の判定</a></li><li><a href="../aoiro-shinkoku/">青色申告と白色申告の税金の差</a></li><li><a href="../kaji-anbun/">家事按分の計算</a></li><li><a href="../genka-shokyaku/">減価償却の計算</a></li><li><a href="../shouhizei-hikaku/">消費税の計算（2割特例・簡易課税の比較）</a></li></ul></section><section class="related"><h2>ほかの分類から探す</h2><ul class="chips"><li><a href="../money/kakutei/">お金・税金：確定申告・控除<small>12本</small></a></li><li><a href="../money/tedori/">お金・税金：給料・手取り・扶養<small>7本</small></a></li><li><a href="../money/loan/">お金・税金：住宅ローン<small>4本</small></a></li><li><a href="../money/fuyasu/">お金・税金：投資・節約・ポイント<small>7本</small></a></li><li><a href="../money/nenkin/">お金・税金：年金・退職・失業<small>3本</small></a></li><li><a href="../kurashi/">暮らし・住まい<small>6本</small></a></li><li><a href="../keiba/">競馬<small>7本</small></a></li><li><a href="../game/">ゲーム<small>4本</small></a></li><li><a href="../soccer/">サッカー観戦<small>2本</small></a></li><li><a href="../tennis/">テニス観戦<small>1本</small></a></li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の税額・手取り・払戻・排出率・試合日時は、公的機関や公式の情報で確かめてください。</p><p>このサイトの計算ツールと解説文は、生成AI（Claude）を使って作成し、計算例と公的な資料で確かめたうえで公開しています。</p><p>© 2026 まひろつーる</p></div></footer></body></html>
