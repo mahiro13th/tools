@@ -1,0 +1,92 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>退職日と社会保険料の計算｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/taishoku-hi/"><base href="https://mahirotools.com/taishoku-hi/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed taishoku-hi'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="ktb-root" class="ktb"></div>
+<style>
+.ktb{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.ktb *{box-sizing:border-box}
+.ktb-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.ktb-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.ktb input,.ktb select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.ktb input{text-align:right}
+.ktb-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.ktb-full{grid-column:1 / -1}
+.ktb-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.ktb-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.ktb-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.ktb-big div{font-size:.8em;color:var(--sub)}
+.ktb-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.ktb-big b.ok{color:var(--ok)}
+.ktb-big b.ng{color:var(--bad)}
+.ktb-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.ktb-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.ktb-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.ktb-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.ktb{padding:12px}.ktb-big b{font-size:1.2em}.ktb-grid{grid-template-columns:1fr}}
+.ktb-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.ktb-wall.over{background:#fff7f6}.ktb-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.ktb-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.ktb-tag.ok{background:#e3f3ea;color:var(--ok)}.ktb-tag.ng{background:#fde8e6;color:var(--bad)}.ktb-tw{overflow-x:auto;margin:10px 0 0}.ktb-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.ktb-tbl th,.ktb-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.ktb-tbl th:first-child,.ktb-tbl td:first-child{text-align:left}.ktb-tbl th{color:var(--sub)}.ktb-rows{display:grid;gap:6px;margin:0 0 10px}.ktb-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.ktb-rh{font-size:.78em;color:var(--sub);font-weight:700}.ktb-rn{font-size:.88em;line-height:1.3}.ktb-rn span{display:block;font-size:.75em;color:var(--sub)}.ktb-det{margin:10px 0 0;font-size:.92em}.ktb-det summary{cursor:pointer;color:var(--a);font-weight:700}.ktb-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.ktb-chk{display:flex;align-items:flex-start;font-size:.88em}.ktb-res a{color:var(--a)}@media (max-width:420px){.ktb-chks{grid-template-columns:1fr}.ktb-row{grid-template-columns:1fr 1fr}.ktb-rn{grid-column:1 / -1}.ktb-rh div:first-child{display:none}}
+.ktb-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.ktb-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('ktb-root');
+if(!root){return;}
+var st={end:'',pay:'',age:'u40',kenpo:'9.90',next:'none',last:'',koku:''};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+var WD=['日','月','火','水','木','金','土'];
+function fmt(d){return d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日（'+WD[d.getDay()]+'）';}
+function md(d){return (d.getMonth()+1)+'月'+d.getDate()+'日';}
+function parse(s){var m=/^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(String(s).trim());if(!m){return null;}var d=new Date(Number(m[1]),Number(m[2])-1,Number(m[3]));return d.getMonth()===Number(m[2])-1?d:null;}
+function err(t){res.appendChild(h('div',{cls:'ktb-err',text:t}));}
+function render(){
+res.textContent='';
+if(blank(st.end)){res.appendChild(h('div',{cls:'ktb-note',text:'退職日と月給を入れると、その月の社会保険料を会社で払うのか、国民年金・国民健康保険を自分で払うのかと、月末に辞めた場合との差を計算します。'}));return;}
+var e=parse(st.end);if(!e){err('退職日を選んでください。');return;}
+var pay=num(st.pay),kr=num(st.kenpo);if(isNaN(pay)||pay<=0){err('月給（額面）を数字で入れてください（「28万」のような書き方もできます）。');return;}
+if(isNaN(kr)||kr<0||kr>20){err('健康保険料率は、0〜20の数字（%）で入れてください。');return;}
+var kaigo=st.age==='kaigo';
+var std=Math.min(pay,1390000);var kp=(kr/2+(kaigo?0.81:0)+0.115)/100;var com=Math.floor(std*kp)+Math.floor(Math.min(pay,650000)*0.0915);
+var ly=blank(st.last)?pay*12:num(st.last);if(isNaN(ly)||ly<0){err('去年の年収は数字で入れてください。');return;}
+var kk;if(!blank(st.koku)){kk=num(st.koku);if(isNaN(kk)||kk<0){err('国民健康保険料は数字で入れてください。');return;}}
+else{var sh=Math.max(0,kyuyo(ly)-430000);var y=sh*(kaigo?0.13:0.11)+(kaigo?66000:50000);kk=Math.round(Math.min(y,kaigo?1090000:920000)/12/100)*100;}
+var NEN=17920;
+var eom=new Date(e.getFullYear(),e.getMonth()+1,0);var isE=e.getDate()===eom.getDate();
+var mon=(e.getMonth()+1)+'月';var self=NEN+kk;
+var cover=st.next==='same';
+var big=[],tb=h('table',{cls:'ktb-tbl'});function row(x,y){tb.appendChild(h('tr',null,[h('td',{text:x}),h('td',{text:y})]));}
+if(isE){big.push(h('div',null,[mon+'分の保険料',h('b',{text:'会社で払う'})]));big.push(h('div',null,['給料から引かれる額（本人分）',h('b',{text:yen(com)})]));
+res.appendChild(h('div',{cls:'ktb-big'},big));
+res.appendChild(h('div',{cls:'ktb-line',text:'月末（'+md(e)+'）に辞めると、健康保険と厚生年金の資格は翌日の'+md(new Date(e.getFullYear(),e.getMonth()+1,1))+'になくなります。'+mon+'分までは会社の保険で、会社も同じ額を払います。'+mon+'分の保険料は、ふつう最後の給料から2か月分まとめて引かれます。'}));
+var pre=new Date(e.getTime());pre.setDate(pre.getDate()-1);
+row('月末に辞めた場合（'+md(e)+'）','本人の負担 '+yen(com)+'（厚生年金に加入した月になる）');
+row('1日前に辞めた場合（'+md(pre)+'）',cover?'転職先の保険に入るので、追加の負担なし':'国民年金 '+yen(NEN)+'＋国民健康保険 約'+yen(kk)+'＝約'+yen(self));}
+else{if(cover){big.push(h('div',null,[mon+'分の保険料',h('b',{text:'転職先で払う'})]));big.push(h('div',null,['自分で払う額',h('b',{cls:'ok',text:'0円'})]));}
+else{big.push(h('div',null,[mon+'分の保険料',h('b',{cls:'ng',text:'自分で払う'})]));big.push(h('div',null,['国民年金＋国民健康保険',h('b',{text:'約'+yen(self)})]));}
+res.appendChild(h('div',{cls:'ktb-big'},big));
+res.appendChild(h('div',{cls:'ktb-line',text:'月末より前（'+md(e)+'）に辞めると、資格は翌日になくなり、'+mon+'分の会社の社会保険料はかかりません。'+(cover?'同じ月のうちに転職先の健康保険・厚生年金に入るので、'+mon+'分は転職先で払います。':'そのかわり、'+mon+'の末日には会社の保険に入っていないので、'+mon+'分の国民年金と国民健康保険を自分で払います。')}));
+row(md(e)+'に辞めた場合',cover?'転職先で払うので、追加の負担なし':'国民年金 '+yen(NEN)+'＋国民健康保険 約'+yen(kk)+'＝約'+yen(self));
+row('月末（'+md(eom)+'）まで在籍した場合','本人の負担 '+yen(com)+'（会社も同じ額を払い、厚生年金に加入した月になる）');}
+res.appendChild(h('div',{cls:'ktb-tw'},[tb]));
+var m=e.getMonth()+1;
+res.appendChild(h('div',{cls:'ktb-line',text:m<=5?'住民税：1〜5月に辞めると、5月分までの残りの住民税を、最後の給料からまとめて引かれるのがふつうです。':'住民税：6〜12月に辞めると、残りの住民税は自分で払う「普通徴収」に切り替わり、後日、市区町村から納付書が届きます（転職先で引き続き給料から引いてもらうこともできます）。'}));
+res.appendChild(h('div',{cls:'ktb-line',text:'月末に辞めるか前日に辞めるかの差は、多くの場合数千〜1万円程度です。国民年金は、払った分が将来の年金に反映されます。厚生年金の月が1か月増えると、将来の年金も少し増えます。'}));
+res.appendChild(h('div',{cls:'ktb-note',text:'健康保険は協会けんぽ（2026年度・全国平均9.90%、子ども・子育て支援金を含む）、厚生年金18.3%の本人負担分で、月給を標準報酬月額とみなした概算です。国民年金は2026年度の月17,920円（2027年4月分からは改定されます）。国民健康保険料は市区町村で大きく違うので、分かる場合は入れてください。空欄のときは、去年の年収から全国の平均的な料率で出した目安です。会社都合の退職などでは国民健康保険料が軽くなる制度があります。'}));}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'ktb-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'ktb-lb',text:lab}),s]);}
+root.appendChild(h('div',{cls:'ktb-h',text:'退職日と社会保険料の計算（月末退職と前日退職）'}));
+root.appendChild(h('div',{cls:'ktb-grid'},[h('label',null,[h('div',{cls:'ktb-lb',text:'退職日'}),h('input',{type:'date','aria-label':'退職日',min:'2026-01-01',max:'2028-12-31',oninput:function(e){st.end=e.target.value;render();}})]),money('月給（額面・手当込み）','pay','例 30万'),
+sel('年齢','age',[['u40','40歳未満・65歳以上'],['kaigo','40〜64歳（介護保険料あり）']]),sel('次の勤め先','next',[['none','決まっていない・翌月以降に入社'],['same','退職した月のうちに入社する']]),
+money('健康保険料率（%）','kenpo','9.90'),money('去年の年収（任意）','last','空欄なら月給×12'),money('国民健康保険料（月額・分かれば）','koku','空欄なら目安で計算')]));
+res=h('div',{cls:'ktb-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/taishoku-hi/" target="_blank" rel="noopener">まひろつーる「退職日と社会保険料の計算」で開く</a></p><script data-s="taishoku-hi">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

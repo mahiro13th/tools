@@ -1,0 +1,76 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>育休の給付金（育児休業給付金）の計算｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/ikukyu-kyufu/"><base href="https://mahirotools.com/ikukyu-kyufu/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed ikukyu-kyufu'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="kik-root" class="kik"></div>
+<style>
+.kik{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kik *{box-sizing:border-box}
+.kik-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kik-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kik input,.kik select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kik input{text-align:right}
+.kik-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kik-full{grid-column:1 / -1}
+.kik-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kik-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kik-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kik-big div{font-size:.8em;color:var(--sub)}
+.kik-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kik-big b.ok{color:var(--ok)}
+.kik-big b.ng{color:var(--bad)}
+.kik-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kik-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kik-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kik-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kik{padding:12px}.kik-big b{font-size:1.2em}.kik-grid{grid-template-columns:1fr}}
+.kik-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kik-wall.over{background:#fff7f6}.kik-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kik-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kik-tag.ok{background:#e3f3ea;color:var(--ok)}.kik-tag.ng{background:#fde8e6;color:var(--bad)}.kik-tw{overflow-x:auto;margin:10px 0 0}.kik-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kik-tbl th,.kik-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kik-tbl th:first-child,.kik-tbl td:first-child{text-align:left}.kik-tbl th{color:var(--sub)}.kik-rows{display:grid;gap:6px;margin:0 0 10px}.kik-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kik-rh{font-size:.78em;color:var(--sub);font-weight:700}.kik-rn{font-size:.88em;line-height:1.3}.kik-rn span{display:block;font-size:.75em;color:var(--sub)}.kik-det{margin:10px 0 0;font-size:.92em}.kik-det summary{cursor:pointer;color:var(--a);font-weight:700}.kik-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kik-chk{display:flex;align-items:flex-start;font-size:.88em}.kik-res a{color:var(--a)}@media (max-width:420px){.kik-chks{grid-template-columns:1fr}.kik-row{grid-template-columns:1fr 1fr}.kik-rn{grid-column:1 / -1}.kik-rh div:first-child{display:none}}
+.kik-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kik-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kik-root');
+if(!root){return;}
+var st={pay:'',mon:'12',both:'yes'};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+var DMAX=16540,DMIN=3203;
+function render(){
+res.textContent='';
+if(blank(st.pay)){res.appendChild(h('div',{cls:'kik-note',text:'育休に入る前の6か月の月給（額面・残業代や手当を含み、ボーナスは除く）の平均を入れると、毎月の給付金の額が出ます。'}));return;}
+var pay=num(st.pay),mon=num(st.mon);
+if(isNaN(pay)||pay<=0){res.appendChild(h('div',{cls:'kik-err',text:'月給は数字で入れてください（「25万」のように万円でも入れられます）。'}));return;}
+if(isNaN(mon)||mon<1||mon>24){res.appendChild(h('div',{cls:'kik-err',text:'育休の期間は1〜24か月で入れてください。'}));return;}
+var d=Math.min(DMAX,Math.max(DMIN,Math.floor(pay*6/180)));
+var m67=Math.floor(d*30*0.67),m50=Math.floor(d*30*0.50),add=st.both==='yes'?Math.floor(d*28*0.13):0;
+var n67=Math.min(mon,6),n50=Math.max(0,mon-6);
+var total=m67*n67+m50*n50+add;
+var tedori=Math.round(pay*0.8);
+res.appendChild(h('div',{cls:'kik-big'},[h('div',null,['最初の6か月（67%）',h('b',{cls:'ok',text:yen(m67)+'／月'})]),h('div',null,['育休中にもらえる合計',h('b',{text:yen(total)})])]));
+var tb=h('table',{cls:'kik-tbl'});tb.appendChild(h('tr',null,[h('th',{text:'期間'}),h('th',{text:'1か月あたり'}),h('th',{text:'月数'})]));
+function row(a,b,c){tb.appendChild(h('tr',null,[h('td',{text:a}),h('td',{text:b}),h('td',{text:c})]));}
+row('1〜6か月目（67%）',yen(m67),n67+'か月');if(n50>0){row('7か月目〜（50%）',yen(m50),n50+'か月');}
+if(add>0){row('出生後休業支援給付（13%・28日分）',yen(add),'1回');}
+res.appendChild(h('div',{cls:'kik-tw'},[tb]));
+if(d===DMAX){res.appendChild(h('div',{cls:'kik-warn',text:'月給が約49.6万円を超えているので、給付金は上限額（67%の期間は月332,454円、50%の期間は月248,100円）になります。上限は毎年8月に見直されます。'}));}
+res.appendChild(h('div',{cls:'kik-line',text:'育休中は健康保険・厚生年金の保険料が免除され、給付金に所得税・住民税もかかりません。ふだんの手取りを額面の約8割（'+yen(tedori)+'）とすると、67%の期間は手取りの約'+Math.round(m67/tedori*100)+'%'+(add>0?'、両親とも14日以上の育休をとる最初の28日は13%の上乗せで手取りの約10割':'')+'になります。'}));
+res.appendChild(h('div',{cls:'kik-line',text:'出生後休業支援給付は、子どもの出生後8週間以内（母親は産後休業のあと8週間以内）に、両親ともに14日以上の育休をとったときに上乗せされます。配偶者が専業主婦（主夫）やひとり親の場合などは、本人だけの育休でも対象になります。'}));
+res.appendChild(h('div',{cls:'kik-line',text:'給付金は原則2か月ごとにまとめて振り込まれ、1回目は育休開始から2〜3か月後になることが多いです。'}));
+res.appendChild(h('div',{cls:'kik-note',text:'雇用保険に入っていて、育休前の2年間に賃金の支払いが11日以上ある月が12か月以上ある人が対象です。休業開始時賃金日額（育休前6か月の賃金÷180）の上限16,540円・下限3,203円（2026年8月〜2027年7月）で計算した目安です。育休中に会社から賃金が出る場合は減ることがあります。'}));
+res.appendChild(h('div',{cls:'kik-hint'},['子どもが生まれたら ',h('a',{href:'../jidou-teate/',text:'児童手当の計算'}),'、家族の控除は ',h('a',{href:'../fuyou-koujo/',text:'扶養控除で減る税金'}),' も確かめられます。']));}
+function inp(lab,key,ph){return h('label',null,[h('div',{cls:'kik-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kik-lb',text:lab}),s]);}
+root.appendChild(h('div',{cls:'kik-h',text:'育休の給付金（育児休業給付金）の計算'}));
+root.appendChild(h('div',{cls:'kik-grid'},[inp('育休前6か月の月給の平均（額面）','pay','例 30万'),inp('育休の期間（か月）','mon','例 12'),sel('出生後休業支援給付（13%の上乗せ）','both',[['yes','対象（両親とも14日以上など）'],['no','対象外']])]));
+res=h('div',{cls:'kik-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/ikukyu-kyufu/" target="_blank" rel="noopener">まひろつーる「育休の給付金（育児休業給付金）の計算」で開く</a></p><script data-s="ikukyu-kyufu">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

@@ -1,0 +1,87 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>減価償却の計算｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/genka-shokyaku/"><base href="https://mahirotools.com/genka-shokyaku/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed genka-shokyaku'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="kgs-root" class="kgs"></div>
+<style>
+.kgs{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kgs *{box-sizing:border-box}
+.kgs-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kgs-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kgs input,.kgs select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kgs input{text-align:right}
+.kgs-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kgs-full{grid-column:1 / -1}
+.kgs-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kgs-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kgs-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kgs-big div{font-size:.8em;color:var(--sub)}
+.kgs-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kgs-big b.ok{color:var(--ok)}
+.kgs-big b.ng{color:var(--bad)}
+.kgs-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kgs-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kgs-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kgs-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kgs{padding:12px}.kgs-big b{font-size:1.2em}.kgs-grid{grid-template-columns:1fr}}
+.kgs-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kgs-wall.over{background:#fff7f6}.kgs-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kgs-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kgs-tag.ok{background:#e3f3ea;color:var(--ok)}.kgs-tag.ng{background:#fde8e6;color:var(--bad)}.kgs-tw{overflow-x:auto;margin:10px 0 0}.kgs-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kgs-tbl th,.kgs-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kgs-tbl th:first-child,.kgs-tbl td:first-child{text-align:left}.kgs-tbl th{color:var(--sub)}.kgs-rows{display:grid;gap:6px;margin:0 0 10px}.kgs-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kgs-rh{font-size:.78em;color:var(--sub);font-weight:700}.kgs-rn{font-size:.88em;line-height:1.3}.kgs-rn span{display:block;font-size:.75em;color:var(--sub)}.kgs-det{margin:10px 0 0;font-size:.92em}.kgs-det summary{cursor:pointer;color:var(--a);font-weight:700}.kgs-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kgs-chk{display:flex;align-items:flex-start;font-size:.88em}.kgs-res a{color:var(--a)}@media (max-width:420px){.kgs-chks{grid-template-columns:1fr}.kgs-row{grid-template-columns:1fr 1fr}.kgs-rn{grid-column:1 / -1}.kgs-rh div:first-child{display:none}}
+.kgs-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kgs-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kgs-root');
+if(!root){return;}
+var TYPES=[['pc','パソコン（サーバー以外）',4],['car','普通自動車（新車）',6],['kei','軽自動車',4],['bike','バイク（二輪自動車）',3],['cycle','自転車',2],['camera','カメラ',5],['kaden','エアコン・冷蔵庫など電気機器',6],['fax','コピー機・複合機',5],['deskm','机・いす・棚（金属製）',15],['desk','机・いす・棚（金属製以外）',8],['soft','ソフトウェア（市販品）',5],['other','その他（年数を入れる）',0]];
+var st={price:'',type:'pc',life:'',used:'no',age:'',month:'4',ratio:'100',kind:'ao',year:'2026'};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+function err(t){res.appendChild(h('div',{cls:'kgs-err',text:t}));}
+function life(){var L=0;for(var i=0;i<TYPES.length;i++){if(TYPES[i][0]===st.type){L=TYPES[i][2];}}if(L===0){L=Math.floor(num(st.life));}return L;}
+function render(){
+res.textContent='';
+if(blank(st.price)){res.appendChild(h('div',{cls:'kgs-note',text:'買った物の値段（取得価額）と種類を選ぶと、毎年の減価償却費と、10万円・20万円・40万円未満の特例を使えるかを計算します。'}));return;}
+var p=num(st.price);var r=num(st.ratio);var L=life();var M=Number(st.month);
+if(isNaN(p)||p<=0){err('値段は1円以上の数字で入れてください（「25万」のような書き方もできます）。');return;}
+if(isNaN(L)||L<2||L>50){err('耐用年数は2〜50の数字で入れてください。');return;}
+if(isNaN(r)||r<=0||r>100){err('事業で使う割合は1〜100（%）で入れてください。');return;}
+var Ln=L;var note2='';
+if(st.used==='yes'){var e=Math.floor(num(st.age));if(isNaN(e)||e<0){err('中古の経過年数は0以上の数字で入れてください。');return;}
+if(e>=L){Ln=Math.floor(L*0.2);}else{Ln=(L-e)+Math.floor(e*0.2);}if(Ln<2){Ln=2;}note2='中古なので、耐用年数は簡便法で'+Ln+'年として計算しています（法定'+L+'年・経過'+e+'年）。';}
+var rate=Math.ceil(1000/Ln)/1000;
+var yy=Number(st.year);var lim=yy<2026?300000:(yy===2026?(M>=4?400000:300000):400000);
+var opts=[];
+if(p<100000){opts.push('10万円未満なので、買った年に全額を経費にできます（少額の減価償却資産）。');}
+else{if(p<200000){opts.push('20万円未満なので、「一括償却資産」として3年で3分の1ずつ（'+yen(Math.floor(p/3))+'ずつ）経費にすることもできます。月割りはしません。');}
+if(st.kind==='ao'){if(p<lim){opts.push('青色申告なので、少額減価償却資産の特例で、買った年に全額を経費にできます（'+(lim/10000)+'万円未満・1年で合計300万円まで）。');}}}
+var y=Number(st.year);var left=p;var tb=h('tbody');var first=0;var n=0;
+while(left>1){if(n>60){break;}var d=Math.floor(p*rate);if(n===0){d=Math.floor(d*(13-M)/12);}if(d>left-1){d=left-1;}left-=d;var ex=Math.floor(d*r/100);if(n===0){first=ex;}
+tb.appendChild(h('tr',null,[h('td',{text:(y+n)+'年'}),h('td',{text:yen(d)}),h('td',{text:yen(ex)}),h('td',{text:yen(left)})]));n++;}
+res.appendChild(h('div',{cls:'kgs-big'},[h('div',null,['1年目に経費にできる額',h('b',{text:yen(first)})]),h('div',null,['耐用年数・償却率',h('b',{text:Ln+'年・'+rate.toFixed(3)})])]));
+for(var i=0;i<opts.length;i++){res.appendChild(h('div',{cls:'kgs-warn',text:opts[i]}));}
+if(note2){res.appendChild(h('div',{cls:'kgs-line',text:note2}));}
+res.appendChild(h('div',{cls:'kgs-line',text:'定額法で計算しています（個人事業主は、届け出をしなければ定額法です）。1年目は使い始めた月からの月割りです。'}));
+res.appendChild(h('div',{cls:'kgs-tw'},[h('table',{cls:'kgs-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'年'}),h('th',{text:'減価償却費'}),h('th',{text:'経費（事業分 '+r+'%）'}),h('th',{text:'年末の残り'})])]),tb])]));
+res.appendChild(h('div',{cls:'kgs-note',text:'最後の年は、帳簿に1円だけ残します（備忘価額）。プライベートでも使う物は、減価償却費のうち事業で使う割合だけを経費にします。少額減価償却資産の特例は、2026年4月1日以降に買った物は40万円未満（3月までは30万円未満）で、2029年3月末まで使えます。'}));}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'kgs-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kgs-lb',text:lab}),s]);}
+var to=[];for(var i=0;i<TYPES.length;i++){to.push([TYPES[i][0],TYPES[i][1]+(TYPES[i][2]?'（'+TYPES[i][2]+'年）':'')]);}
+var mo=[];for(var m=1;m<=12;m++){mo.push([String(m),m+'月']);}
+root.appendChild(h('div',{cls:'kgs-h',text:'減価償却の計算（個人事業主・副業）'}));
+root.appendChild(h('div',{cls:'kgs-grid'},[money('値段（取得価額・税込・円）','price','例 250000'),sel('種類（法定耐用年数）','type',to),
+money('耐用年数（「その他」のとき）','life','例 5'),sel('新品・中古','used',[['no','新品'],['yes','中古']]),
+money('中古の経過年数（年）','age','中古のときだけ'),sel('使い始めた年','year',[['2026','2026年'],['2027','2027年'],['2025','2025年']]),
+sel('使い始めた月','month',mo),money('事業で使う割合（%）','ratio','100'),
+sel('申告の種類','kind',[['ao','青色申告'],['shiro','白色申告']])]));
+root.appendChild(h('div',{cls:'kgs-hint',text:'免税事業者や、税込で帳簿をつけている人は、税込の値段を入れます。値段には、送料や設置費など使えるようにするまでの費用も含めます。'}));
+res=h('div',{cls:'kgs-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/genka-shokyaku/" target="_blank" rel="noopener">まひろつーる「減価償却の計算」で開く</a></p><script data-s="genka-shokyaku">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

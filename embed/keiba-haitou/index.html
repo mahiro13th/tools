@@ -1,0 +1,80 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>競馬の払い戻し計算｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/keiba-haitou/"><base href="https://mahirotools.com/keiba-haitou/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed keiba-haitou'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="kht-root" class="kht"></div>
+<style>
+.kht{--a:#1f7a4d;--bg:#fff;--line:#d3dbd6;--sub:#5c6660;--bad:#b3261e;color:#1d2420 !important;background:#f5f8f6 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:640px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kht *{box-sizing:border-box}
+.kht-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kht-h2{font-weight:700;font-size:1em;margin:18px 0 8px;padding-top:12px;border-top:1px dashed var(--line)}
+.kht-sec{margin:0 0 12px}
+.kht-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kht button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--bg);color:inherit;border-radius:8px;padding:6px 12px;min-height:36px;margin:0;line-height:1.2;box-shadow:none}
+.kht input{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1d2420;width:100%;min-width:0;min-height:36px}
+.kht-rows{display:grid;grid-template-columns:1fr 1fr 1fr 36px;gap:6px;align-items:center}
+.kht-rows .kht-hd{font-size:.78em;color:var(--sub);font-weight:700}
+.kht-rows .kht-pay{text-align:right;font-variant-numeric:tabular-nums;font-weight:700}
+.kht-rows button{padding:0}
+.kht-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:end}
+.kht-wide{grid-column:1 / -1}
+.kht-bar{margin-top:10px}
+.kht-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px}
+.kht-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kht-big div{font-size:.8em;color:var(--sub)}
+.kht-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kht-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kht-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kht-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kht-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kht{padding:12px}.kht-big b{font-size:1.2em}}
+</style>
+<script>
+(function(){
+var root=document.getElementById('kht-root');
+if(!root){return;}
+var rows=[{odds:'',amt:''},{odds:'',amt:''}];
+var tax={pay:'',cost:'',other:''};
+var payEls=[];var sumEl=null;var taxEl=null;
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}return Number(t);}
+function yen(v){return (v<0?'-':'')+Math.abs(Math.round(v)).toLocaleString('ja-JP')+'円';}
+function rowPay(r){var o=num(r.odds);var m=num(r.amt);if(isNaN(o)){return NaN;}if(isNaN(m)){return NaN;}if(o<0){return NaN;}if(m<0){return NaN;}return Math.floor(o*Math.floor(m/100)+1e-9);}
+function updatePays(){
+var total=0;var bet=0;var cnt=0;var bad=false;
+for(var i=0;i<rows.length;i++){var p=rowPay(rows[i]);if(payEls[i]){payEls[i].textContent=isNaN(p)?'-':yen(p);}if(!isNaN(p)){total+=p;bet+=Math.floor(num(rows[i].amt)/100)*100;cnt++;}var m=num(rows[i].amt);if(!isNaN(m)){if(m%100!==0){bad=true;}}}
+sumEl.textContent='';
+if(cnt===0){sumEl.appendChild(h('div',{cls:'kht-note',text:'100円あたりの配当（払戻金）と、その馬券の購入金額を入れると、払戻を計算します。'}));return;}
+sumEl.appendChild(h('div',{cls:'kht-big'},[h('div',null,[document.createTextNode('払戻の合計'),h('b',{text:yen(total)})]),h('div',null,[document.createTextNode('当たり馬券の購入額'),h('b',{text:yen(bet)})])]));
+if(bad){sumEl.appendChild(h('div',{cls:'kht-err',text:'馬券は100円単位です。100円未満は切り捨てて計算しました。'}));}
+sumEl.appendChild(h('div',{cls:'kht-bar'},[h('button',{type:'button',text:'この合計を下の「税金の目安」に入れる',onclick:function(){tax.pay=String(total);tax.cost=String(bet);render();}})]));}
+function updateTax(){
+taxEl.textContent='';
+var p=num(tax.pay);var c=tax.cost===''?0:num(tax.cost);var o=tax.other===''?0:num(tax.other);
+if(isNaN(p)){taxEl.appendChild(h('div',{cls:'kht-note',text:'1年間（1月〜12月）の払戻の合計と、当たり馬券の購入額の合計を入れてください。'}));return;}
+if(isNaN(c)){taxEl.appendChild(h('div',{cls:'kht-err',text:'購入額は数字で入れてください。'}));return;}
+if(isNaN(o)){taxEl.appendChild(h('div',{cls:'kht-err',text:'ほかの一時所得は数字で入れてください。'}));return;}
+var gross=p+o-c;var ichiji=Math.max(0,gross-Math.min(500000,Math.max(0,gross)));var half=Math.floor(ichiji/2);
+taxEl.appendChild(h('div',{cls:'kht-big'},[h('div',null,[document.createTextNode('一時所得の金額'),h('b',{text:yen(ichiji)})]),h('div',null,[document.createTextNode('ほかの所得と合算する額（2分の1）'),h('b',{text:yen(half)})])]));
+taxEl.appendChild(h('div',{cls:'kht-line',text:'計算：払戻 '+yen(p)+(o>0?' ＋ ほかの一時所得 '+yen(o):'')+' － 当たり馬券の購入額 '+yen(c)+' － 特別控除（最高50万円）'}));
+if(ichiji===0){taxEl.appendChild(h('div',{cls:'kht-note',text:'特別控除の50万円以内なので、一時所得の金額は0円です。'}));}
+else if(half<=200000){taxEl.appendChild(h('div',{cls:'kht-warn',text:'合算する額は20万円以下です。会社員などで、給与以外の所得の合計が20万円以下なら、所得税の確定申告がいらない場合があります（住民税の申告は別に必要です）。ほかに副業などの所得があるときは、それも合わせて考えます。'}));}
+else{taxEl.appendChild(h('div',{cls:'kht-warn',text:'合算する額が20万円を超えています。確定申告が必要になる可能性が高い金額です。'}));}}
+function render(){
+root.textContent='';payEls=[];
+root.appendChild(h('div',{cls:'kht-h',text:'競馬の払い戻し計算'}));
+var g=h('div',{cls:'kht-rows'},[h('div',{cls:'kht-hd',text:'配当（100円あたり）'}),h('div',{cls:'kht-hd',text:'購入金額（円）'}),h('div',{cls:'kht-hd',text:'払戻'}),h('div')]);
+for(var i=0;i<rows.length;i++){(function(i){
+g.appendChild(h('input',{type:'text',inputmode:'numeric',placeholder:'例 1250',value:rows[i].odds,'aria-label':(i+1)+'行目の配当',oninput:function(e){rows[i].odds=e.target.value;updatePays();}}));
+g.appendChild(h('input',{type:'text',inputmode:'numeric',placeholder:'例 500',value:rows[i].amt,'aria-label':(i+1)+'行目の購入金額',oninput:function(e){rows[i].amt=e.target.value;updatePays();}}));
+var pe=h('div',{cls:'kht-pay',text:'-'});payEls.push(pe);g.appendChild(pe);
+g.appendChild(h('button',{type:'button',text:'×','aria-label':(i+1)+'行目を削除',onclick:function(){if(rows.length>1){rows.splice(i,1);}else{rows[0]={odds:'',amt:''};}render();}}));})(i);}
+root.appendChild(h('div',{cls:'kht-sec'},[g]));
+root.appendChild(h('div',{cls:'kht-sec'},[h('button',{type:'button',text:'＋ 当たり馬券を追加',onclick:function(){if(rows.length<20){rows.push({odds:'',amt:''});}render();}})]));
+sumEl=h('div',{cls:'kht-res'});root.appendChild(sumEl);
+root.appendChild(h('div',{cls:'kht-h2',text:'税金の目安（一時所得）'}));
+var f=function(key,label,ph){return h('div',null,[h('div',{cls:'kht-lb',text:label}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:tax[key],'aria-label':label,oninput:function(e){tax[key]=e.target.value;updateTax();}})]);};
+root.appendChild(h('div',{cls:'kht-grid'},[f('pay','1年間の払戻の合計（円）','例 1500000'),f('cost','当たり馬券の購入額の合計（円）','例 30000'),h('div',{cls:'kht-wide'},[h('div',{cls:'kht-lb',text:'ほかの一時所得（任意・円）'}),h('input',{type:'text',inputmode:'numeric',placeholder:'懸賞金・保険の一時金など',value:tax.other,'aria-label':'ほかの一時所得',oninput:function(e){tax.other=e.target.value;updateTax();}})])]));
+taxEl=h('div',{cls:'kht-res'});root.appendChild(taxEl);
+root.appendChild(h('div',{cls:'kht-note',text:'※一般的な競馬ファンの払戻金は、原則として一時所得として計算します。この場合、外れ馬券の購入額は差し引けません。馬券の買い方や規模によっては雑所得になることもあります。ここで出すのは目安です。実際の申告は、国税庁の案内や税務署で確かめてください。'}));
+updatePays();updateTax();}
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/keiba-haitou/" target="_blank" rel="noopener">まひろつーる「競馬の払い戻し計算」で開く</a></p><script data-s="keiba-haitou">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

@@ -1,0 +1,96 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>大学生のバイトと親の扶養の計算｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/tokutei-shinzoku/"><base href="https://mahirotools.com/tokutei-shinzoku/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed tokutei-shinzoku'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="kts-root" class="kts"></div>
+<style>
+.kts{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kts *{box-sizing:border-box}
+.kts-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kts-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kts input,.kts select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kts input{text-align:right}
+.kts-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kts-full{grid-column:1 / -1}
+.kts-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kts-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kts-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kts-big div{font-size:.8em;color:var(--sub)}
+.kts-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kts-big b.ok{color:var(--ok)}
+.kts-big b.ng{color:var(--bad)}
+.kts-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kts-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kts-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kts-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kts{padding:12px}.kts-big b{font-size:1.2em}.kts-grid{grid-template-columns:1fr}}
+.kts-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kts-wall.over{background:#fff7f6}.kts-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kts-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kts-tag.ok{background:#e3f3ea;color:var(--ok)}.kts-tag.ng{background:#fde8e6;color:var(--bad)}.kts-tw{overflow-x:auto;margin:10px 0 0}.kts-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kts-tbl th,.kts-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kts-tbl th:first-child,.kts-tbl td:first-child{text-align:left}.kts-tbl th{color:var(--sub)}.kts-rows{display:grid;gap:6px;margin:0 0 10px}.kts-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kts-rh{font-size:.78em;color:var(--sub);font-weight:700}.kts-rn{font-size:.88em;line-height:1.3}.kts-rn span{display:block;font-size:.75em;color:var(--sub)}.kts-det{margin:10px 0 0;font-size:.92em}.kts-det summary{cursor:pointer;color:var(--a);font-weight:700}.kts-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kts-chk{display:flex;align-items:flex-start;font-size:.88em}.kts-res a{color:var(--a)}@media (max-width:420px){.kts-chks{grid-template-columns:1fr}.kts-row{grid-template-columns:1fr 1fr}.kts-rn{grid-column:1 / -1}.kts-rh div:first-child{display:none}}
+.kts-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kts-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kts-root');
+if(!root){return;}
+var st={age:'1922',inc:'',rate:'0.1',gaku:'yes',sha:''};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+var TI=[[850000,630000,450000],[900000,610000,450000],[950000,510000,450000],[1000000,410000,410000],[1050000,310000,310000],[1100000,210000,210000],[1150000,110000,110000],[1200000,60000,60000],[1230000,30000,30000]];
+function ded(age,g){
+if(age==='1922'){if(g<=620000){return {i:630000,j:450000,name:'特定扶養控除'};}for(var k=0;k<TI.length;k++){if(g<=TI[k][0]){return {i:TI[k][1],j:TI[k][2],name:'特定親族特別控除'};}}return {i:0,j:0,name:'控除なし'};}
+if(g<=620000){return {i:380000,j:330000,name:'扶養控除（一般）'};}return {i:0,j:0,name:'控除なし'};}
+function maxd(age){return age==='1922'?{i:630000,j:450000}:{i:380000,j:330000};}
+function kid(inc,sha,gaku){var g=kyuyo(inc);var gk=gaku&&g<=850000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-(gk?270000:0))/1000)*1000);var it=Math.floor(itax(ti)*1.021/100)*100;var jm=0;if(g>450000){var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-(gk?260000:0))/1000)*1000);jm=juminWari(tj,50000+(gk?10000:0),g)+5000;}return {g:g,it:it,jm:jm};}
+function up(age,g,rate){var d=ded(age,g),m=maxd(age);return Math.floor((m.i-d.i)*rate*1.021+(m.j-d.j)*0.1);}
+function err(t){res.appendChild(h('div',{cls:'kts-err',text:t}));}
+function man(x){if(x===0){return '0円';}return (Math.round(x/1000)/10).toLocaleString('ja-JP')+'万円';}
+function render(){
+res.textContent='';
+if(blank(st.inc)){res.appendChild(h('div',{cls:'kts-note',text:'子ども（または扶養している家族）のアルバイト・パートの年収（1月〜12月の給与の合計・額面）を入れると、親の控除がいくらになるか、親の税金がいくら増えるか、本人に税金がかかるかを計算します。'}));return;}
+var inc=num(st.inc);if(isNaN(inc)||inc<0||inc>10000000){err('年収は0以上の数字で入れてください（「150万」のような書き方もできます）。');return;}
+var sha=blank(st.sha)?0:num(st.sha);if(isNaN(sha)||sha<0||sha>inc){err('社会保険料は0以上、年収以下の数字で入れてください。');return;}
+var rate=parseFloat(st.rate);var age=st.age;var gaku=st.gaku==='yes';
+var c=kid(inc,sha,gaku);var d=ded(age,c.g);var m=maxd(age);var u=up(age,c.g,rate);
+var hk=age==='1922'?1500000:1300000;
+res.appendChild(h('div',{cls:'kts-big'},[
+h('div',null,['親が受けられる控除（所得税）',h('b',{cls:d.i===m.i?'ok':'',text:d.name+' '+man(d.i)})]),
+h('div',null,['親の税金が増える額（1年）',h('b',{cls:u>0?'ng':'ok',text:u>0?'約'+yen(u):'増えない'})]),
+h('div',null,['本人の所得税・住民税（1年）',h('b',{text:yen(c.it+c.jm)})])]));
+var rows=[['給与所得（年収−給与所得控除）',yen(c.g)],['親の控除（所得税／住民税）',man(d.i)+'／'+man(d.j)],['満額からの減り（所得税／住民税）',man(m.i-d.i)+'／'+man(m.j-d.j)],['本人の所得税（復興税込み）',yen(c.it)],['本人の住民税（目安）',yen(c.jm)]];
+var tb=h('tbody');for(var i=0;i<rows.length;i++){tb.appendChild(h('tr',null,[h('td',{text:rows[i][0]}),h('td',{text:rows[i][1]})]));}
+res.appendChild(h('div',{cls:'kts-tw'},[h('table',{cls:'kts-tbl'},[tb])]));
+var lines=[];
+if(age==='1922'){
+if(inc<=1590000){lines.push(['kts-line','親の控除は満額（63万円）です。満額のままでいられるのは年収159万円まで（あと'+yen(1590000-inc)+'）。']);}
+else if(inc<=1970000){lines.push(['kts-warn','年収159万円を超えたので、親の控除が少しずつ減っています。年収197万円を超えると控除はなくなります。']);}
+else{lines.push(['kts-warn','年収197万円を超えているので、親は扶養控除も特定親族特別控除も受けられません。']);}
+}else{
+if(inc<=1360000){lines.push(['kts-line','親は扶養控除（38万円）を受けられます。年収136万円まで（あと'+yen(1360000-inc)+'）。']);}
+else{lines.push(['kts-warn','年収136万円を超えたので、親は扶養控除を受けられません（特定親族特別控除は19〜22歳だけの制度です）。']);}
+}
+lines.push([inc<hk?'kts-line':'kts-warn',inc<hk?'健康保険の扶養：年収'+man(hk)+'未満なので、親の健康保険の扶養に入れる目安です（あと'+yen(hk-inc)+'）。':'健康保険の扶養：年収'+man(hk)+'以上なので、親の健康保険の扶養から外れる目安です。自分で国民健康保険などに入ると、保険料が年に十数万円以上かかります。']);
+if(c.it===0){lines.push(['kts-line','本人の所得税はかかりません（給与だけなら年収178万円までかからない目安）。']);}
+if(c.jm===0){lines.push(['kts-line','本人の住民税はかからない目安です（所得45万円以下、給与だけなら年収119万円以下。基準は市区町村で少し違います）。']);}
+for(var k=0;k<lines.length;k++){res.appendChild(h('div',{cls:lines[k][0],text:lines[k][1]}));}
+var steps=age==='1922'?[1300000,1360000,1500000,1590000,1640000,1690000,1740000,1790000,1840000,1890000,1940000,1970000,2000000]:[1000000,1190000,1300000,1360000,1500000,1780000,2000000];
+var tb2=h('tbody');
+for(var s=0;s<steps.length;s++){var x=steps[s];var cx=kid(x,0,gaku);var dx=ded(age,cx.g);tb2.appendChild(h('tr',null,[h('td',{text:man(x)}),h('td',{text:man(dx.i)}),h('td',{text:yen(up(age,cx.g,rate))}),h('td',{text:yen(cx.it+cx.jm)}),h('td',{text:x<hk?'入れる':'外れる'})]));}
+res.appendChild(h('div',{cls:'kts-tw'},[h('table',{cls:'kts-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'子の年収'}),h('th',{text:'親の控除'}),h('th',{text:'親の税金の増加'}),h('th',{text:'本人の税金'}),h('th',{text:'健康保険の扶養'})])]),tb2])]));
+res.appendChild(h('div',{cls:'kts-line',text:'早見表は、社会保険料0円・選んだ税率で計算しています。親の税金の増加は「控除の減り×親の所得税率×1.021＋控除の減り（住民税）×10%」の目安です。'}));
+res.appendChild(h('div',{cls:'kts-hint'},['パート・アルバイトの年収の壁の全体は ',h('a',{href:'../nenshu-kabe/',text:'年収の壁の判定'}),'、親の税率が分からないときは ',h('a',{href:'../gensen-mikata/',text:'源泉徴収票の見方'}),' で確かめられます。']));
+res.appendChild(h('div',{cls:'kts-note',text:'2026年分（令和8年分）の所得税と、2027年度の住民税の決まりで計算した目安です。年収は給与だけの場合で、通勤手当（非課税の範囲）は入りません。健康保険の扶養は、交通費も含めた収入の見込みで判断され、加入している健康保険によって扱いが違うことがあります。勤め先で社会保険に入る場合（従業員51人以上で週20時間以上など）は、年収にかかわらず親の健康保険の扶養から外れます。'}));}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'kts-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kts-lb',text:lab}),s]);}
+root.appendChild(h('div',{cls:'kts-h',text:'大学生のバイト代と親の扶養・特定親族特別控除（2026年分）'}));
+root.appendChild(h('div',{cls:'kts-grid'},[sel('子どもの年齢（その年の12月31日）','age',[['1922','19〜22歳（大学生など）'],['1618','16〜18歳（高校生など）'],['23','23歳以上']]),money('子どもの年収（給与・額面・円）','inc','例 1600000'),sel('親の所得税の税率','rate',[['0.05','5%（課税所得195万円以下）'],['0.1','10%（〜330万円）'],['0.2','20%（〜695万円）'],['0.23','23%（〜900万円）'],['0.33','33%（〜1,800万円）'],['0.4','40%（〜4,000万円）'],['0.45','45%']]),sel('子どもは学生か（勤労学生控除）','gaku',[['yes','学生（勤労学生控除を受ける）'],['no','学生ではない・受けない']]),money('子どもが払う社会保険料（1年・円・任意）','sha','例 0')]));
+res=h('div',{cls:'kts-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/tokutei-shinzoku/" target="_blank" rel="noopener">まひろつーる「大学生のバイトと親の扶養の計算」で開く</a></p><script data-s="tokutei-shinzoku">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

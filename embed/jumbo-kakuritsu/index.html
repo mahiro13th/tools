@@ -1,0 +1,75 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>年末ジャンボの当選確率・期待値｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/jumbo-kakuritsu/"><base href="https://mahirotools.com/jumbo-kakuritsu/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed jumbo-kakuritsu'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="kjb-root" class="kjb"></div>
+<style>
+.kjb{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kjb *{box-sizing:border-box}
+.kjb-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kjb-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kjb input,.kjb select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kjb input{text-align:right}
+.kjb-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kjb-full{grid-column:1 / -1}
+.kjb-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kjb-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kjb-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kjb-big div{font-size:.8em;color:var(--sub)}
+.kjb-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kjb-big b.ok{color:var(--ok)}
+.kjb-big b.ng{color:var(--bad)}
+.kjb-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kjb-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kjb-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kjb-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kjb{padding:12px}.kjb-big b{font-size:1.2em}.kjb-grid{grid-template-columns:1fr}}
+.kjb-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kjb-wall.over{background:#fff7f6}.kjb-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kjb-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kjb-tag.ok{background:#e3f3ea;color:var(--ok)}.kjb-tag.ng{background:#fde8e6;color:var(--bad)}.kjb-tw{overflow-x:auto;margin:10px 0 0}.kjb-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kjb-tbl th,.kjb-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kjb-tbl th:first-child,.kjb-tbl td:first-child{text-align:left}.kjb-tbl th{color:var(--sub)}.kjb-rows{display:grid;gap:6px;margin:0 0 10px}.kjb-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kjb-rh{font-size:.78em;color:var(--sub);font-weight:700}.kjb-rn{font-size:.88em;line-height:1.3}.kjb-rn span{display:block;font-size:.75em;color:var(--sub)}.kjb-det{margin:10px 0 0;font-size:.92em}.kjb-det summary{cursor:pointer;color:var(--a);font-weight:700}.kjb-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kjb-chk{display:flex;align-items:flex-start;font-size:.88em}.kjb-res a{color:var(--a)}@media (max-width:420px){.kjb-chks{grid-template-columns:1fr}.kjb-row{grid-template-columns:1fr 1fr}.kjb-rn{grid-column:1 / -1}.kjb-rh div:first-child{display:none}}
+.kjb-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kjb-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kjb-root');
+if(!root){return;}
+var st={kind:'j',n:'30',how:'r'};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+var J={name:'年末ジャンボ宝くじ（第1134回）',u:20000000,big:100000000,bigLab:'1億円以上が当たる確率',top:'1等・前後賞あわせて10億円',g:[['1等',700000000,1],['1等の前後賞',150000000,2],['1等の組違い賞',100000,199],['2等',100000000,1],['3等',10000000,2],['4等',1000000,60],['5等',10000,60000],['6等',3000,200000],['7等',300,2000000]]};
+var M={name:'年末ジャンボミニ（第1135回）',u:10000000,big:10000000,bigLab:'1,000万円以上が当たる確率',top:'1等・前後賞あわせて5,000万円',g:[['1等',30000000,10],['1等の前後賞',10000000,20],['2等',1000000,10],['3等',30000,3000],['4等',10000,30000],['5等',3000,100000],['6等',300,1000000]]};
+function err(t){res.appendChild(h('div',{cls:'kjb-err',text:t}));}
+function odds(p){if(p<=0){return '—';}var x=1/p;if(x<10){return Math.round(x*10)/10+'分の1';}return Math.round(x).toLocaleString('ja-JP')+'分の1';}
+function pct(p){if(p>=0.01){return (Math.round(p*1000)/10)+'%';}if(p>=0.0001){return (Math.round(p*100000)/1000)+'%';}return '約'+odds(p);}
+function render(){
+res.textContent='';
+var K=st.kind==='j'?J:M;
+if(blank(st.n)){res.appendChild(h('div',{cls:'kjb-note',text:'買う枚数を入れると、等級ごとに当たる確率と、1枚あたり・全体の期待値（平均で戻ってくる額）を計算します。'}));return;}
+var n=num(st.n);
+if(isNaN(n)||n<1||Math.floor(n)!==n||n>100000){err('枚数は1〜100,000の整数で入れてください。');return;}
+var cost=n*300,ev=0,rows=[],pBig=0;
+for(var i=0;i<K.g.length;i++){var g=K.g[i],p=g[2]/K.u;ev+=g[1]*p;var pa=1-Math.pow(1-p,n);if(g[1]>=K.big){pBig+=p;}rows.push([g[0],g[1],p,pa]);}
+var evAll=ev*n,pAny=1-Math.pow(1-pBig,n);
+res.appendChild(h('div',{cls:'kjb-big'},[h('div',null,['買う金額',h('b',{text:yen(cost)})]),h('div',null,['平均で戻る額（期待値）',h('b',{text:yen(evAll)})]),h('div',null,[K.bigLab,h('b',{text:pct(pAny)})])]));
+var tb=h('tbody');for(var k=0;k<rows.length;k++){var r=rows[k];tb.appendChild(h('tr',null,[h('td',{text:r[0]}),h('td',{text:yen(r[1])}),h('td',{text:odds(r[2])}),h('td',{text:k===rows.length-1?(n>=10?'必ず'+Math.floor(n/10)+'本':pct(r[3])):pct(r[3])})]));}
+res.appendChild(h('div',{cls:'kjb-tw'},[h('table',{cls:'kjb-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'等級'}),h('th',{text:'当せん金'}),h('th',{text:'1枚の確率'}),h('th',{text:n+'枚で1本以上'})])]),tb])]));
+var last=K.g[K.g.length-1];
+res.appendChild(h('div',{cls:'kjb-line',text:n>=10?'最下位の'+last[0]+'（300円）は10枚に1枚、必ず当たります。'+n+'枚なら'+(Math.floor(n/10))+'本（'+yen(Math.floor(n/10)*300)+'）は確実に戻ります。':'最下位の'+last[0]+'（300円）は、連番・バラの10枚セットに1枚必ず入っています。10枚より少ないと、当たりが入っている保証はありません。'}));
+if(st.how==='r'){res.appendChild(h('div',{cls:'kjb-line',text:'連番で買うと、1等が当たったときに前後賞も一緒に当たるので'+K.top+'になります。当たる確率そのものは、連番でもバラでも同じです。'}));}
+else{res.appendChild(h('div',{cls:'kjb-line',text:'バラで買っても、1枚ごとの当たる確率は連番と同じです。ただし1等と前後賞を一緒に当てることはできません。'}));}
+res.appendChild(h('div',{cls:'kjb-line',text:'1枚300円のうち、平均で戻ってくるのは約'+yen(ev)+'（約'+Math.round(ev/3)+'%）です。'}));
+res.appendChild(h('div',{cls:'kjb-note',text:'宝くじの当せん金には、所得税・住民税がかかりません。確率は、'+K.name+'の公式の本数（1ユニット'+(K.u/10000).toLocaleString('ja-JP')+'万枚あたり）から計算した目安です。発売ユニット数が変わっても、1枚あたりの確率は変わりません。'}));}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kjb-lb',text:lab}),s]);}
+root.appendChild(h('div',{cls:'kjb-h',text:'年末ジャンボの当選確率・期待値（2026年）'}));
+root.appendChild(h('div',{cls:'kjb-grid'},[sel('宝くじ','kind',[['j','年末ジャンボ（1等7億円）'],['m','年末ジャンボミニ（1等3,000万円）']]),h('label',null,[h('div',{cls:'kjb-lb',text:'買う枚数'}),h('input',{type:'text',inputmode:'numeric',placeholder:'例 30',value:st.n,'aria-label':'買う枚数',oninput:function(e){st.n=e.target.value;render();}})])]));
+root.appendChild(h('div',{cls:'kjb-grid'},[sel('買い方','how',[['r','連番'],['b','バラ']])]));
+res=h('div',{cls:'kjb-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/jumbo-kakuritsu/" target="_blank" rel="noopener">まひろつーる「年末ジャンボの当選確率・期待値」で開く</a></p><script data-s="jumbo-kakuritsu">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

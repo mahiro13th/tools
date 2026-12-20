@@ -1,0 +1,81 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>住民税の計算｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/juminzei-keisan/"><base href="https://mahirotools.com/juminzei-keisan/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed juminzei-keisan'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="kjz-root" class="kjz"></div>
+<style>
+.kjz{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kjz *{box-sizing:border-box}
+.kjz-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kjz-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kjz input,.kjz select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kjz input{text-align:right}
+.kjz-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kjz-full{grid-column:1 / -1}
+.kjz-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kjz-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kjz-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kjz-big div{font-size:.8em;color:var(--sub)}
+.kjz-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kjz-big b.ok{color:var(--ok)}
+.kjz-big b.ng{color:var(--bad)}
+.kjz-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kjz-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kjz-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kjz-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kjz{padding:12px}.kjz-big b{font-size:1.2em}.kjz-grid{grid-template-columns:1fr}}
+.kjz-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kjz-wall.over{background:#fff7f6}.kjz-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kjz-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kjz-tag.ok{background:#e3f3ea;color:var(--ok)}.kjz-tag.ng{background:#fde8e6;color:var(--bad)}.kjz-tw{overflow-x:auto;margin:10px 0 0}.kjz-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kjz-tbl th,.kjz-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kjz-tbl th:first-child,.kjz-tbl td:first-child{text-align:left}.kjz-tbl th{color:var(--sub)}.kjz-rows{display:grid;gap:6px;margin:0 0 10px}.kjz-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kjz-rh{font-size:.78em;color:var(--sub);font-weight:700}.kjz-rn{font-size:.88em;line-height:1.3}.kjz-rn span{display:block;font-size:.75em;color:var(--sub)}.kjz-det{margin:10px 0 0;font-size:.92em}.kjz-det summary{cursor:pointer;color:var(--a);font-weight:700}.kjz-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kjz-chk{display:flex;align-items:flex-start;font-size:.88em}.kjz-res a{color:var(--a)}@media (max-width:420px){.kjz-chks{grid-template-columns:1fr}.kjz-row{grid-template-columns:1fr 1fr}.kjz-rn{grid-column:1 / -1}.kjz-rh div:first-child{display:none}}
+.kjz-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kjz-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kjz-root');
+if(!root){return;}
+var st={inc:'',sha:'',spouse:'none',n1:'0',n2:'0',other:'',kin:'5000'};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+function err(t){res.appendChild(h('div',{cls:'kjz-err',text:t}));}
+function render(){
+res.textContent='';
+if(blank(st.inc)){res.appendChild(h('div',{cls:'kjz-note',text:'2026年の給与の年収（額面）を入れると、2027年6月から払う住民税（令和9年度）の目安が出ます。'}));return;}
+var inc=num(st.inc);if(isNaN(inc)||inc<0){err('年収は0以上の数字で入れてください（「400万」のような書き方もできます）。');return;}
+var sha=blank(st.sha)?null:num(st.sha);if(sha!==null){if(isNaN(sha)||sha<0){err('社会保険料は0以上の数字で入れてください。');return;}}
+var other=blank(st.other)?0:num(st.other);if(isNaN(other)||other<0){err('そのほかの控除は0以上の数字で入れてください。');return;}
+var n1=Number(st.n1),n2=Number(st.n2),kin=Number(st.kin);
+var b=base({inc:inc,sha:sha,spouse:st.spouse,n1:n1,n2:n2,other:other});
+var fam=(st.spouse==='none'?0:1)+n1+n2;
+var limS=fam>0?350000*(fam+1)+100000+320000:450000;
+var limK=fam>0?350000*(fam+1)+100000+210000:450000;
+var shotoku=b.g<=limS?0:b.wari;
+var kinto=b.g<=limK?0:kin;
+var total=shotoku+kinto;
+var big=[h('div',null,['1年間の住民税',h('b',{text:yen(total)})]),h('div',null,['会社の給料から引かれる額（6月）',h('b',{text:yen(total-Math.floor(total/12/100)*100*11)})]),h('div',null,['7月〜翌年5月（毎月）',h('b',{text:yen(Math.floor(total/12/100)*100)})])];
+res.appendChild(h('div',{cls:'kjz-big'},big));
+res.appendChild(h('div',{cls:'kjz-line',text:'給与所得 '+yen(b.g)+' − 社会保険料 '+yen(b.sha)+(sha===null?'（年収の15%で仮置き）':'')+' − 基礎控除 '+yen(kisoJ(b.g))+(st.spouse==='koujo'?' − 配偶者控除':'')+(n1+n2>0?' − 扶養控除':'')+(other>0?' − そのほかの控除 '+yen(other):'')+' ＝ 課税所得 '+yen(b.tj)}));
+res.appendChild(h('div',{cls:'kjz-line',text:'所得割：課税所得 '+yen(b.tj)+' × 10% − 調整控除 ＝ '+yen(shotoku)+'　／　均等割 '+yen(kinto)}));
+if(shotoku===0||kinto===0){res.appendChild(h('div',{cls:'kjz-line',text:(kinto===0?'所得が少ないので、住民税はかからない見込みです（均等割も所得割も0円）。':'所得割はかからず、均等割だけがかかる見込みです。')+'非課税になる所得の線は、住んでいる市区町村によって少し違います（ここでは東京23区や大阪市などの基準で判定しています）。'}));}
+res.appendChild(h('div',{cls:'kjz-line',text:'住民税は前の年の所得にかかります。2026年の収入の分は、2027年6月から2028年5月にかけて払います。会社員は毎月の給料から引かれ（特別徴収）、それ以外の人は6月・8月・10月・翌1月の4回に分けて納付書で払います（普通徴収）。'}));
+res.appendChild(h('div',{cls:'kjz-hint'},['所得税と社会保険料も入れた手取りは ',h('a',{href:'../nenshu-tedori/',text:'年収の手取り計算'}),' で、ふるさと納税で住民税から引かれる上限は ',h('a',{href:'../furusato-jougen/',text:'ふるさと納税の上限'}),' で出せます。']));
+res.appendChild(h('div',{cls:'kjz-note',text:'2026年分の決まり（令和9年度の住民税）で計算した目安です。給与所得控除は最低74万円、住民税の基礎控除は43万円です。住宅ローン控除・ふるさと納税・医療費控除などで減る分は入れていません。均等割は多くの地域で5,000円（森林環境税1,000円を含む）ですが、独自に上乗せしている県や市もあります。'}));
+}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'kjz-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kjz-lb',text:lab}),s]);}
+var nums=[['0','0人'],['1','1人'],['2','2人'],['3','3人'],['4','4人']];
+root.appendChild(h('div',{cls:'kjz-h',text:'住民税の計算（2027年6月から払う分）'}));
+root.appendChild(h('div',{cls:'kjz-grid'},[money('2026年の給与の年収（円）','inc','例 4000000'),money('社会保険料（円）','sha','空欄なら年収の15%'),
+sel('配偶者','spouse',[['none','いない・控除なし'],['koujo','配偶者控除・配偶者特別控除あり（満額）']]),
+sel('扶養している家族（16〜18歳・23歳以上）','n1',nums),sel('扶養している家族（19〜22歳）','n2',nums),
+money('そのほかの所得控除（円）','other','生命保険料控除など'),
+sel('均等割','kin',[['5000','5,000円（多くの地域）'],['5500','5,500円'],['6000','6,000円'],['6500','6,500円'],['7000','7,000円']])]));
+res=h('div',{cls:'kjz-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/juminzei-keisan/" target="_blank" rel="noopener">まひろつーる「住民税の計算」で開く</a></p><script data-s="juminzei-keisan">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

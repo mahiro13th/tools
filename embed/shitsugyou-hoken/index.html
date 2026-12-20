@@ -1,0 +1,81 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>失業保険（基本手当）の計算｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/shitsugyou-hoken/"><base href="https://mahirotools.com/shitsugyou-hoken/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed shitsugyou-hoken'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="ksh-root" class="ksh"></div>
+<style>
+.ksh{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.ksh *{box-sizing:border-box}
+.ksh-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.ksh-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.ksh input,.ksh select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.ksh input{text-align:right}
+.ksh-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.ksh-full{grid-column:1 / -1}
+.ksh-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.ksh-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.ksh-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.ksh-big div{font-size:.8em;color:var(--sub)}
+.ksh-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.ksh-big b.ok{color:var(--ok)}
+.ksh-big b.ng{color:var(--bad)}
+.ksh-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.ksh-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.ksh-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.ksh-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.ksh{padding:12px}.ksh-big b{font-size:1.2em}.ksh-grid{grid-template-columns:1fr}}
+.ksh-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.ksh-wall.over{background:#fff7f6}.ksh-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.ksh-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.ksh-tag.ok{background:#e3f3ea;color:var(--ok)}.ksh-tag.ng{background:#fde8e6;color:var(--bad)}.ksh-tw{overflow-x:auto;margin:10px 0 0}.ksh-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.ksh-tbl th,.ksh-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.ksh-tbl th:first-child,.ksh-tbl td:first-child{text-align:left}.ksh-tbl th{color:var(--sub)}.ksh-rows{display:grid;gap:6px;margin:0 0 10px}.ksh-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.ksh-rh{font-size:.78em;color:var(--sub);font-weight:700}.ksh-rn{font-size:.88em;line-height:1.3}.ksh-rn span{display:block;font-size:.75em;color:var(--sub)}.ksh-det{margin:10px 0 0;font-size:.92em}.ksh-det summary{cursor:pointer;color:var(--a);font-weight:700}.ksh-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.ksh-chk{display:flex;align-items:flex-start;font-size:.88em}.ksh-res a{color:var(--a)}@media (max-width:420px){.ksh-chks{grid-template-columns:1fr}.ksh-row{grid-template-columns:1fr 1fr}.ksh-rn{grid-column:1 / -1}.ksh-rh div:first-child{display:none}}
+.ksh-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.ksh-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('ksh-root');
+if(!root){return;}
+var st={age:'',pay:'',reason:'jiko',per:'2'};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+var TOKU=[[90,90,120,180,0],[90,120,180,210,240],[90,150,180,240,270],[90,180,240,270,330],[90,150,180,210,240]];
+var PERS=['1年未満','1年以上5年未満','5年以上10年未満','10年以上20年未満','20年以上'];
+function err(t){res.appendChild(h('div',{cls:'ksh-err',text:t}));}
+function nichigaku(w,age){var cap=age<30?14900:(age<45?16540:(age<60?18220:17400));w=Math.max(3203,Math.min(w,cap));var y;
+if(age<60){if(w<5480){y=0.8*w;}else if(w<=13490){y=0.8*w-0.3*((w-5480)/(13490-5480))*w;}else{y=0.5*w;}}
+else{if(w<5480){y=0.8*w;}else if(w<=12120){y=Math.min(0.8*w-0.35*((w-5480)/(12120-5480))*w,0.05*w+12120*0.4);}else{y=0.45*w;}}
+return [Math.floor(y),w,cap];}
+function render(){
+res.textContent='';
+if(blank(st.age)||blank(st.pay)){res.appendChild(h('div',{cls:'ksh-note',text:'離職したときの年齢と、やめる前6か月の給料（月の平均・額面）を入れると、失業保険（雇用保険の基本手当）の1日の額・もらえる日数・合計額の目安を計算します。'}));return;}
+var age=num(st.age),pay=num(st.pay);var p=Number(st.per);
+if(isNaN(age)||age<15||age>100||Math.floor(age)!==age){err('年齢は15以上の整数で入れてください。');return;}
+if(isNaN(pay)||pay<=0){err('給料は0より大きい数字で入れてください（「30万」のようにも入れられます）。');return;}
+if(age>=65){res.appendChild(h('div',{cls:'ksh-warn',text:'65歳以上で離職した人は、基本手当ではなく「高年齢求職者給付金」を一度にまとめて受け取ります。雇用保険に入っていた期間が1年未満なら基本手当日額の30日分、1年以上なら50日分です。くわしい額はハローワークで確かめてください。'}));return;}
+var w=Math.floor(pay*6/180);var r=nichigaku(w,age);var y=r[0];
+var days=0;var ng='';
+if(st.reason==='kaisha'){var ai=age<30?0:(age<35?1:(age<45?2:(age<60?3:4)));days=TOKU[ai][p];if(days===0){days=TOKU[ai][3];}}
+else{if(p===0){ng='自己都合などでやめた場合、やめる前の2年間に雇用保険に入っていた期間が12か月以上ないと、失業保険はもらえません。';}else{days=p<=2?90:(p===3?120:150);}}
+if(ng){res.appendChild(h('div',{cls:'ksh-warn',text:ng+'会社都合（倒産・解雇など）なら、やめる前の1年間に6か月以上あればもらえます。'}));return;}
+res.appendChild(h('div',{cls:'ksh-big'},[h('div',null,['1日の額（基本手当日額）',h('b',{text:yen(y)})]),h('div',null,['もらえる日数',h('b',{text:days+'日'})]),h('div',null,['合計の目安',h('b',{cls:'ok',text:yen(y*days)})])]));
+res.appendChild(h('div',{cls:'ksh-line',text:'賃金日額 '+yen(w)+'（6か月の給料'+yen(pay*6)+'÷180）'+(w>r[2]?'。年齢ごとの上限'+yen(r[2])+'で計算しました':'')+(w<3203?'。下限の3,203円で計算しました':'')+'。給付率は約'+Math.round(y/r[1]*100)+'%です。'}));
+res.appendChild(h('div',{cls:'ksh-line',text:'4週間ごとの認定日に、約'+yen(y*28)+'（28日分）ずつ振り込まれます。'}));
+var wait=st.reason==='jiko'?'7日間の待期のあと、さらに1か月（給付制限）はもらえません。最初の振込は、手続きから1か月半〜2か月ほど後になります。':'7日間の待期のあとから支給の対象になり、最初の振込は手続きから1か月ほど後になります。';
+res.appendChild(h('div',{cls:'ksh-line',text:wait}));
+if(st.reason==='jiko'){res.appendChild(h('div',{cls:'ksh-hint',text:'自己都合の給付制限は2025年4月から原則1か月になりました。5年以内に3回以上自己都合でやめた場合は3か月です。'}));}
+res.appendChild(h('div',{cls:'ksh-note',text:'2026年8月1日からの基本手当日額（厚生労働省）で計算した目安です。給料には残業代・通勤手当などを含み、ボーナスは含めません。障害のある人など「就職困難者」はもらえる日数が多くなります。実際の額・日数はハローワークで決まります。'}));}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'ksh-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'ksh-lb',text:lab}),s]);}
+var po=[];for(var i=0;i<PERS.length;i++){po.push([String(i),PERS[i]]);}
+root.appendChild(h('div',{cls:'ksh-h',text:'失業保険（基本手当）の計算（2026年8月からの額）'}));
+root.appendChild(h('div',{cls:'ksh-grid'},[money('離職したときの年齢','age','例 35'),money('やめる前6か月の給料（月の平均・額面）','pay','例 30万'),
+sel('やめた理由','reason',[['jiko','自己都合（転職・結婚など）'],['teinen','定年・契約期間の満了'],['kaisha','会社都合（倒産・解雇など）']]),sel('雇用保険に入っていた期間','per',po)]));
+root.appendChild(h('div',{cls:'ksh-hint',text:'会社都合には、倒産・解雇のほか、ひどい残業や給料の大きな減額でやめた場合（特定受給資格者）や、体調・介護など正当な理由でやめた場合（特定理由離職者）も入ることがあります。'}));
+res=h('div',{cls:'ksh-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/shitsugyou-hoken/" target="_blank" rel="noopener">まひろつーる「失業保険（基本手当）の計算」で開く</a></p><script data-s="shitsugyou-hoken">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

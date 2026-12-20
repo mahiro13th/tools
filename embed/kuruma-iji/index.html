@@ -1,0 +1,95 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>車の維持費の計算｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/kuruma-iji/"><base href="https://mahirotools.com/kuruma-iji/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed kuruma-iji'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="kki-root" class="kki"></div>
+<style>
+.kki{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kki *{box-sizing:border-box}
+.kki-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kki-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kki input,.kki select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kki input{text-align:right}
+.kki-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kki-full{grid-column:1 / -1}
+.kki-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kki-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kki-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kki-big div{font-size:.8em;color:var(--sub)}
+.kki-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kki-big b.ok{color:var(--ok)}
+.kki-big b.ng{color:var(--bad)}
+.kki-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kki-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kki-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kki-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kki{padding:12px}.kki-big b{font-size:1.2em}.kki-grid{grid-template-columns:1fr}}
+.kki-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kki-wall.over{background:#fff7f6}.kki-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kki-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kki-tag.ok{background:#e3f3ea;color:var(--ok)}.kki-tag.ng{background:#fde8e6;color:var(--bad)}.kki-tw{overflow-x:auto;margin:10px 0 0}.kki-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kki-tbl th,.kki-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kki-tbl th:first-child,.kki-tbl td:first-child{text-align:left}.kki-tbl th{color:var(--sub)}.kki-rows{display:grid;gap:6px;margin:0 0 10px}.kki-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kki-rh{font-size:.78em;color:var(--sub);font-weight:700}.kki-rn{font-size:.88em;line-height:1.3}.kki-rn span{display:block;font-size:.75em;color:var(--sub)}.kki-det{margin:10px 0 0;font-size:.92em}.kki-det summary{cursor:pointer;color:var(--a);font-weight:700}.kki-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kki-chk{display:flex;align-items:flex-start;font-size:.88em}.kki-res a{color:var(--a)}@media (max-width:420px){.kki-chks{grid-template-columns:1fr}.kki-row{grid-template-columns:1fr 1fr}.kki-rn{grid-column:1 / -1}.kki-rh div:first-child{display:none}}
+.kki-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kki-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kki-root');
+if(!root){return;}
+var st={kind:'futsu',cc:'2',reg:'new',age:'0',weight:'1.3',eco:'no',km:'8000',nenpi:'15',gas:'170',hoken:'',parking:'',seibi:'40000',mainte:'20000'};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+var CC=['1L以下','1L超〜1.5L以下','1.5L超〜2L以下','2L超〜2.5L以下','2.5L超〜3L以下','3L超〜3.5L以下','3.5L超〜4L以下','4L超〜4.5L以下','4.5L超〜6L以下','6L超'];
+var TAXN=[25000,30500,36000,43500,50000,57000,65500,75500,87000,110000];
+var TAXO=[29500,34500,39500,45000,51000,58000,66500,76500,88000,111000];
+var WT={futsu:[5000,8200,11400,12600],kei:[5000,6600,8200,8800]};
+var JIBAI={futsu:18560,kei:18660};
+function err(t){res.appendChild(h('div',{cls:'kki-err',text:t}));}
+function opt(key,lab){var v=blank(st[key])?0:num(st[key]);if(isNaN(v)||v<0||v>100000000){err(lab+'は0以上の数字で入れてください。');return null;}return v;}
+function render(){
+res.textContent='';
+var kei=st.kind==='kei';var age=Number(st.age);var ci=Number(st.cc);
+var tax;var taxNote;
+if(kei){tax=age>=13?12900:(st.reg==='new'?10800:7200);taxNote=age>=13?'軽自動車税（13年超の重課）':'軽自動車税';}
+else{tax=age>=13?Math.floor(TAXO[ci]*1.15/100)*100:(st.reg==='new'?TAXN[ci]:TAXO[ci]);taxNote='自動車税（'+CC[ci]+(age>=13?'・13年超の重課':'')+'）';}
+var w=1;if(!kei){w=num(st.weight);if(isNaN(w)||w<=0||w>5){err('車両重量は0.1〜5の数字（トン）で入れてください。車検証の「車両重量」をkgで見て、1000で割った数です。');return;}}
+var units=kei?1:Math.ceil(w/0.5-1e-9);
+var wi=age>=18?3:(age>=13?2:(st.eco==='yes'?0:1));
+var juryo=WT[st.kind][wi]*units/2;
+var jib=JIBAI[st.kind]/2;
+var km=opt('km','年間の走行距離');if(km===null){return;}
+var np=num(st.nenpi);if(isNaN(np)||np<=0||np>100){err('燃費は0より大きい数字（km/L）で入れてください。');return;}
+var gp=num(st.gas);if(isNaN(gp)||gp<=0||gp>500){err('ガソリン代は1Lあたりの円で入れてください。');return;}
+var hk=opt('hoken','任意保険');if(hk===null){return;}var pk=opt('parking','駐車場代');if(pk===null){return;}var sb=opt('seibi','車検の整備費用');if(sb===null){return;}var mt=opt('mainte','メンテナンス費');if(mt===null){return;}
+var gasY=km/np*gp;
+var rows=[[taxNote,tax],['自動車重量税（車検2年分の半分）',juryo],['自賠責保険（24か月分の半分）',jib],['車検の整備・手数料（2年分の半分）',sb/2],['ガソリン代（'+km.toLocaleString('ja-JP')+'km÷'+np+'km/L×'+gp+'円）',gasY],['任意保険',hk],['駐車場代（月'+yen(pk)+'×12）',pk*12],['オイル・タイヤなどのメンテナンス',mt]];
+var tot=0;for(var i=0;i<rows.length;i++){tot+=rows[i][1];}
+res.appendChild(h('div',{cls:'kki-big'},[h('div',null,['1年の維持費',h('b',{cls:'ok',text:yen(tot)})]),h('div',null,['1か月あたり',h('b',{text:yen(tot/12)})]),h('div',null,['1kmあたり',h('b',{text:km>0?Math.round(tot/km*10)/10+'円':'−'})])]));
+var tb=h('tbody');for(var j=0;j<rows.length;j++){tb.appendChild(h('tr',null,[h('td',{text:rows[j][0]}),h('td',{text:yen(rows[j][1])}),h('td',{text:yen(rows[j][1]/12)})]));}
+tb.appendChild(h('tr',{style:'font-weight:700'},[h('td',{text:'合計'}),h('td',{text:yen(tot)}),h('td',{text:yen(tot/12)})]));
+res.appendChild(h('div',{cls:'kki-tw'},[h('table',{cls:'kki-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'費目'}),h('th',{text:'1年'}),h('th',{text:'1か月'})])]),tb])]));
+res.appendChild(h('div',{cls:'kki-line',text:'車検の年に払う法定費用（重量税＋自賠責）は '+yen(juryo*2+JIBAI[st.kind])+'、整備費用とあわせて約'+yen(juryo*2+JIBAI[st.kind]+sb)+'です。'}));
+if(hk===0){res.appendChild(h('div',{cls:'kki-warn',text:'任意保険が0円になっています。任意保険は年齢・等級・車種で大きく変わり、維持費の中でも大きな割合を占めます。保険会社の見積もりの金額を入れてください。'}));}
+res.appendChild(h('div',{cls:'kki-hint'},['クレジットカードで払える費用のポイントは ',h('a',{href:'../point-kangen/',text:'カードのポイント還元比較'}),'、車を持ったときの家計は ',h('a',{href:'../seikatsuhi-hitori/',text:'一人暮らしの生活費の計算'}),' で確かめられます。']));
+res.appendChild(h('div',{cls:'kki-note',text:'自家用乗用車の目安です。自動車税は2026年度の税率（2019年10月以降に初めて登録した車は引き下げ後の税率）、自動車重量税は車検2年分の税額（エコカーは本則税率）、自賠責保険は2026年11月以降に始まる契約の24か月分の保険料で計算しています。新車の最初の車検は3年後、グリーン化特例やエコカー減税で税額が下がる車もあります。正確な重量税は国土交通省の「次回自動車重量税額照会サービス」で確かめられます。'}));}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'kki-lb',text:lab}),h('input',{type:'text',inputmode:'decimal',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;draw();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kki-lb',text:lab}),s]);}
+var form=h('div');
+function draw(){form.textContent='';var kei=st.kind==='kei';var cco=[];for(var i=0;i<CC.length;i++){cco.push([String(i),CC[i]]);}
+var g=[sel('車の種類','kind',[['futsu','普通車（登録車）'],['kei','軽自動車']])];
+if(!kei){g.push(sel('排気量','cc',cco));}
+g.push(sel('初めて登録した時期','reg',kei?[['new','2015年4月以降'],['old','2015年3月以前']]:[['new','2019年10月以降'],['old','2019年9月以前']]));
+g.push(sel('初めて登録してからの年数','age',[['0','13年未満'],['13','13年以上18年未満'],['18','18年以上']]));
+if(!kei){g.push(money('車両重量（トン）','weight','例 1.3'));}
+g.push(sel('エコカー減税の対象（重量税）','eco',[['no','対象外・分からない'],['yes','対象（本則税率）']]));
+g.push(money('1年に走る距離（km）','km','例 8000'),money('燃費（km/L）','nenpi','例 15'),money('ガソリン代（円/L）','gas','例 170'),money('任意保険（年額・円）','hoken','例 60000'),money('駐車場代（月額・円）','parking','例 10000'),money('車検の整備・手数料（1回・円）','seibi','例 40000'),money('オイル・タイヤなどのメンテナンス（年額・円）','mainte','例 20000'));
+form.appendChild(h('div',{cls:'kki-grid'},g));render();}
+root.appendChild(h('div',{cls:'kki-h',text:'車の維持費の計算（2026年度）'}));
+root.appendChild(form);
+res=h('div',{cls:'kki-res','aria-live':'polite'});root.appendChild(res);
+draw();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/kuruma-iji/" target="_blank" rel="noopener">まひろつーる「車の維持費の計算」で開く</a></p><script data-s="kuruma-iji">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

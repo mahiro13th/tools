@@ -1,0 +1,75 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>お年玉の合計と相場｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/otoshidama-keisan/"><base href="https://mahirotools.com/otoshidama-keisan/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed otoshidama-keisan'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="kot-root" class="kot"></div>
+<style>
+.kot{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kot *{box-sizing:border-box}
+.kot-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kot-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kot input,.kot select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kot input{text-align:right}
+.kot-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kot-full{grid-column:1 / -1}
+.kot-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kot-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kot-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kot-big div{font-size:.8em;color:var(--sub)}
+.kot-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kot-big b.ok{color:var(--ok)}
+.kot-big b.ng{color:var(--bad)}
+.kot-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kot-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kot-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kot-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kot{padding:12px}.kot-big b{font-size:1.2em}.kot-grid{grid-template-columns:1fr}}
+.kot-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kot-wall.over{background:#fff7f6}.kot-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kot-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kot-tag.ok{background:#e3f3ea;color:var(--ok)}.kot-tag.ng{background:#fde8e6;color:var(--bad)}.kot-tw{overflow-x:auto;margin:10px 0 0}.kot-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kot-tbl th,.kot-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kot-tbl th:first-child,.kot-tbl td:first-child{text-align:left}.kot-tbl th{color:var(--sub)}.kot-rows{display:grid;gap:6px;margin:0 0 10px}.kot-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kot-rh{font-size:.78em;color:var(--sub);font-weight:700}.kot-rn{font-size:.88em;line-height:1.3}.kot-rn span{display:block;font-size:.75em;color:var(--sub)}.kot-det{margin:10px 0 0;font-size:.92em}.kot-det summary{cursor:pointer;color:var(--a);font-weight:700}.kot-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kot-chk{display:flex;align-items:flex-start;font-size:.88em}.kot-res a{color:var(--a)}@media (max-width:420px){.kot-chks{grid-template-columns:1fr}.kot-row{grid-template-columns:1fr 1fr}.kot-rn{grid-column:1 / -1}.kot-rh div:first-child{display:none}}
+.kot-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kot-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kot-root');
+if(!root){return;}
+var GRP=[['mishugaku','未就学児（小学校に入る前）','1000'],['shou1','小学校低学年（1〜3年）','3000'],['shou2','小学校高学年（4〜6年）','5000'],['chu','中学生','5000'],['kou','高校生','10000'],['dai','大学生・専門学校生','10000']];
+var st={};for(var i=0;i<GRP.length;i++){st[GRP[i][0]]={n:'0',a:GRP[i][2]};}
+st.shou1.n='1';st.chu.n='1';
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+function err(t){res.appendChild(h('div',{cls:'kot-err',text:t}));}
+function bills(a){var m=Math.floor(a/10000);a-=m*10000;var g=Math.floor(a/5000);a-=g*5000;var s=Math.floor(a/1000);a-=s*1000;return [m,g,s,a];}
+function render(){
+res.textContent='';
+var tot=0,kids=0,b=[0,0,0],coin=0,tb=h('tbody');
+for(var i=0;i<GRP.length;i++){var r=st[GRP[i][0]];var n=num(r.n),a=num(r.a);
+if(isNaN(n)||n<0||n>50||Math.floor(n)!==n){err(GRP[i][1]+'の人数は0〜50の整数で入れてください。');return;}
+if(n===0){continue;}
+if(isNaN(a)||a<0||a>1000000){err(GRP[i][1]+'の金額は0以上の数字で入れてください。');return;}
+tot+=n*a;kids+=n;var bl=bills(a);b[0]+=bl[0]*n;b[1]+=bl[1]*n;b[2]+=bl[2]*n;coin+=bl[3]*n;
+tb.appendChild(h('tr',null,[h('td',{text:GRP[i][1]}),h('td',{text:n+'人'}),h('td',{text:yen(a)}),h('td',{text:yen(n*a)})]));}
+if(kids===0){res.appendChild(h('div',{cls:'kot-note',text:'お年玉を渡す子どもの人数を入れると、合計金額と用意するお札の枚数を計算します。'}));return;}
+res.appendChild(h('div',{cls:'kot-big'},[h('div',null,['お年玉の合計',h('b',{cls:'ok',text:yen(tot)})]),h('div',null,['渡す人数',h('b',{text:kids+'人'})]),h('div',null,['1人あたりの平均',h('b',{text:yen(tot/kids)})])]));
+res.appendChild(h('div',{cls:'kot-tw'},[h('table',{cls:'kot-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'学年'}),h('th',{text:'人数'}),h('th',{text:'1人あたり'}),h('th',{text:'小計'})])]),tb])]));
+var bt=[];if(b[0]){bt.push('1万円札 '+b[0]+'枚');}if(b[1]){bt.push('5千円札 '+b[1]+'枚');}if(b[2]){bt.push('千円札 '+b[2]+'枚');}if(coin){bt.push('硬貨 '+yen(coin));}
+res.appendChild(h('div',{cls:'kot-line',text:'用意するお札：'+bt.join('、')+'（1人ずつ分けて包む場合）'}));
+var avg=24039;
+res.appendChild(h('div',{cls:'kot-line',text:'インテージの2026年お年玉調査では、お年玉の予算の平均は'+yen(avg)+'でした。合計は平均より'+(tot>=avg?yen(tot-avg)+'多め':yen(avg-tot)+'少なめ')+'です。'}));
+res.appendChild(h('div',{cls:'kot-hint'},['新札は銀行の窓口や両替機で両替できます。年末は混み合い、両替機には手数料がかかる銀行もあるので、早めに用意しておくと安心です。']));
+res.appendChild(h('div',{cls:'kot-note',text:'1人あたりの初期値は、インテージ「2026年お年玉調査」で学年ごとに最も多かった金額帯（小学校低学年2,001〜3,000円、高学年・中学生4,001〜5,000円、高校生9,001〜10,000円）をもとにした目安です。未就学児と大学生は調査の区分にないため、このサイトでの仮の値です。金額は家庭や親戚の間の決まりに合わせて直してください。'}));}
+function inp(lab,val,ph,on){return h('label',null,[h('div',{cls:'kot-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:val,'aria-label':lab,oninput:on})]);}
+root.appendChild(h('div',{cls:'kot-h',text:'お年玉の合計の計算'}));
+var rows=h('div',{cls:'kot-rows'});
+for(var j=0;j<GRP.length;j++){(function(g){var r=st[g[0]];rows.appendChild(h('div',{cls:'kot-grid',style:'border-top:1px solid var(--line);padding-top:6px'},[h('div',{cls:'kot-lb',style:'grid-column:1 / -1;font-weight:700',text:g[1]}),inp('人数',r.n,'例 1',function(e){r.n=e.target.value;render();}),inp('1人あたり（円）',r.a,'例 '+g[2],function(e){r.a=e.target.value;render();})]));})(GRP[j]);}
+root.appendChild(rows);
+res=h('div',{cls:'kot-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/otoshidama-keisan/" target="_blank" rel="noopener">まひろつーる「お年玉の合計と相場」で開く</a></p><script data-s="otoshidama-keisan">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

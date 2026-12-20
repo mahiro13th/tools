@@ -1,0 +1,80 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>株・投資信託の税金（損益通算・繰越控除）｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/kabu-zeikin/"><base href="https://mahirotools.com/kabu-zeikin/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed kabu-zeikin'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="kkz-root" class="kkz"></div>
+<style>
+.kkz{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kkz *{box-sizing:border-box}
+.kkz-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kkz-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kkz input,.kkz select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kkz input{text-align:right}
+.kkz-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kkz-full{grid-column:1 / -1}
+.kkz-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kkz-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kkz-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kkz-big div{font-size:.8em;color:var(--sub)}
+.kkz-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kkz-big b.ok{color:var(--ok)}
+.kkz-big b.ng{color:var(--bad)}
+.kkz-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kkz-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kkz-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kkz-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kkz{padding:12px}.kkz-big b{font-size:1.2em}.kkz-grid{grid-template-columns:1fr}}
+.kkz-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kkz-wall.over{background:#fff7f6}.kkz-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kkz-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kkz-tag.ok{background:#e3f3ea;color:var(--ok)}.kkz-tag.ng{background:#fde8e6;color:var(--bad)}.kkz-tw{overflow-x:auto;margin:10px 0 0}.kkz-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kkz-tbl th,.kkz-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kkz-tbl th:first-child,.kkz-tbl td:first-child{text-align:left}.kkz-tbl th{color:var(--sub)}.kkz-rows{display:grid;gap:6px;margin:0 0 10px}.kkz-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kkz-rh{font-size:.78em;color:var(--sub);font-weight:700}.kkz-rn{font-size:.88em;line-height:1.3}.kkz-rn span{display:block;font-size:.75em;color:var(--sub)}.kkz-det{margin:10px 0 0;font-size:.92em}.kkz-det summary{cursor:pointer;color:var(--a);font-weight:700}.kkz-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kkz-chk{display:flex;align-items:flex-start;font-size:.88em}.kkz-res a{color:var(--a)}@media (max-width:420px){.kkz-chks{grid-template-columns:1fr}.kkz-row{grid-template-columns:1fr 1fr}.kkz-rn{grid-column:1 / -1}.kkz-rh div:first-child{display:none}}
+.kkz-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kkz-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kkz-root');
+if(!root){return;}
+var st={a1:'',d1:'',a2:'',d2:'',a3:'',d3:'',kuri:''};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+var RATE=0.20315,RI=0.15315,RJ=0.05;
+function val(k){if(blank(st[k])){return 0;}var t=String(st[k]).trim();var neg=/^[-−ー▲△]/.test(t);var v=num(neg?t.slice(1):t);return neg?-v:v;}
+function render(){
+res.textContent='';
+var keys=['a1','d1','a2','d2','a3','d3','kuri'];for(var i=0;i<keys.length;i++){if(isNaN(val(keys[i]))){res.appendChild(h('div',{cls:'kkz-err',text:'金額は数字で入れてください（損失は「-30万」のようにマイナスで）。'}));return;}}
+var kuri=Math.abs(val('kuri'));
+var nets=[val('a1')+Math.max(0,val('d1')),val('a2')+Math.max(0,val('d2')),val('a3')+Math.max(0,val('d3'))];
+var withheld=0,sum=0,used=0;
+for(var j=0;j<3;j++){if(nets[j]!==0){used++;}withheld+=Math.max(0,nets[j])*RATE;sum+=nets[j];}
+if(used===0&&kuri===0){res.appendChild(h('div',{cls:'kkz-note',text:'口座ごとの売買の損益（売った利益・損失）と、受け取った配当・分配金を入れてください。'}));return;}
+var total=sum-kuri;var after=Math.max(0,total)*RATE;var back=Math.max(0,withheld-after);var carry=Math.max(0,-total);
+res.appendChild(h('div',{cls:'kkz-big'},[h('div',null,['確定申告で戻る税金（目安）',h('b',{cls:back>0?'ok':'',text:yen(back)})]),h('div',null,['2027年以降に繰り越す損失',h('b',{text:yen(carry)})])]));
+var tb=h('table',{cls:'kkz-tbl'});
+tb.appendChild(h('tr',null,[h('th',{text:''}),h('th',{text:'金額'})]));
+function row(a,b){tb.appendChild(h('tr',null,[h('td',{text:a}),h('td',{text:b})]));}
+row('口座ごとに引かれた税金の合計',yen(withheld));
+row('全部の口座を合わせた損益',yen(sum));
+if(kuri>0){row('前の年までの繰越損失',yen(-kuri));}
+row('申告後の課税対象',yen(Math.max(0,total)));
+row('申告後の税金（20.315%）',yen(after));
+row('うち所得税として戻る分',yen(back*RI/RATE));
+row('うち住民税として減る分',yen(back*RJ/RATE));
+res.appendChild(h('div',{cls:'kkz-tw'},[tb]));
+if(back>0){res.appendChild(h('div',{cls:'kkz-line',text:'利益が出た口座で引かれた税金を、損失が出た口座や繰越損失と相殺して取り戻せます（損益通算・繰越控除）。所得税の分は確定申告のあとに振り込まれ、住民税の分は2027年6月からの住民税が減ります。'}));}
+else if(used<=1&&kuri===0){res.appendChild(h('div',{cls:'kkz-line',text:'特定口座（源泉徴収あり）が1つだけなら、口座の中で利益と損失、配当がすでに相殺されています。損失が残っていなければ、確定申告をしても戻る税金はありません。'}));}
+if(carry>0){res.appendChild(h('div',{cls:'kkz-warn',text:'相殺しきれない損失 '+yen(carry)+' は、確定申告をすれば翌年から3年間繰り越せます。繰り越すには、利益がなかった年も毎年続けて確定申告をする必要があります。'}));}
+res.appendChild(h('div',{cls:'kkz-line',text:'申告すると、その利益・配当は「合計所得金額」に入ります。配偶者や親の扶養、国民健康保険料、医療費の窓口負担に影響することがあるので、戻る税金より損になる場合もあります。扶養に入っている人や国保の人は確かめてから申告してください。'}));
+res.appendChild(h('div',{cls:'kkz-note',text:'NISA口座の損益は、ほかの口座と相殺できず、繰り越しもできません。NISAの分は入れないでください。'}));
+res.appendChild(h('div',{cls:'kkz-note',text:'株・投資信託・ETF・REIT・公社債（上場株式等）の譲渡損益と、申告分離課税にした配当・利子の目安です。復興特別所得税を含みます。外国税額控除や、配当を総合課税にした場合の配当控除は計算していません。'}));}
+function inp(lab,key,ph){return h('label',null,[h('div',{cls:'kkz-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+root.appendChild(h('div',{cls:'kkz-h',text:'株・投資信託の損益通算と繰越控除（2026年分）'}));
+root.appendChild(h('div',{cls:'kkz-grid'},[inp('口座1 売買の損益','a1','例 50万'),inp('口座1 配当・分配金','d1','例 3万'),inp('口座2 売買の損益','a2','例 -30万'),inp('口座2 配当・分配金','d2','例 0'),inp('口座3 売買の損益','a3','なければ空欄'),inp('口座3 配当・分配金','d3','なければ空欄'),inp('前の年までの繰越損失','kuri','例 0')]));
+res=h('div',{cls:'kkz-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/kabu-zeikin/" target="_blank" rel="noopener">まひろつーる「株・投資信託の税金（損益通算・繰越控除）」で開く</a></p><script data-s="kabu-zeikin">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

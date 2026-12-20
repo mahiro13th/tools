@@ -1,0 +1,101 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>医療費の集計（明細書の合計）｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/iryouhi-shuukei/"><base href="https://mahirotools.com/iryouhi-shuukei/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed iryouhi-shuukei'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="kis-root" class="kis"></div>
+<style>
+.kis{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kis *{box-sizing:border-box}
+.kis-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kis-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kis input,.kis select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kis input{text-align:right}
+.kis-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kis-full{grid-column:1 / -1}
+.kis-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kis-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kis-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kis-big div{font-size:.8em;color:var(--sub)}
+.kis-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kis-big b.ok{color:var(--ok)}
+.kis-big b.ng{color:var(--bad)}
+.kis-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kis-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kis-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kis-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kis{padding:12px}.kis-big b{font-size:1.2em}.kis-grid{grid-template-columns:1fr}}
+.kis-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kis-wall.over{background:#fff7f6}.kis-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kis-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kis-tag.ok{background:#e3f3ea;color:var(--ok)}.kis-tag.ng{background:#fde8e6;color:var(--bad)}.kis-tw{overflow-x:auto;margin:10px 0 0}.kis-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kis-tbl th,.kis-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kis-tbl th:first-child,.kis-tbl td:first-child{text-align:left}.kis-tbl th{color:var(--sub)}.kis-rows{display:grid;gap:6px;margin:0 0 10px}.kis-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kis-rh{font-size:.78em;color:var(--sub);font-weight:700}.kis-rn{font-size:.88em;line-height:1.3}.kis-rn span{display:block;font-size:.75em;color:var(--sub)}.kis-det{margin:10px 0 0;font-size:.92em}.kis-det summary{cursor:pointer;color:var(--a);font-weight:700}.kis-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kis-chk{display:flex;align-items:flex-start;font-size:.88em}.kis-res a{color:var(--a)}@media (max-width:420px){.kis-chks{grid-template-columns:1fr}.kis-row{grid-template-columns:1fr 1fr}.kis-rn{grid-column:1 / -1}.kis-rh div:first-child{display:none}}
+.kis-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kis-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kis-root');
+if(!root){return;}
+var KEY='mahirotools-iryouhi-2026';
+var rows=[];
+try{var sv=JSON.parse(localStorage.getItem(KEY)||'[]');if(Object.prototype.toString.call(sv)==='[object Array]'){rows=sv;}}catch(e){rows=[];}
+var st={who:'',where:'',kind:'1',amt:'',hoten:'',inc:''};
+var KIND={'1':'診療・治療','2':'医薬品購入','3':'介護保険サービス','4':'その他の医療費'};
+var res=null,msg=null,list=null,inputs={};
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(rows));}catch(e){}}
+function add(){
+msg.textContent='';
+var who=st.who.trim(),where=st.where.trim(),a=num(st.amt),b=blank(st.hoten)?0:num(st.hoten);
+if(who===''||where===''){msg.textContent='医療を受けた人と、病院・薬局の名前を入れてください。';return;}
+if(isNaN(a)||a<=0){msg.textContent='支払った医療費は、1円以上の数字で入れてください。';return;}
+if(isNaN(b)||b<0){msg.textContent='補てんされる金額は、0以上の数字で入れてください。';return;}
+rows.push({w:who,p:where,k:st.kind,a:Math.round(a),b:Math.round(b)});save();
+st.amt='';st.hoten='';inputs.amt.value='';inputs.hoten.value='';inputs.amt.focus();
+render();}
+function del(i){rows.splice(i,1);save();render();}
+function csv(){
+var q=function(s){return '"'+String(s).replace(/"/g,'""')+'"';};
+var L=[['医療を受けた人','病院・薬局などの名称','医療費の区分','支払った医療費の額','補てんされる金額'].map(q).join(',')];
+for(var i=0;i<rows.length;i++){L.push([q(rows[i].w),q(rows[i].p),q(KIND[rows[i].k]),rows[i].a,rows[i].b].join(','));}
+var blob=new Blob(['﻿'+L.join('\r\n')],{type:'text/csv'});
+var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='iryouhi_2026.csv';document.body.appendChild(a);a.click();
+setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},500);}
+function render(){
+list.textContent='';res.textContent='';
+if(rows.length===0){res.appendChild(h('div',{cls:'kis-note',text:'領収書を1枚ずつ入れると、人と病院・薬局ごとの合計と、医療費控除の額の目安が出ます。入れた内容はこの端末のブラウザの中だけに保存され、どこにも送られません。'}));return;}
+var tb=h('tbody');var A=0,B=0;
+for(var i=0;i<rows.length;i++){(function(i){var r=rows[i];A+=r.a;B+=r.b;
+tb.appendChild(h('tr',null,[h('td',{text:r.w}),h('td',{text:r.p}),h('td',{text:KIND[r.k]}),h('td',{text:yen(r.a)}),h('td',{text:r.b?yen(r.b):'—'}),h('td',null,[h('button',{type:'button',cls:'kis-del','aria-label':'この行を消す',text:'消す',onclick:function(){del(i);}})])]));})(i);}
+list.appendChild(h('div',{cls:'kis-tw'},[h('table',{cls:'kis-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'人'}),h('th',{text:'病院・薬局'}),h('th',{text:'区分'}),h('th',{text:'医療費'}),h('th',{text:'補てん'}),h('th',{text:''})])]),tb])]));
+var g={};var order=[];
+for(var j=0;j<rows.length;j++){var k=rows[j].w+'\u0000'+rows[j].p;if(!g[k]){g[k]={w:rows[j].w,p:rows[j].p,a:0,b:0,n:0};order.push(k);}g[k].a+=rows[j].a;g[k].b+=rows[j].b;g[k].n+=1;}
+var inc=blank(st.inc)?null:num(st.inc);
+var lim=100000;if(inc!==null){if(isNaN(inc)||inc<0){res.appendChild(h('div',{cls:'kis-err',text:'所得は0以上の数字で入れてください。'}));inc=null;}else{lim=Math.min(100000,Math.floor(inc*0.05));}}
+var net=Math.max(0,A-B);var ded=Math.min(2000000,Math.max(0,net-lim));
+res.appendChild(h('div',{cls:'kis-big'},[h('div',null,['医療費の合計（'+rows.length+'件）',h('b',{text:yen(A)})]),h('div',null,['補てんされる金額の合計',h('b',{text:yen(B)})]),h('div',null,['医療費控除の額の目安',h('b',{cls:ded>0?'ok':'',text:yen(ded)})])]));
+res.appendChild(h('div',{cls:'kis-line',text:'医療費 '+yen(A)+' − 補てん '+yen(B)+' − '+(inc===null?'10万円':yen(lim)+'（所得の5%と10万円の少ない方）')+' ＝ '+yen(ded)+(net-lim>2000000?'（上限200万円）':'')}));
+if(ded===0){res.appendChild(h('div',{cls:'kis-warn',text:'今のところ医療費控除の額は0円です。'+(inc===null?'総所得金額等が200万円未満の人は、10万円ではなく所得の5%を超えた分が対象になるので、下の欄に所得を入れてください。':'')}));}
+var gb=h('tbody');for(var m=0;m<order.length;m++){var x=g[order[m]];gb.appendChild(h('tr',null,[h('td',{text:x.w}),h('td',{text:x.p}),h('td',{text:x.n+'件'}),h('td',{text:yen(x.a)}),h('td',{text:x.b?yen(x.b):'—'})]));}
+res.appendChild(h('div',{cls:'kis-lb',style:'margin-top:10px',text:'医療費控除の明細書に写す合計（人と病院・薬局ごと）'}));
+res.appendChild(h('div',{cls:'kis-tw'},[h('table',{cls:'kis-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'人'}),h('th',{text:'病院・薬局'}),h('th',{text:'件数'}),h('th',{text:'医療費'}),h('th',{text:'補てん'})])]),gb])]));
+res.appendChild(h('div',{cls:'kis-hint'},[h('button',{type:'button',cls:'kis-btn',text:'CSVで保存する',onclick:csv}),' ',h('button',{type:'button',cls:'kis-btn',text:'すべて消す',onclick:function(){if(window.confirm('入力した医療費をすべて消します。よろしいですか？')){rows=[];save();render();}}})]));
+res.appendChild(h('div',{cls:'kis-note',text:'控除の額は目安です。所得税がいくら戻るかは「医療費控除の計算」で確かめられます。補てんされる金額（保険金や高額療養費など）は、その給付の対象になった医療費の額までしか差し引きません。この表では入れた額をそのまま差し引いているので、補てんが医療費を上回る行は確かめてください。'}));}
+function field(lab,key,ph,mode){var e=h('input',{type:'text',inputmode:mode||'text',style:mode?'':'text-align:left',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(ev){st[key]=ev.target.value;if(key==='inc'){render();}},onkeydown:function(ev){if(ev.key==='Enter'){if(key!=='inc'){add();}}}});inputs[key]=e;return h('label',null,[h('div',{cls:'kis-lb',text:lab}),e]);}
+var ks=h('select',{'aria-label':'医療費の区分',onchange:function(e){st.kind=e.target.value;}});for(var c in KIND){ks.appendChild(h('option',{value:c,text:KIND[c]}));}
+root.appendChild(h('div',{cls:'kis-h',text:'医療費の集計（2026年分）'}));
+root.appendChild(h('div',{cls:'kis-grid'},[field('医療を受けた人','who','例 本人'),field('病院・薬局などの名前','where','例 ○○クリニック'),
+h('label',null,[h('div',{cls:'kis-lb',text:'医療費の区分'}),ks]),field('支払った医療費（円）','amt','例 3500','numeric'),
+field('補てんされる金額（円）','hoten','保険金など。なければ空欄','numeric')]));
+msg=h('div',{cls:'kis-err-inline',role:'alert',style:'color:#b3261e;font-size:.88em;min-height:1.2em;margin-top:4px'});
+root.appendChild(h('div',{style:'margin-top:8px'},[h('button',{type:'button',cls:'kis-btn',text:'＋ この領収書を追加',onclick:add})]));
+root.appendChild(msg);
+list=h('div');root.appendChild(list);
+root.appendChild(h('div',{cls:'kis-grid',style:'margin-top:10px'},[field('総所得金額等（円・200万円未満の人だけ）','inc','空欄なら10万円で計算','numeric')]));
+res=h('div',{cls:'kis-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/iryouhi-shuukei/" target="_blank" rel="noopener">まひろつーる「医療費の集計（明細書の合計）」で開く</a></p><script data-s="iryouhi-shuukei">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

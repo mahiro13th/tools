@@ -1,0 +1,87 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>住宅ローン控除の計算｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/loan-koujo/"><base href="https://mahirotools.com/loan-koujo/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed loan-koujo'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="klj-root" class="klj"></div>
+<style>
+.klj{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.klj *{box-sizing:border-box}
+.klj-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.klj-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.klj input,.klj select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.klj input{text-align:right}
+.klj-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.klj-full{grid-column:1 / -1}
+.klj-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.klj-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.klj-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.klj-big div{font-size:.8em;color:var(--sub)}
+.klj-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.klj-big b.ok{color:var(--ok)}
+.klj-big b.ng{color:var(--bad)}
+.klj-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.klj-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.klj-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.klj-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.klj{padding:12px}.klj-big b{font-size:1.2em}.klj-grid{grid-template-columns:1fr}}
+.klj-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.klj-wall.over{background:#fff7f6}.klj-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.klj-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.klj-tag.ok{background:#e3f3ea;color:var(--ok)}.klj-tag.ng{background:#fde8e6;color:var(--bad)}.klj-tw{overflow-x:auto;margin:10px 0 0}.klj-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.klj-tbl th,.klj-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.klj-tbl th:first-child,.klj-tbl td:first-child{text-align:left}.klj-tbl th{color:var(--sub)}.klj-rows{display:grid;gap:6px;margin:0 0 10px}.klj-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.klj-rh{font-size:.78em;color:var(--sub);font-weight:700}.klj-rn{font-size:.88em;line-height:1.3}.klj-rn span{display:block;font-size:.75em;color:var(--sub)}.klj-det{margin:10px 0 0;font-size:.92em}.klj-det summary{cursor:pointer;color:var(--a);font-weight:700}.klj-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.klj-chk{display:flex;align-items:flex-start;font-size:.88em}.klj-res a{color:var(--a)}@media (max-width:420px){.klj-chks{grid-template-columns:1fr}.klj-row{grid-template-columns:1fr 1fr}.klj-rn{grid-column:1 / -1}.klj-rh div:first-child{display:none}}
+.klj-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.klj-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('klj-root');
+if(!root){return;}
+var st={year:'2026',kind:'new',type:'zeh',kosodate:'no',loan:'',rate:'0.8',years:'35',month:'4',inc:'',spouse:'none'};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+var LIM={new24:{nintei:[4500,5000,13],zeh:[3500,4500,13],sho:[3000,4000,13],sonota:[0,0,0],sonota23:[2000,2000,10]},new26:{nintei:[4500,5000,13],zeh:[3500,4500,13],sho:[2000,3000,13],sonota:[0,0,0],sonota23:[2000,2000,10]},used24:{nintei:[3000,3000,10],zeh:[3000,3000,10],sho:[3000,3000,10],sonota:[2000,2000,10],sonota23:[2000,2000,10]},used26:{nintei:[3500,4500,13],zeh:[3500,4500,13],sho:[2000,3000,13],sonota:[2000,2000,10],sonota23:[2000,2000,10]}};
+var TN={nintei:'認定長期優良住宅・認定低炭素住宅',zeh:'ZEH水準省エネ住宅',sho:'省エネ基準適合住宅',sonota:'その他の住宅（省エネ基準を満たさない）',sonota23:'その他の住宅（2023年末までに建築確認）'};
+function err(t){res.appendChild(h('div',{cls:'klj-err',text:t}));}
+function bal(P,r,n,k){if(k>=n){return 0;}if(r===0){return P*(n-k)/n;}var a=P*r/(1-Math.pow(1+r,-n));return Math.max(0,P*Math.pow(1+r,k)-a*(Math.pow(1+r,k)-1)/r);}
+function render(){
+res.textContent='';
+if(blank(st.loan)||blank(st.inc)){res.appendChild(h('div',{cls:'klj-note',text:'借入額と年収を入れると、住宅ローン控除で所得税・住民税から戻る額を、1年目から最後の年まで計算します。'}));return;}
+var P=num(st.loan);if(isNaN(P)||P<1000000||P>300000000){err('借入額は100万〜3億円の数字で入れてください（「3500万」のような書き方もできます）。');return;}
+var rt=num(st.rate);if(isNaN(rt)||rt<0||rt>10){err('金利は0〜10の数字（%）で入れてください。');return;}
+var yr=num(st.years);if(isNaN(yr)||yr<10||yr>50||Math.floor(yr)!==yr){err('返済期間は10〜50年の整数で入れてください（住宅ローン控除は返済期間10年以上が条件です）。');return;}
+var inc=num(st.inc);if(isNaN(inc)||inc<0||inc>100000000){err('年収は0以上の数字で入れてください。');return;}
+var key=(st.kind==='new'?'new':'used')+(Number(st.year)>=2026?'26':'24');
+var lm=LIM[key][st.type];var limit=(st.kosodate==='yes'?lm[1]:lm[0])*10000;var period=lm[2];
+var b=base({inc:inc,sha:null,spouse:st.spouse,n1:0,n2:0,other:0});
+if(b.g>20000000){err('合計所得金額が2,000万円を超える年は、住宅ローン控除を受けられません。');return;}
+if(limit===0){res.appendChild(h('div',{cls:'klj-warn',text:'2024年以降に入居する新築の「省エネ基準を満たさない住宅」は、原則として住宅ローン控除の対象外です。2023年末までに建築確認を受けた住宅（または2024年6月30日までに建築された住宅）なら、「その他の住宅（2023年末までに建築確認）」を選んでください。'}));return;}
+var r=rt/100/12;var n=yr*12;var paid=12-Number(st.month);
+var itx=itax(b.ti);var cap5=Math.min(97500,Math.floor(b.ti*0.05));var jcap=Math.min(cap5,b.wari);
+var rows=[];var tot=0;var totI=0;var totJ=0;
+for(var k=0;k<period;k++){var bl=Math.floor(bal(P,r,n,paid+12*k));if(bl<=0){break;}var d=Math.floor(Math.min(bl,limit)*0.007);var fromI=Math.min(d,itx);var fromJ=Math.min(d-fromI,jcap);var fromI2=Math.floor(fromI*1.021);rows.push([Number(st.year)+k,bl,d,fromI2,fromJ,fromI]);tot+=fromI2+fromJ;totI+=fromI2;totJ+=fromJ;}
+var f=rows[0];
+res.appendChild(h('div',{cls:'klj-big'},[h('div',null,['1年目に戻る・減る税金',h('b',{cls:'ok',text:yen(f[3]+f[4])})]),h('div',null,[period+'年間の合計（今の年収が続く場合）',h('b',{text:yen(tot)})]),h('div',null,['1年目の控除額（年末残高×0.7%）',h('b',{text:yen(f[2])})])]));
+res.appendChild(h('div',{cls:'klj-line',text:'借入限度額 '+yen(limit)+'・控除期間 '+period+'年（'+st.year+'年入居・'+(st.kind==='new'?'新築':'中古')+'・'+TN[st.type]+(st.kosodate==='yes'?'・子育て／若者夫婦世帯':'')+'）'}));
+res.appendChild(h('div',{cls:'klj-line',text:'所得税（復興税込み）の目安 '+yen(Math.floor(itx*1.021))+'／住民税から引ける上限 '+yen(jcap)+'（課税所得の5%・最高97,500円まで）'}));
+if(f[2]>f[5]+f[4]){res.appendChild(h('div',{cls:'klj-warn',text:'控除額のうち'+yen(f[2]-f[5]-f[4])+'は、所得税と住民税が足りず使い切れません。年収が低い年や、ふるさと納税・医療費控除などとあわせて使う年は、戻る額が控除額より少なくなります。'}));}
+var tb=h('tbody');for(var i=0;i<rows.length;i++){var q=rows[i];tb.appendChild(h('tr',null,[h('td',{text:q[0]+'年'}),h('td',{text:yen(q[1])}),h('td',{text:yen(q[2])}),h('td',{text:yen(q[3])}),h('td',{text:yen(q[4])})]));}
+tb.appendChild(h('tr',{style:'font-weight:700'},[h('td',{text:'合計'}),h('td',{text:''}),h('td',{text:''}),h('td',{text:yen(totI)}),h('td',{text:yen(totJ)})]));
+res.appendChild(h('div',{cls:'klj-tw'},[h('table',{cls:'klj-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'年'}),h('th',{text:'年末残高'}),h('th',{text:'控除額'}),h('th',{text:'所得税から'}),h('th',{text:'住民税から（翌年度）'})])]),tb])]));
+res.appendChild(h('div',{cls:'klj-hint'},['1年目は確定申告がいります。書類の準備は ',h('a',{href:'../kakutei-junbi/',text:'確定申告の準備チェック'}),'、毎月の返済額は ',h('a',{href:'../loan-hensai/',text:'住宅ローンの返済額シミュレーション'}),' で確かめられます。']));
+res.appendChild(h('div',{cls:'klj-note',text:'2026年分の税金（給与の年収で、社会保険料は年収の15%として計算）と、2026年の税制改正後の住宅ローン控除の決まりで計算した目安です。年末残高は、元利均等返済で入居した月の翌月から返済を始めたとして計算しています。実際の控除額は、金融機関から届く年末残高証明書の金額と、住宅の取得対価のうち少ない方で計算します。ふるさと納税や医療費控除など、ほかの控除があると戻る額が変わります。'}));}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'klj-lb',text:lab}),h('input',{type:'text',inputmode:'decimal',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'klj-lb',text:lab}),s]);}
+var mo=[];for(var m=1;m<=12;m++){mo.push([String(m),m+'月']);}
+root.appendChild(h('div',{cls:'klj-h',text:'住宅ローン控除の計算（2026年の改正対応）'}));
+root.appendChild(h('div',{cls:'klj-grid'},[sel('入居した年','year',[['2024','2024年'],['2025','2025年'],['2026','2026年'],['2027','2027年']]),sel('入居した月','month',mo),sel('新築か中古か','kind',[['new','新築・買取再販'],['used','中古（既存住宅）']]),
+sel('住宅の省エネ性能','type',[['nintei','認定長期優良住宅・認定低炭素住宅'],['zeh','ZEH水準省エネ住宅'],['sho','省エネ基準適合住宅'],['sonota','その他（省エネ基準を満たさない）'],['sonota23','その他（新築で2023年末までに建築確認）']]),
+sel('子育て世帯・若者夫婦世帯','kosodate',[['no','あてはまらない'],['yes','19歳未満の子がいる／夫婦のどちらかが40歳未満']]),
+money('借入額（円）','loan','例 35000000'),money('金利（年・%）','rate','例 0.8'),money('返済期間（年）','years','例 35'),money('年収（給与の額面・円）','inc','例 6000000'),
+sel('配偶者控除','spouse',[['none','受けない'],['koujo','受ける（配偶者の収入が少ない）']])]));
+res=h('div',{cls:'klj-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/loan-koujo/" target="_blank" rel="noopener">まひろつーる「住宅ローン控除の計算」で開く</a></p><script data-s="loan-koujo">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

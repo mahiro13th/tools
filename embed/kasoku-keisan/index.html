@@ -1,0 +1,86 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>加速アイテムの合計時間計算｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/kasoku-keisan/"><base href="https://mahirotools.com/kasoku-keisan/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed kasoku-keisan'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="kka-root" class="kka"></div>
+<style>
+.kka{--a:#7a3e9d;--bg:#fff;--line:#e0d4e8;--sub:#5e5466;--bad:#b3261e;--ok:#1f7a4d;color:#221b27 !important;background:#f8f4fa !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:640px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kka *{box-sizing:border-box}
+.kka-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kka-h2{font-weight:700;font-size:1em;margin:18px 0 8px;padding-top:12px;border-top:1px dashed var(--line)}
+.kka-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kka input{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#221b27;width:100%;min-width:0;min-height:36px;text-align:right}
+.kka-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px}
+.kka-it{display:grid;grid-template-columns:auto 1fr;gap:6px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 8px}
+.kka-it span{font-size:.9em;font-weight:700;white-space:nowrap;min-width:3.6em}
+.kka-cus{display:grid;grid-template-columns:1fr auto 1fr auto;gap:6px;align-items:center;margin-top:8px}
+.kka-cus span{font-size:.85em;color:var(--sub);white-space:nowrap}
+.kka-need{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto;gap:6px;align-items:center}
+.kka-need span{font-size:.85em;color:var(--sub)}
+.kka-btn{font:inherit;font-size:.85em;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--a);cursor:pointer;margin-top:8px}
+.kka-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:10px}
+.kka-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kka-big div{font-size:.8em;color:var(--sub)}
+.kka-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kka-big b.ok{color:var(--ok)}
+.kka-big b.ng{color:var(--bad)}
+.kka-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kka-use{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+.kka-use span{background:#f1e8f6;border-radius:999px;padding:2px 10px;font-size:.88em;font-variant-numeric:tabular-nums}
+.kka-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kka-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kka{padding:12px}.kka-big b{font-size:1.2em}.kka-items{grid-template-columns:1fr 1fr}}
+</style>
+<script>
+(function(){
+var root=document.getElementById('kka-root');
+if(!root){return;}
+var PRE=[1,5,10,15,30,60,180,480,900,1440];
+var cnt={};var cus=[{m:'',n:''},{m:'',n:''}];var need={d:'',h:'',m:''};var res=null;
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，\s]/g,'');if(t===''){return NaN;}return Number(t);}
+function lab(m){if(m%1440===0){return (m/1440)+'日';}if(m%60===0){return (m/60)+'時間';}if(m>60){return Math.floor(m/60)+'時間'+(m%60)+'分';}return m+'分';}
+function dur(m){m=Math.round(m);var d=Math.floor(m/1440);var hh=Math.floor((m%1440)/60);var mm=m%60;var s='';if(d>0){s+=d+'日';}if(hh>0){s+=hh+'時間';}if(mm>0){s+=mm+'分';}return s===''?'0分':s;}
+function inp(val,label,on){return h('input',{type:'text',inputmode:'numeric',value:val,'aria-label':label,oninput:on});}
+function items(){var list=[];var bad='';
+for(var i=0;i<PRE.length;i++){var v=cnt[PRE[i]];if(v===undefined||String(v).trim()===''){continue;}var n=num(v);if(isNaN(n)||n<0||Math.floor(n)!==n){bad=lab(PRE[i])+'の個数は0以上の整数で入れてください。';continue;}if(n>0){list.push({m:PRE[i],n:n});}}
+for(var k=0;k<cus.length;k++){var cm=String(cus[k].m).trim();var cn=String(cus[k].n).trim();if(cm===''){if(cn!==''){bad='自由入力の欄は、分数も入れてください。';}continue;}var mm=num(cm);var nn=cn===''?0:num(cn);if(isNaN(mm)||mm<=0||Math.floor(mm)!==mm){bad='自由入力の分数は1以上の整数で入れてください。';continue;}if(isNaN(nn)||nn<0||Math.floor(nn)!==nn){bad='自由入力の個数は0以上の整数で入れてください。';continue;}if(nn>0){var hit=null;for(var q=0;q<list.length;q++){if(list[q].m===mm){hit=list[q];}}if(hit){hit.n+=nn;}else{list.push({m:mm,n:nn});}}}
+list.sort(function(a,b){return b.m-a.m;});return {list:list,bad:bad};}
+function needMin(){var d=String(need.d).trim();var hh=String(need.h).trim();var mm=String(need.m).trim();if(d===''){if(hh===''){if(mm===''){return null;}}}var a=d===''?0:num(d);var b=hh===''?0:num(hh);var c=mm===''?0:num(mm);if(isNaN(a)||isNaN(b)||isNaN(c)||a<0||b<0||c<0){return NaN;}return Math.ceil(a*1440+b*60+c);}
+function plan(list,T){
+var maxw=0;var pieces=[];for(var i=0;i<list.length;i++){if(list[i].m>maxw){maxw=list[i].m;}var left=list[i].n;var k=1;while(left>0){var t=Math.min(k,left);pieces.push({w:list[i].m*t,idx:i,c:t});left-=t;k*=2;}}
+var L=T+maxw;if(L>400000){return null;}
+var reach=new Uint8Array(L+1);var par=new Int32Array(L+1);reach[0]=1;
+for(var p=0;p<pieces.length;p++){var w=pieces[p].w;for(var s=L;s>=w;s--){if(reach[s]===0){if(reach[s-w]===1){reach[s]=1;par[s]=p;}}}}
+var best=-1;for(var x=T;x<=L;x++){if(reach[x]===1){best=x;break;}}if(best<0){return null;}
+var use=[];for(var u=0;u<list.length;u++){use.push(0);}var y=best;while(y>0){var pc=pieces[par[y]];use[pc.idx]+=pc.c;y-=pc.w;}
+return {sum:best,use:use};}
+function render(){
+res.textContent='';var it=items();if(it.bad){res.appendChild(h('div',{cls:'kka-err',text:it.bad}));}
+var total=0;var n=0;for(var i=0;i<it.list.length;i++){total+=it.list[i].m*it.list[i].n;n+=it.list[i].n;}
+var T=needMin();
+if(n===0){res.appendChild(h('div',{cls:'kka-note',text:'持っている加速アイテムの個数を入れると、合計の時間を計算します。'}));return;}
+var big=[h('div',null,[document.createTextNode('加速の合計'),h('b',{text:dur(total)})])];
+if(T!==null){if(isNaN(T)){res.appendChild(h('div',{cls:'kka-err',text:'必要な時間は0以上の数で入れてください。'}));}else{var diff=total-T;big.push(h('div',null,[document.createTextNode(diff>=0?'必要な時間に対して':'必要な時間まで'),h('b',{cls:diff>=0?'ok':'ng',text:diff>=0?'足ります（'+dur(diff)+'余る）':dur(-diff)+'足りない'})]));}}
+res.appendChild(h('div',{cls:'kka-big'},big));
+res.appendChild(h('div',{cls:'kka-line',text:'アイテム '+n.toLocaleString('ja-JP')+'個、合計 '+total.toLocaleString('ja-JP')+'分（'+(Math.round(total/60*10)/10).toLocaleString('ja-JP')+'時間）。'}));
+if(T!==null){if(!isNaN(T)){if(T>0){if(total>=T){var pl=plan(it.list,T);
+if(pl){var box=h('div',{cls:'kka-use'});for(var j=0;j<it.list.length;j++){if(pl.use[j]>0){box.appendChild(h('span',{text:lab(it.list[j].m)+' ×'+pl.use[j]}));}}
+res.appendChild(h('div',{cls:'kka-h2',text:'無駄がいちばん少ない使い方'}));res.appendChild(box);
+res.appendChild(h('div',{cls:'kka-line',text:pl.sum===T?'使う合計は '+dur(pl.sum)+'。必要な時間とぴったり同じで、無駄が出ません。':'使う合計は '+dur(pl.sum)+'。必要な時間より '+dur(pl.sum-T)+' 多いだけで済みます。'}));
+res.appendChild(h('div',{cls:'kka-note',text:'ゲームの中で残り時間が減っていくので、実際に使うときは大きいものから順に使い、最後に残り時間を見て小さいもので調整すると、ここでの計算どおりになります。'}));}
+else{res.appendChild(h('div',{cls:'kka-note',text:'必要な時間が長すぎるため、使い方の組み合わせは省略しました。合計の時間は上のとおりです。'}));}}}}}}
+function cell(m){return h('label',{cls:'kka-it'},[h('span',{text:lab(m)}),inp(cnt[m]===undefined?'':cnt[m],lab(m)+'の個数',function(e){cnt[m]=e.target.value;render();})]);}
+function build(){
+root.textContent='';
+root.appendChild(h('div',{cls:'kka-h',text:'加速アイテムの合計時間計算'}));
+root.appendChild(h('div',{cls:'kka-lb',text:'持っている加速アイテムの個数'}));
+var g=h('div',{cls:'kka-items'});for(var i=0;i<PRE.length;i++){g.appendChild(cell(PRE[i]));}root.appendChild(g);
+root.appendChild(h('div',{cls:'kka-lb',text:'ほかの時間のアイテム（自由入力）',style:'margin-top:10px'}));
+for(var k=0;k<cus.length;k++){(function(k){root.appendChild(h('div',{cls:'kka-cus'},[inp(cus[k].m,'自由入力'+(k+1)+'の分数',function(e){cus[k].m=e.target.value;render();}),h('span',{text:'分 ×'}),inp(cus[k].n,'自由入力'+(k+1)+'の個数',function(e){cus[k].n=e.target.value;render();}),h('span',{text:'個'})]));})(k);}
+root.appendChild(h('div',{cls:'kka-h2',text:'必要な時間（任意）'}));
+root.appendChild(h('div',{cls:'kka-need'},[inp(need.d,'必要な日数',function(e){need.d=e.target.value;render();}),h('span',{text:'日'}),inp(need.h,'必要な時間数',function(e){need.h=e.target.value;render();}),h('span',{text:'時間'}),inp(need.m,'必要な分数',function(e){need.m=e.target.value;render();}),h('span',{text:'分'})]));
+root.appendChild(h('div',{cls:'kka-note',text:'建築や研究の残り時間を入れると、足りるかどうかと、無駄の少ない使い方を出します。'}));
+res=h('div',{cls:'kka-res','aria-live':'polite'});root.appendChild(res);
+root.appendChild(h('button',{cls:'kka-btn',type:'button',text:'入力を全部消す',onclick:function(){cnt={};cus=[{m:'',n:''},{m:'',n:''}];need={d:'',h:'',m:''};build();}}));
+render();}
+build();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/kasoku-keisan/" target="_blank" rel="noopener">まひろつーる「加速アイテムの合計時間計算」で開く</a></p><script data-s="kasoku-keisan">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

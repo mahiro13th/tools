@@ -1,0 +1,74 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>年収から家賃の目安｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/yachin-meyasu/"><base href="https://mahirotools.com/yachin-meyasu/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed yachin-meyasu'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="kym-root" class="kym"></div>
+<style>
+.kym{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kym *{box-sizing:border-box}
+.kym-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kym-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kym input,.kym select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kym input{text-align:right}
+.kym-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kym-full{grid-column:1 / -1}
+.kym-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kym-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kym-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kym-big div{font-size:.8em;color:var(--sub)}
+.kym-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kym-big b.ok{color:var(--ok)}
+.kym-big b.ng{color:var(--bad)}
+.kym-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kym-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kym-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kym-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kym{padding:12px}.kym-big b{font-size:1.2em}.kym-grid{grid-template-columns:1fr}}
+.kym-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kym-wall.over{background:#fff7f6}.kym-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kym-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kym-tag.ok{background:#e3f3ea;color:var(--ok)}.kym-tag.ng{background:#fde8e6;color:var(--bad)}.kym-tw{overflow-x:auto;margin:10px 0 0}.kym-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kym-tbl th,.kym-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kym-tbl th:first-child,.kym-tbl td:first-child{text-align:left}.kym-tbl th{color:var(--sub)}.kym-rows{display:grid;gap:6px;margin:0 0 10px}.kym-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kym-rh{font-size:.78em;color:var(--sub);font-weight:700}.kym-rn{font-size:.88em;line-height:1.3}.kym-rn span{display:block;font-size:.75em;color:var(--sub)}.kym-det{margin:10px 0 0;font-size:.92em}.kym-det summary{cursor:pointer;color:var(--a);font-weight:700}.kym-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kym-chk{display:flex;align-items:flex-start;font-size:.88em}.kym-res a{color:var(--a)}@media (max-width:420px){.kym-chks{grid-template-columns:1fr}.kym-row{grid-template-columns:1fr 1fr}.kym-rn{grid-column:1 / -1}.kym-rh div:first-child{display:none}}
+.kym-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kym-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kym-root');
+if(!root){return;}
+var st={inc:'',sha:'',rent:''};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+function err(t){res.appendChild(h('div',{cls:'kym-err',text:t}));}
+function tedori(inc,sha){var s=sha===null?Math.floor(inc*0.15):sha;var b=base({inc:inc,sha:s,spouse:'none',n1:0,n2:0,other:0});var itx=Math.floor(itax(b.ti)*1.021);var jm=b.g<=450000?0:b.wari+5000;return Math.max(0,inc-s-itx-jm);}
+function man(v){return (Math.round(v/1000)/10).toLocaleString('ja-JP')+'万円';}
+function rentFloor(v){return Math.floor(v/1000)*1000;}
+function render(){
+res.textContent='';
+if(blank(st.inc)){
+if(!blank(st.rent)){var r0=num(st.rent);if(isNaN(r0)||r0<=0){err('家賃は1円以上の数字で入れてください。');return;}
+var need=Math.ceil(r0*12/0.3);var lo=0,hi=100000000;for(var i=0;i<60;i++){var mid=(lo+hi)/2;if(tedori(mid,null)>=need){hi=mid;}else{lo=mid;}}
+res.appendChild(h('div',{cls:'kym-big'},[h('div',null,['手取りの30%で払うのに必要な年収（額面）',h('b',{text:'約'+man(hi)})]),h('div',null,['入居審査の目安（家賃×36）',h('b',{text:'約'+man(r0*36)})])]));
+res.appendChild(h('div',{cls:'kym-line',text:'家賃'+yen(r0)+'を、手取りの30%以内で払うには手取り年'+man(need)+'（月'+man(need/12)+'）が必要です。社会保険料を年収の15%、独身で扶養なしとして計算しています。'}));
+res.appendChild(h('div',{cls:'kym-note',text:'入居審査では「家賃は額面の月収の3分の1まで（年収の36分の1）」を目安にする管理会社や保証会社が多いとされます。審査に通る額と、無理なく払える額は別なので、手取りから考えるのがおすすめです。'}));return;}
+res.appendChild(h('div',{cls:'kym-note',text:'年収（額面）を入れると、手取りから無理なく払える家賃の目安を計算します。住みたい部屋の家賃だけを入れると、必要な年収が分かります。'}));return;}
+var inc=num(st.inc);if(isNaN(inc)||inc<=0){err('年収は1円以上の数字で入れてください（「400万」のような書き方もできます）。');return;}
+var sha=blank(st.sha)?null:num(st.sha);if(sha!==null){if(isNaN(sha)||sha<0){err('社会保険料は0以上の数字で入れてください。');return;}}
+var net=tedori(inc,sha);var nm=net/12;
+res.appendChild(h('div',{cls:'kym-big'},[h('div',null,['無理なく払える家賃（手取りの25%）',h('b',{cls:'ok',text:yen(rentFloor(nm*0.25))})]),h('div',null,['がんばれば払える家賃（手取りの30%）',h('b',{text:yen(rentFloor(nm*0.30))})]),h('div',null,['入居審査の目安の上限（年収÷36）',h('b',{text:yen(rentFloor(inc/36))})])]));
+res.appendChild(h('div',{cls:'kym-line',text:'手取りの目安：年'+man(net)+'（12で割ると月'+yen(Math.floor(nm))+'）'+(sha===null?'。社会保険料は年収の15%で仮に計算':'')+'。'}));
+var tb=h('tbody');var ps=[20,25,30,35];for(var i=0;i<ps.length;i++){var v=rentFloor(nm*ps[i]/100);tb.appendChild(h('tr',null,[h('td',{text:'手取りの'+ps[i]+'%'}),h('td',{text:yen(v)}),h('td',{text:yen(Math.floor(nm)-v)}),h('td',{text:'約'+man(v*4.5)})]));}
+res.appendChild(h('div',{cls:'kym-tw'},[h('table',{cls:'kym-tbl'},[h('thead',null,[h('tr',null,[h('th',{text:'家賃の割合'}),h('th',{text:'家賃'}),h('th',{text:'家賃を払った残り（月）'}),h('th',{text:'初期費用の目安'})])]),tb])]));
+if(!blank(st.rent)){var r=num(st.rent);if(!isNaN(r)){if(r>0){var p=Math.round(r/nm*1000)/10;res.appendChild(h('div',{cls:p>30?'kym-warn':'kym-line',text:'家賃'+yen(r)+'は、手取りの月額の約'+p+'%です。'+(p>30?'30%を超えると、貯金や急な出費に回すお金が少なくなりやすいです。':(r>inc/36?'手取りの割合は30%以内ですが、年収÷36を超えているので、入居審査で保証会社の審査が厳しくなることがあります。':'無理のない範囲です。'))}));}}}
+res.appendChild(h('div',{cls:'kym-hint'},['敷金・礼金・仲介手数料などを入れた正確な初期費用は ',h('a',{href:'../chintai-shoki/',text:'賃貸の初期費用の計算'}),' で、手取りのくわしい内訳は ',h('a',{href:'../nenshu-tedori/',text:'年収の手取りの計算'}),' で確かめられます。']));
+res.appendChild(h('div',{cls:'kym-note',text:'独身・扶養なしの会社員として、2026年分の税金の決まりで手取りを計算した目安です。ボーナスも12で割って月の手取りに含めています。ボーナスが多い人は、毎月の給与の手取りで考えると安心です。初期費用の目安は家賃の4.5か月分で計算しています。'}));}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'kym-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+root.appendChild(h('div',{cls:'kym-h',text:'年収から家賃の目安を計算'}));
+root.appendChild(h('div',{cls:'kym-grid'},[money('年収（額面・円）','inc','例 4000000'),money('社会保険料（円・分かれば）','sha','空欄なら年収の15%'),money('住みたい部屋の家賃（円・任意）','rent','例 80000')]));
+res=h('div',{cls:'kym-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/yachin-meyasu/" target="_blank" rel="noopener">まひろつーる「年収から家賃の目安」で開く</a></p><script data-s="yachin-meyasu">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:document.documentElement.scrollHeight},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

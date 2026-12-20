@@ -1,0 +1,113 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>有給消化の計算ツール｜退職日から最終出勤日を逆算（土日・祝日対応）｜まひろつーる</title><meta name="description" content="退職日と有給休暇の残り日数から、最終出勤日と有給消化の開始日を逆算する無料ツール。土日・祝日（2026〜2028年）・年末年始を除いて数え、退職を伝える目安の日、有給1日あたりの金額も分かります。"><link rel="canonical" href="https://mahirotools.com/yukyu-shouka/"><meta property="og:title" content="有給消化の計算ツール｜退職日から最終出勤日を逆算（土日・祝日対応）｜まひろつーる"><meta property="og:description" content="退職日と有給休暇の残り日数から、最終出勤日と有給消化の開始日を逆算する無料ツール。土日・祝日（2026〜2028年）・年末年始を除いて数え、退職を伝える目安の日、有給1日あたりの金額も分かります。"><meta property="og:url" content="https://mahirotools.com/yukyu-shouka/"><meta property="og:site_name" content="まひろつーる"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="https://mahirotools.com/img/yukyu-shouka.jpg"><link rel="stylesheet" href="../style.css"><link rel="icon" href="../favicon.svg" type="image/svg+xml"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7');</script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7625080695161072" crossorigin="anonymous"></script><script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "有給消化の計算ツール｜退職日から最終出勤日を逆算（土日・祝日対応）", "description": "退職日と有給休暇の残り日数から、最終出勤日と有給消化の開始日を逆算する無料ツール。土日・祝日（2026〜2028年）・年末年始を除いて数え、退職を伝える目安の日、有給1日あたりの金額も分かります。", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "inLanguage": "ja", "url": "https://mahirotools.com/yukyu-shouka/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "会社は有給消化を断れますか？", "acceptedAnswer": {"@type": "Answer", "text": "有給休暇を使うのは働く人の権利で、会社は原則として断れません。会社には時季を変えてもらう権利（時季変更権）がありますが、退職日より後に変えることはできないので、退職前の有給消化は認められるのがふつうです。"}}, {"@type": "Question", "name": "使いきれない有給は買い取ってもらえますか？", "acceptedAnswer": {"@type": "Answer", "text": "会社に買い取る義務はありません。就業規則に決まりがあるか、会社と相談して決めます。買い取ってもらえない場合に備えて、使いきれる日程で退職日を決めると損をしません。"}}, {"@type": "Question", "name": "民法の「2週間前」とは？", "acceptedAnswer": {"@type": "Answer", "text": "期間の定めのない雇用（正社員など）は、退職を申し出てから2週間たつと辞められると民法で決まっています。ただ、引き継ぎや有給消化の相談を考えると、1か月以上前に伝えるほうが円満に辞めやすくなります。"}}]}]</script></head><body><header class="site"><div class="wrap"><a class="logo" href="../">まひろつーる</a><nav><a href="../#tools">ツール一覧</a><a href="../about/">運営者</a></nav></div></header><main class="wrap"><p class="crumb"><a href="../">ホーム</a> ＞ <a href="../money/">お金・税金</a> ＞ <a href="../money/nenkin/">転職・退職・年金</a> ＞ 有給消化と最終出勤日の計算</p><h1>有給消化の計算ツール｜退職日から最終出勤日を逆算（土日・祝日対応）</h1><p class="prnote">このページには広告（アフィリエイトリンク）が含まれます。</p><p class="lead">退職日と、残っている有給休暇の日数から、最終出勤日と有給消化の開始日を逆算します。土日・祝日（2026〜2028年）・年末年始を除いて数えるので、カレンダーを数え直す必要はありません。退職を伝える目安の日と、有給1日あたりの金額も分かります。</p>
+<div id="kyk-root" class="kyk"></div>
+<style>
+.kyk{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kyk *{box-sizing:border-box}
+.kyk-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kyk-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kyk input,.kyk select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kyk input{text-align:right}
+.kyk-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kyk-full{grid-column:1 / -1}
+.kyk-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kyk-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kyk-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kyk-big div{font-size:.8em;color:var(--sub)}
+.kyk-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kyk-big b.ok{color:var(--ok)}
+.kyk-big b.ng{color:var(--bad)}
+.kyk-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kyk-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kyk-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kyk-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kyk{padding:12px}.kyk-big b{font-size:1.2em}.kyk-grid{grid-template-columns:1fr}}
+.kyk-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kyk-wall.over{background:#fff7f6}.kyk-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kyk-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kyk-tag.ok{background:#e3f3ea;color:var(--ok)}.kyk-tag.ng{background:#fde8e6;color:var(--bad)}.kyk-tw{overflow-x:auto;margin:10px 0 0}.kyk-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kyk-tbl th,.kyk-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kyk-tbl th:first-child,.kyk-tbl td:first-child{text-align:left}.kyk-tbl th{color:var(--sub)}.kyk-rows{display:grid;gap:6px;margin:0 0 10px}.kyk-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kyk-rh{font-size:.78em;color:var(--sub);font-weight:700}.kyk-rn{font-size:.88em;line-height:1.3}.kyk-rn span{display:block;font-size:.75em;color:var(--sub)}.kyk-det{margin:10px 0 0;font-size:.92em}.kyk-det summary{cursor:pointer;color:var(--a);font-weight:700}.kyk-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kyk-chk{display:flex;align-items:flex-start;font-size:.88em}.kyk-res a{color:var(--a)}@media (max-width:420px){.kyk-chks{grid-template-columns:1fr}.kyk-row{grid-template-columns:1fr 1fr}.kyk-rn{grid-column:1 / -1}.kyk-rh div:first-child{display:none}}
+.kyk-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kyk-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kyk-root');
+if(!root){return;}
+var st={end:'',days:'',off:'ss',hol:'yes',nen:'yes',pay:'',work:'20'};
+var res=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+var HOL='2026-01-01 2026-01-12 2026-02-11 2026-02-23 2026-03-20 2026-04-29 2026-05-03 2026-05-04 2026-05-05 2026-05-06 2026-07-20 2026-08-11 2026-09-21 2026-09-22 2026-09-23 2026-10-12 2026-11-03 2026-11-23 2027-01-01 2027-01-11 2027-02-11 2027-02-23 2027-03-22 2027-04-29 2027-05-03 2027-05-04 2027-05-05 2027-07-19 2027-08-11 2027-09-20 2027-09-23 2027-10-11 2027-11-03 2027-11-23 2028-01-01 2028-01-10 2028-02-11 2028-02-23 2028-03-20 2028-04-29 2028-05-03 2028-05-04 2028-05-05 2028-07-17 2028-08-11 2028-09-18 2028-09-22 2028-10-09 2028-11-03 2028-11-23';
+var WD=['日','月','火','水','木','金','土'];
+function p2(n){return n<10?'0'+n:''+n;}
+function key(d){return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate());}
+function fmt(d){return d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日（'+WD[d.getDay()]+'）';}
+function isOff(d){var w=d.getDay();if(w===0){return true;}if(w===6){if(st.off==='ss'){return true;}}if(st.hol==='yes'){if(HOL.indexOf(key(d))>=0){return true;}}if(st.nen==='yes'){var m=d.getMonth(),t=d.getDate();if(m===11){if(t>=29){return true;}}if(m===0){if(t<=3){return true;}}}return false;}
+function parse(s){var m=/^(\d{4})[-\/年](\d{1,2})[-\/月](\d{1,2})日?$/.exec(String(s).trim());if(!m){return null;}var d=new Date(Number(m[1]),Number(m[2])-1,Number(m[3]));return d.getMonth()===Number(m[2])-1?d:null;}
+function err(t){res.appendChild(h('div',{cls:'kyk-err',text:t}));}
+function render(){
+res.textContent='';
+if(blank(st.end)){res.appendChild(h('div',{cls:'kyk-note',text:'退職日（会社に在籍する最後の日）と、残っている有給休暇の日数を入れると、最終出勤日と有給消化の期間を計算します。'}));return;}
+var e=parse(st.end);if(!e){err('退職日は「2027-03-31」の形で選んでください。');return;}
+var n=blank(st.days)?0:num(st.days);if(isNaN(n)||n<0||n>60||Math.floor(n)!==n){err('有給の残り日数は0〜60の整数で入れてください（半日分は切り捨ててください）。');return;}
+var d=new Date(e.getTime()),used=0,first=null;
+while(used<n){if(!isOff(d)){used++;first=new Date(d.getTime());}d.setDate(d.getDate()-1);}
+while(isOff(d)){d.setDate(d.getDate()-1);}
+var last=d;var kids=[h('div',null,['最終出勤日',h('b',{text:fmt(last)})])];
+if(n>0){kids.push(h('div',null,['有給消化の期間',h('b',{text:fmt(first)+'〜'})]));}
+res.appendChild(h('div',{cls:'kyk-big'},kids));
+var tell=new Date(last.getTime());tell.setMonth(tell.getMonth()-1);var law=new Date(e.getTime());law.setDate(law.getDate()-14);
+var tb=h('table',{cls:'kyk-tbl'});function row(x,y){tb.appendChild(h('tr',null,[h('td',{text:x}),h('td',{text:y})]));}
+row('退職日（在籍の最後の日）',fmt(e));row('有給消化の日数',n+'日（休みの日は数えません）');
+if(n>0){var cal=Math.round((e-first)/864e5)+1;row('有給の初日から退職日まで',cal+'日間');}
+row('退職を伝える目安（引き継ぎ1か月）',fmt(tell)+'ごろまで');row('法律上の最終期限（退職日の2週間前）',fmt(law));
+res.appendChild(h('div',{cls:'kyk-tw'},[tb]));
+if(!blank(st.pay)){var pay=num(st.pay),wk=num(st.work);if(isNaN(pay)||pay<0||isNaN(wk)||wk<=0||wk>31){err('月給と1か月の出勤日数は数字で入れてください。');}else{var day=Math.round(pay/wk);res.appendChild(h('div',{cls:'kyk-line'},['有給1日あたりの賃金は約 ',h('b',{text:yen(day)}),'、残りの有給',n+'日分で約 ',h('b',{text:yen(day*n)}),' です。使わずに辞めると、この分を受け取れません。']));}}
+if(e.getDate()!==new Date(e.getFullYear(),e.getMonth()+1,0).getDate()){res.appendChild(h('div',{cls:'kyk-line'},['退職日が月末ではありません。月末より前に辞めると、その月は国民年金・国民健康保険に自分で入ることになります。',h('a',{href:'../taishoku-hi/',text:'退職日による社会保険料の違い'}),'で確かめられます。']));}
+res.appendChild(h('div',{cls:'kyk-note',text:'休みの曜日・祝日（2026〜2028年）・年末年始（12月29日〜1月3日）を除いた日を、有給の日として退職日から逆に数えています。会社の休日カレンダーと違う場合は、設定を変えてください。'}));}
+function money(lab,key,ph){return h('label',null,[h('div',{cls:'kyk-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kyk-lb',text:lab}),s]);}
+root.appendChild(h('div',{cls:'kyk-h',text:'有給消化と最終出勤日の計算'}));
+root.appendChild(h('div',{cls:'kyk-grid'},[h('label',null,[h('div',{cls:'kyk-lb',text:'退職日'}),h('input',{type:'date','aria-label':'退職日',min:'2026-01-01',max:'2028-12-31',oninput:function(e){st.end=e.target.value;render();}})]),money('有給の残り日数','days','例 20'),
+sel('休みの曜日','off',[['ss','土日'],['s','日曜だけ']]),sel('祝日','hol',[['yes','休み'],['no','出勤日']]),sel('年末年始（12/29〜1/3）','nen',[['yes','休み'],['no','出勤日']]),money('月給（額面・任意）','pay','例 28万'),money('1か月の出勤日数','work','20')]));
+res=h('div',{cls:'kyk-res','aria-live':'polite'});root.appendChild(res);
+render();
+})();
+</script>
+
+<h2>計算例：2027年3月31日に辞めて、有給が20日残っている場合</h2>
+<div class="tbl"><table>
+<tbody>
+<tr><th>退職日</th><td>2027年3月31日（水）</td></tr>
+<tr><th>有給消化の期間</th><td>2027年3月3日（水）〜3月31日（水）</td></tr>
+<tr><th>最終出勤日</th><td>2027年3月2日（火）</td></tr>
+<tr><th>退職を伝える目安</th><td>2027年2月2日（火）ごろまで</td></tr>
+</tbody></table></div>
+<p>土日休みで、3月22日（春分の日の振替休日）を休みとして数えています。有給20日を使うと、在籍の最後の約1か月はまるごと休みになります。月給28万円・月20日出勤なら、有給1日は約14,000円、20日分で約28万円です。</p>
+<h2>有給休暇は何日もらえる？（フルタイムの場合）</h2>
+<div class="tbl"><table>
+<thead><tr><th>勤続年数</th><th>6か月</th><th>1年6か月</th><th>2年6か月</th><th>3年6か月</th><th>4年6か月</th><th>5年6か月</th><th>6年6か月以上</th></tr></thead>
+<tbody><tr><th>付与日数</th><td>10日</td><td>11日</td><td>12日</td><td>14日</td><td>16日</td><td>18日</td><td>20日</td></tr></tbody></table></div>
+<p>週5日（または週30時間以上）働く人の、労働基準法で決まっている日数です。有給は2年で時効になるので、前の年の残りと合わせて最大40日まで持てます。給与明細や勤怠システムで、今の残り日数を確かめてください。</p>
+<h2>有給消化で辞めるときの流れ</h2>
+<ol>
+<li><b>退職日と最終出勤日を決める</b>：このツールで、有給を使い切れる最終出勤日を出します</li>
+<li><b>上司に伝える</b>：引き継ぎを考えて、最終出勤日の1か月前くらいまでに伝えるのが一般的です（会社の就業規則も確かめます）</li>
+<li><b>有給の申請をする</b>：最終出勤日の翌日から退職日までを、有給として申請します</li>
+<li><b>引き継ぎと返却物</b>：最終出勤日までに引き継ぎを終え、保険証（資格確認書）・社員証などを返します</li>
+<li><b>退職後の書類を受け取る</b>：離職票・源泉徴収票・年金手帳（基礎年金番号の通知）などが届くかを確かめます</li>
+</ol>
+<h2>よくある質問</h2>
+<h3>会社は有給消化を断れますか？</h3>
+<p>有給休暇を使うのは働く人の権利で、会社は原則として断れません。会社には時季を変えてもらう権利（時季変更権）がありますが、退職日より後に変えることはできないので、退職前の有給消化は認められるのがふつうです。</p>
+<h3>使いきれない有給は買い取ってもらえますか？</h3>
+<p>会社に買い取る義務はありません。就業規則に決まりがあるか、会社と相談して決めます。買い取ってもらえない場合に備えて、使いきれる日程で退職日を決めると損をしません。</p>
+<h3>民法の「2週間前」とは？</h3>
+<p>期間の定めのない雇用（正社員など）は、退職を申し出てから2週間たつと辞められると民法で決まっています。ただ、引き継ぎや有給消化の相談を考えると、1か月以上前に伝えるほうが円満に辞めやすくなります。</p>
+<div class="note">祝日は内閣府が発表した2026年・2027年の祝日と、法律で決まる2028年の祝日（春分・秋分の日は国立天文台の暦要項による予定日）で数えています。会社独自の休み（夏休み・創立記念日など）は数えていないので、休日の設定を会社のカレンダーに合わせて使ってください。</div>
+<section class="shop"><h2>楽天市場で探す<span class="pr">広告</span></h2><ul><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E7%25A2%25BA%25E5%25AE%259A%25E7%2594%25B3%25E5%2591%258A%2520%25E6%259C%25AC%2F" target="_blank" rel="sponsored noopener">確定申告の本</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E5%25AE%25B6%25E8%25A8%2588%25E7%25B0%25BF%2F" target="_blank" rel="sponsored noopener">家計簿・マネーノート</a></li><li><a href="https://hb.afl.rakuten.co.jp/hgc/3e551f1a.be8bb4de.3e551f1b.73b562e0/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F&amp;m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%25E9%259B%25BB%25E5%258D%2593%2520%25E5%25A4%25A7%25E5%259E%258B%2F" target="_blank" rel="sponsored noopener">大きな数字の電卓</a></li></ul></section><details class="embed"><summary>このツールをブログ・サイトに貼る（無料）</summary><p>下のコードを、ブログの記事やサイトの HTML にそのまま貼ると、このツールを記事の中で使えます。登録や連絡は要りません。出典のリンクは消さずにお使いください。</p><textarea readonly rows="5" aria-label="貼り付け用のコード" onclick="this.select()">&lt;iframe id=&quot;mt-yukyu-shouka&quot; src=&quot;https://mahirotools.com/embed/yukyu-shouka/&quot; title=&quot;有給消化と最終出勤日の計算&quot; style=&quot;width:100%;height:760px;border:0&quot; loading=&quot;lazy&quot;&gt;&lt;/iframe&gt;&lt;p style=&quot;font-size:12px;text-align:right;margin:4px 0 0&quot;&gt;出典：&lt;a href=&quot;https://mahirotools.com/yukyu-shouka/&quot;&gt;有給消化と最終出勤日の計算（まひろつーる）&lt;/a&gt;&lt;/p&gt;&lt;script&gt;addEventListener(&#x27;message&#x27;,function(e){if(e.origin===&#x27;https://mahirotools.com&#x27;){var d=e.data||{};var f=document.getElementById(&#x27;mt-&#x27;+d.mt);if(f){f.style.height=(d.h+20)+&#x27;px&#x27;}}})&lt;/script&gt;</textarea><button type="button" onclick="var a=this.previousElementSibling;a.select();navigator.clipboard.writeText(a.value);this.textContent='コピーしました'">コードをコピー</button></details><section class="related"><h2>あわせて使うと便利なツール</h2><ul><li><a href="../taishoku-hi/">退職日と社会保険料の計算</a>：退職日による社会保険料の違い</li><li><a href="../shitsugyou-hoken/">失業保険（基本手当）の計算</a>：失業保険の金額</li><li><a href="../taishokukin-zeikin/">退職金の税金計算</a>：退職金の税金</li></ul></section><section class="related"><h2>同じ分類のツール（転職・退職・年金）</h2><ul class="others"><li><a href="../tenshoku-tedori/">転職したら手取りはいくら変わる？</a></li><li><a href="../taishoku-hi/">退職日と社会保険料の計算</a></li><li><a href="../shitsugyou-hoken/">失業保険（基本手当）の計算</a></li><li><a href="../taishokukin-zeikin/">退職金の税金計算</a></li><li><a href="../nenkin-tedori/">年金の手取り計算</a></li></ul></section><section class="related"><h2>ほかの分類から探す</h2><ul class="chips"><li><a href="../money/kakutei/">お金・税金：確定申告・控除<small>12本</small></a></li><li><a href="../money/tedori/">お金・税金：給料・手取り・扶養<small>7本</small></a></li><li><a href="../money/kosodate/">お金・税金：子育て・医療<small>3本</small></a></li><li><a href="../money/jigyou/">お金・税金：副業・個人事業<small>6本</small></a></li><li><a href="../money/loan/">お金・税金：住宅ローン<small>4本</small></a></li><li><a href="../money/fuyasu/">お金・税金：投資・節約・ポイント<small>7本</small></a></li><li><a href="../kurashi/">暮らし・住まい<small>6本</small></a></li><li><a href="../keiba/">競馬<small>7本</small></a></li><li><a href="../game/">ゲーム<small>4本</small></a></li><li><a href="../soccer/">サッカー観戦<small>2本</small></a></li><li><a href="../tennis/">テニス観戦<small>1本</small></a></li></ul></section></main><footer class="site"><div class="wrap"><a href="../">ホーム</a><a href="../about/">運営者情報</a><a href="../privacy/">プライバシーポリシー</a><p>計算結果は目安です。実際の税額・手取り・払戻・排出率・試合日時は、公的機関や公式の情報で確かめてください。</p><p>このサイトの計算ツールと解説文は、生成AI（Claude）を使って作成し、計算例と公的な資料で確かめたうえで公開しています。</p><p>© 2026 まひろつーる</p></div></footer></body></html>
