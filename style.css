@@ -69,6 +69,12 @@ footer.site p{margin:.6em 0 0}
 .find .roles span{font-size:.82em;color:var(--sub);margin-right:4px}
 .hit{font-size:.88em;color:var(--sub);margin:10px 0 0;min-height:1.4em}
 .pick{margin:26px 0 0}
+.quick{margin:14px 0 4px;padding:12px 14px;border:2px solid var(--a);border-radius:12px}
+.quick h2{font-size:1em;border:0;padding:0;margin:0 0 8px}
+.quick ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px}
+.quick a{display:block;padding:10px 12px;border-radius:8px;background:var(--a);color:#fff;font-weight:700;text-decoration:none;line-height:1.35}
+.quick a:hover{opacity:.88}
+.filtering .quick{display:none}
 .pick h2,.sub h3{border:0;padding:0;margin:0 0 8px}
 .pick h2{font-size:1.05em}
 .pick h2 small{font-weight:400;color:var(--sub);font-size:.82em;margin-left:6px}
