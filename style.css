@@ -19,6 +19,8 @@ h3{font-size:1.02em;margin:1.4em 0 .3em}
 .prnote{color:var(--sub);font-size:.78em;margin:-.3em 0 .8em}
 .note{font-size:.88em;color:var(--sub);background:var(--soft);border-radius:8px;padding:10px 12px}
 .tbl{overflow-x:auto;margin:.6em 0 1em}
+.tbl.long td,.tbl.long th{white-space:normal;text-align:left;vertical-align:top}
+.tbl.long th:first-child{width:27%}.tbl.long th:last-child,.tbl.long td:last-child{width:29%}
 .tbl table{border-collapse:collapse;width:100%;font-size:.92em;font-variant-numeric:tabular-nums}
 .tbl caption{text-align:left;font-weight:700;margin:0 0 .4em}
 .tbl th,.tbl td{border:1px solid var(--line);padding:6px 8px;text-align:right;white-space:nowrap}
