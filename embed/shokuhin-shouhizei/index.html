@@ -1,0 +1,82 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>食料品の消費税1%の計算｜まひろつーる</title><link rel="canonical" href="https://mahirotools.com/shokuhin-shouhizei/"><base href="https://mahirotools.com/shokuhin-shouhizei/" target="_blank"><script async src="https://www.googletagmanager.com/gtag/js?id=G-DVRD8E0BH7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-DVRD8E0BH7',{page_title:'embed shokuhin-shouhizei'});</script><style>body{margin:0;padding:0 4px;font-family:"Hiragino Sans","Yu Gothic UI","Meiryo",sans-serif;background:transparent}.mt-credit{max-width:660px;margin:-1em auto 8px;text-align:right;font-size:12px}.mt-credit a{color:#1f7a4d}</style></head><body><div id="kfz-root" class="kfz"></div>
+<style>
+.kfz{--a:#2e6b4f;--bg:#fff;--line:#d3e3da;--sub:#56615b;--bad:#b3261e;--ok:#1f7a4d;color:#1b2420 !important;background:#f3f8f5 !important;border:1px solid var(--line);border-radius:12px;padding:16px;max-width:660px;margin:1.5em auto;box-sizing:border-box;line-height:1.5;font-size:15px;text-align:left}
+.kfz *{box-sizing:border-box}
+.kfz-h{font-weight:700;font-size:1.15em;margin:0 0 12px}
+.kfz-lb{font-size:.8em;color:var(--sub);margin:0 0 4px;font-weight:700}
+.kfz input,.kfz select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#1b2420;width:100%;min-width:0;min-height:36px}
+.kfz input{text-align:right}
+.kfz-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 8px;align-items:end}
+.kfz-full{grid-column:1 / -1}
+.kfz-hint{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.kfz-res{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px}
+.kfz-big{display:flex;flex-wrap:wrap;gap:8px 24px}
+.kfz-big div{font-size:.8em;color:var(--sub)}
+.kfz-big b{display:block;font-size:1.45em;color:var(--a);font-variant-numeric:tabular-nums;line-height:1.25}
+.kfz-big b.ok{color:var(--ok)}
+.kfz-big b.ng{color:var(--bad)}
+.kfz-line{font-size:.9em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+.kfz-note{font-size:.8em;color:var(--sub);margin:8px 0 0}
+.kfz-warn{font-size:.85em;color:#8a5a00;background:#fff7e6;border-radius:8px;padding:8px 10px;margin:8px 0 0}
+.kfz-err{font-size:.85em;color:var(--bad);margin:6px 0 0}
+@media (max-width:420px){.kfz{padding:12px}.kfz-big b{font-size:1.2em}.kfz-grid{grid-template-columns:1fr}}
+.kfz-wall{border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin:8px 0 0;background:#fff}.kfz-wall.over{background:#fff7f6}.kfz-wn{display:flex;justify-content:space-between;gap:8px;align-items:center}.kfz-tag{font-size:.78em;border-radius:999px;padding:1px 8px;white-space:nowrap}.kfz-tag.ok{background:#e3f3ea;color:var(--ok)}.kfz-tag.ng{background:#fde8e6;color:var(--bad)}.kfz-tw{overflow-x:auto;margin:10px 0 0}.kfz-tbl{border-collapse:collapse;width:100%;font-size:.85em;font-variant-numeric:tabular-nums}.kfz-tbl th,.kfz-tbl td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right;white-space:nowrap}.kfz-tbl th:first-child,.kfz-tbl td:first-child{text-align:left}.kfz-tbl th{color:var(--sub)}.kfz-rows{display:grid;gap:6px;margin:0 0 10px}.kfz-row{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:6px;align-items:center}.kfz-rh{font-size:.78em;color:var(--sub);font-weight:700}.kfz-rn{font-size:.88em;line-height:1.3}.kfz-rn span{display:block;font-size:.75em;color:var(--sub)}.kfz-det{margin:10px 0 0;font-size:.92em}.kfz-det summary{cursor:pointer;color:var(--a);font-weight:700}.kfz-chks{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px}.kfz-chk{display:flex;align-items:flex-start;font-size:.88em}.kfz-res a{color:var(--a)}@media (max-width:420px){.kfz-chks{grid-template-columns:1fr}.kfz-row{grid-template-columns:1fr 1fr}.kfz-rn{grid-column:1 / -1}.kfz-rh div:first-child{display:none}}
+.kfz-btn{font:inherit;cursor:pointer;border:1px solid var(--a);background:var(--a);color:#fff;font-weight:700;border-radius:8px;padding:6px 14px;min-height:40px}.kfz-del{font:inherit;font-size:.85em;cursor:pointer;border:1px solid var(--line);background:#fff;color:inherit;border-radius:6px;padding:2px 8px}</style>
+<script>
+(function(){
+var root=document.getElementById('kfz-root');
+if(!root){return;}
+var st={food:'',eat:'',ppl:'1',rate:'100',price:''};
+var res=null,res2=null;
+var BR=[[1950000,0.05,0],[3300000,0.10,97500],[6950000,0.20,427500],[9000000,0.23,636000],[18000000,0.33,1536000],[40000000,0.40,2796000],[Infinity,0.45,4796000]];
+function h(tag,attrs,kids){var e=document.createElement(tag);if(attrs){for(var a in attrs){if(a==='text'){e.textContent=attrs[a];}else if(a==='cls'){e.className=attrs[a];}else if(a.indexOf('on')===0){e.addEventListener(a.slice(2),attrs[a]);}else{e.setAttribute(a,attrs[a]);}}}if(kids){for(var j=0;j<kids.length;j++){if(kids[j]){e.appendChild(typeof kids[j]==='string'?document.createTextNode(kids[j]):kids[j]);}}}return e;}
+function num(s){var t=String(s).replace(/[０-９．]/g,function(c){return c==='．'?'.':String.fromCharCode(c.charCodeAt(0)-65248);}).replace(/[,，円\s]/g,'');if(t===''){return NaN;}var m=/^(\d+(?:\.\d+)?)万$/.exec(t);if(m){return Number(m[1])*10000;}return Number(t);}
+function blank(v){return String(v).trim()==='';}
+function yen(v){return Math.round(v).toLocaleString('ja-JP')+'円';}
+function itax(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return x*BR[i][1]-BR[i][2];}}return 0;}
+function mrate(x){if(x<=0){return 0;}x=Math.floor(x/1000)*1000;for(var i=0;i<BR.length;i++){if(x<BR[i][0]){return BR[i][1];}}return 0.45;}
+function kyuyo(x){var d;if(x<=2200000){d=Math.min(x,740000);}else if(x<=3600000){d=x*0.3+80000;}else if(x<=6600000){d=x*0.2+440000;}else if(x<=8500000){d=x*0.1+1100000;}else{d=1950000;}return Math.max(0,Math.floor(x-d));}
+function kisoI(g){if(g<=4890000){return 1040000;}if(g<=6550000){return 670000;}if(g<=23500000){return 620000;}if(g<=24000000){return 480000;}if(g<=24500000){return 320000;}if(g<=25000000){return 160000;}return 0;}
+function kisoJ(g){if(g<=24000000){return 430000;}if(g<=24500000){return 290000;}if(g<=25000000){return 150000;}return 0;}
+function spouseD(g,koujo){if(!koujo){return [0,0,0];}if(g<=9000000){return [380000,330000,50000];}if(g<=9500000){return [260000,220000,40000];}if(g<=10000000){return [130000,110000,20000];}return [0,0,0];}
+function juminWari(tj,diff,g){var adj=0;if(g<=25000000){if(tj<=2000000){adj=Math.min(diff,tj)*0.05;}else{adj=Math.max((diff-(tj-2000000))*0.05,2500);}}return Math.max(0,Math.floor((tj*0.10-adj)/100)*100);}
+function base(o){var g=kyuyo(o.inc);var sha=o.sha===null?Math.floor(o.inc*0.15):o.sha;var sp=spouseD(g,o.spouse==='koujo');var depI=o.n1*380000+o.n2*630000;var depJ=o.n1*330000+o.n2*450000;var diff=(g<=25000000?50000:0)+sp[2]+o.n1*50000+o.n2*180000;var ti=Math.max(0,Math.floor((g-sha-kisoI(g)-sp[0]-depI-o.other)/1000)*1000);var tj=Math.max(0,Math.floor((g-sha-kisoJ(g)-sp[1]-depJ-o.other)/1000)*1000);return {g:g,sha:sha,ti:ti,tj:tj,diff:diff,wari:juminWari(tj,diff,g)};}
+function row(tb,a,b){tb.appendChild(h('tr',null,[h('th',{text:a}),h('td',{text:b})]));}
+function render(){
+res.textContent='';
+if(blank(st.food)){res.appendChild(h('div',{cls:'kfz-note',text:'1か月の食料品の買い物の額（税込）を入れると、消費税が8%から1%になって減る額を、1か月・1年・2年間で計算します。外食とお酒は1%の対象外なので、分けて入れてください。'}));return;}
+var F=num(st.food),E=blank(st.eat)?0:num(st.eat);
+if(isNaN(F)||F<=0){res.appendChild(h('div',{cls:'kfz-err',text:'食料品の額は0より大きい数字で入れてください（「4万」のようにも入れられます）。'}));return;}
+if(isNaN(E)||E<0){res.appendChild(h('div',{cls:'kfz-err',text:'外食・お酒の額は0以上の数字で入れてください。'}));return;}
+var full=F*7/108,r=Number(st.rate)/100,s=full*r,p=Number(st.ppl);
+res.appendChild(h('div',{cls:'kfz-big'},[h('div',null,['1か月に減る額',h('b',{cls:'ok',text:yen(s)})]),h('div',null,['1年で',h('b',{text:yen(s*12)})]),h('div',null,['2年間で',h('b',{text:yen(s*24)})])]));
+var tb=h('table',{cls:'kfz-tbl'});
+row(tb,'今の食料品（8%込み）',yen(F));
+row(tb,'うち消費税',yen(F*8/108));
+row(tb,'2027年4月からの食料品',yen(F-s));
+if(E>0){row(tb,'外食・お酒（10%のまま）',yen(E));row(tb,'食費の合計',yen(F+E)+' → '+yen(F-s+E));}
+if(p>1){row(tb,'1人あたり1年で減る額',yen(s*12/p));}
+res.appendChild(h('div',{cls:'kfz-tw'},[tb]));
+if(r<1){res.appendChild(h('div',{cls:'kfz-line',text:'税率が下がった分がすべて値段に反映されると、1か月に'+yen(full)+'、1年で'+yen(full*12)+'減ります。'}));}
+else{res.appendChild(h('div',{cls:'kfz-line',text:'税抜きの値段が変わらない場合の額です。税抜きの値段が上がると、減る額は小さくなります。「値段への反映」を変えると、控えめに見積もれます。'}));}
+res.appendChild(h('div',{cls:'kfz-note',text:'2027年4月1日から2029年3月31日までの2年間、毎月同じ額を買う前提の目安です。1円未満の端数の扱いは店によって違うので、実際の額とは少しずれます。'}));}
+function render2(){
+res2.textContent='';
+if(blank(st.price)){return;}
+var v=num(st.price);
+if(isNaN(v)||v<=0){res2.appendChild(h('div',{cls:'kfz-err',text:'値段は0より大きい数字で入れてください。'}));return;}
+var n=v*101/108;
+res2.appendChild(h('div',{cls:'kfz-big'},[h('div',null,['1%になったときの値段',h('b',{cls:'ok',text:yen(n)})]),h('div',null,['差額',h('b',{text:'−'+yen(v-n)})])]));}
+function inp(lab,key,ph,fn){return h('label',null,[h('div',{cls:'kfz-lb',text:lab}),h('input',{type:'text',inputmode:'decimal',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;fn();}})]);}
+function sel(lab,key,opts){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kfz-lb',text:lab}),s]);}
+root.appendChild(h('div',{cls:'kfz-h',text:'食料品の消費税1%でいくら減る？'}));
+root.appendChild(h('div',{cls:'kfz-grid'},[inp('1か月の食料品（税込・円）','food','例 4万',render),inp('1か月の外食・お酒（税込・円）','eat','なければ空欄',render)]));
+root.appendChild(h('div',{cls:'kfz-grid'},[sel('家族の人数','ppl',[['1','1人'],['2','2人'],['3','3人'],['4','4人'],['5','5人'],['6','6人']]),sel('税率が下がった分の値段への反映','rate',[['100','すべて反映される'],['75','4分の3だけ反映'],['50','半分だけ反映']])]));
+res=h('div',{cls:'kfz-res','aria-live':'polite'});root.appendChild(res);
+root.appendChild(h('div',{cls:'kfz-h',text:'商品1つの値段で計算'}));
+root.appendChild(h('div',{cls:'kfz-grid'},[inp('今の値段（8%込み・円）','price','例 540',render2)]));
+res2=h('div',{cls:'kfz-res','aria-live':'polite'});root.appendChild(res2);
+render();
+})();
+</script>
+<p class="mt-credit"><a href="https://mahirotools.com/shokuhin-shouhizei/" target="_blank" rel="noopener">まひろつーる「食料品の消費税1%の計算」で開く</a></p><script data-s="shokuhin-shouhizei">(function(){var s=document.currentScript.getAttribute('data-s');function send(){parent.postMessage({mt:s,h:Math.ceil(document.body.getBoundingClientRect().height)},'*')}if(window.ResizeObserver){new ResizeObserver(send).observe(document.body)}addEventListener('load',send);send()})();</script></body></html>

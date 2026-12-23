@@ -50,6 +50,7 @@ if(blank(st.uri)){res.appendChild(h('div',{cls:'ksz-note',text:'1年の売上（
 var U=num(st.uri),S=blank(st.shire)?NaN:num(st.shire);
 if(isNaN(U)||U<=0){err('売上は0より大きい数字で入れてください（「550万」のようにも入れられます）。');return;}
 if(!blank(st.shire)){if(isNaN(S)||S<0){err('経費・仕入れは0以上の数字で入れてください。');return;}}
+if(st.rate==='8'){if(st.year!=='2026'){res.appendChild(h('div',{cls:'ksz-warn',text:'食料品の消費税は、2027年4月1日から2029年3月31日まで1%になります。このツールは8%と1%の売上を分けられないので、食料品の売上がある'+st.year+'年分は計算できません。簡易課税・3割特例では、1%の売上について納める額は出ません。くわしくは下の説明と国税庁の案内を見てください。'}));return;}}
 var r=Number(st.rate),T=Math.floor(U*r/(100+r));
 var mr=minashi(st.kind),kan=Math.floor(T*(100-mr)/100);
 var tok=st.year==='2026'?20:30,tokName=st.year==='2026'?'2割特例':'3割特例';
