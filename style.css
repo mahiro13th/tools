@@ -108,3 +108,11 @@ footer.site p{margin:.6em 0 0}
 .others{columns:2;padding-left:1.2em}
 @media (max-width:520px){.cards{grid-template-columns:repeat(2,1fr);gap:8px}.card b{font-size:.86em}.others{columns:1}.badge.new+.badge.pop{left:48px}}
 @media (max-width:520px){h1{font-size:1.35em}.hero h1{font-size:1.5em}header nav a{margin-left:10px}}
+.next{margin:14px 0 0;padding:12px 14px;border:1px solid var(--a);border-radius:10px}
+.next h2{font-size:1em;border:0;padding:0;margin:0 0 6px}
+.next p{margin:0 0 4px}
+.next .foot{font-size:.78em;color:var(--sub);margin:6px 0 0}
+.next .book{margin:0}
+.next .book img{width:72px;height:auto}
+.free{margin:14px 0;padding:10px 12px;border:2px solid #d9480f;border-radius:10px;background:#fff8f3}
+.free[hidden]{display:none}
