@@ -46,6 +46,11 @@ h3{font-size:1.02em;margin:1.4em 0 .3em}
 .shop ul{margin:0;padding-left:1.2em}
 .shop p{margin:.5em 0 0;font-size:.82em;color:var(--sub)}
 .shop p.lead{font-size:.95em;color:inherit}
+.book{display:flex;gap:14px;align-items:flex-start}
+.book+.book{margin-top:14px}
+.book img{width:84px;height:auto;flex:none;border:1px solid var(--line);border-radius:4px}
+.book p.lead{margin-top:0}
+.book p.lead a{display:inline-block}
 .pr{display:inline-block;margin-left:8px;padding:0 6px;border:1px solid var(--sub);border-radius:4px;font-size:.72em;font-weight:400;color:var(--sub);vertical-align:2px}
 footer.site{margin:48px 0 0;border-top:1px solid var(--line);background:var(--soft);font-size:.86em;color:var(--sub)}
 footer.site .wrap{padding:20px 16px 28px}
