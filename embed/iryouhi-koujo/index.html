@@ -72,7 +72,7 @@ bd.appendChild(h('tr',null,[h('th',{text:'控除の額'}),h('td',{text:yen(ded)}
 bd.appendChild(h('tr',null,[h('th',{text:'戻る・減る税金'}),h('td',{cls:w1?'win':'',text:yen(t1)}),h('td',{cls:w2?'win':'',text:yen(t2)})]));
 tb.appendChild(bd);res.appendChild(tb);
 res.appendChild(h('div',{cls:'kiry-line',text:t1===0?(t2===0?'どちらも控除は受けられません。':'セルフメディケーション税制のほうが得です（'+yen(t2)+'）。'):(t2>t1?'セルフメディケーション税制のほうが '+yen(t2-t1)+' 得です。':(t1>t2?'医療費控除のほうが '+yen(t1-t2)+' 得です。':'どちらでも同じです。'))}));
-res.appendChild(h('div',{cls:'kiry-note',text:'セルフメディケーション税制は、対象の市販薬（パッケージに識別マークがあるもの）の購入額から1万2千円を引いた額（上限8万8千円）が控除になります。健康診断や予防接種などを受けていることが条件で、医療費控除と同時には使えません。'}));}
+res.appendChild(h('div',{cls:'kiry-note',text:'セルフメディケーション税制は、対象の市販薬（レシートに対象商品と書かれているもの）の購入額から1万2千円を引いた額（上限8万8千円）が控除になります。健康診断や予防接種などを受けていることが条件で、医療費控除と同時には使えません。'}));}
 res.appendChild(h('div',{cls:'kiry-note',text:'戻ってくる所得税は、その年に払った所得税が上限です。ここでの金額は目安で、ほかの控除や、ふるさと納税・住宅ローン控除との組み合わせで実際の額は変わります。申告の前に、国税庁の案内や税務署で確かめてください。'}));}
 function money(lab,key,ph,full){return h('label',{cls:full?'kiry-full':''},[h('div',{cls:'kiry-lb',text:lab}),h('input',{type:'text',inputmode:'numeric',placeholder:ph,value:st[key],'aria-label':lab,oninput:function(e){st[key]=e.target.value;render();}})]);}
 function sel(lab,key,opts,cb){var s=h('select',{'aria-label':lab,onchange:function(e){st[key]=e.target.value;if(cb){cb();}render();}});for(var i=0;i<opts.length;i++){var o=h('option',{value:opts[i][0],text:opts[i][1]});if(opts[i][0]===st[key]){o.selected=true;}s.appendChild(o);}return h('label',null,[h('div',{cls:'kiry-lb',text:lab}),s]);}
